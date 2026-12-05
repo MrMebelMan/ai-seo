@@ -1,0 +1,820 @@
+{
+  "listings": [
+    {
+      "host": "espritdegeneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "bonjourgeneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "restaurantguru.it",
+      "kind": "directory"
+    },
+    {
+      "host": "quandestcequonmange.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "commerces-carouge.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "guidegeneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "ge-repare.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "geneve-int.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "onedoc.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "culture-accessible.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "logement-geneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "emplois-geneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "ge-reutilise.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "restaurantsgeneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "bythelake.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "editions-bienvivre.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "schulen-turgi.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "places.post.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "veytaux.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "apres-ge.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "immobilier-ge.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "aziplo.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "fiduciaires.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "cote-magazine.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "mymontreux.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "portailromand.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "therapeutes.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "guidegastronomique.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "labelfaitmaison.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "relaisdupeupe.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "fegems.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "concessionnaires-geneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "happykid.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "gvarchi.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "rivegauche-magazine.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "bahnhoefli-mellingen.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "20ans20francs.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "listdom.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "la-praille.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "offres.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "coupdepoucemajeur.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "naturapeute.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "glaj-ge.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "swiss-banking-lawyers.com",
+      "kind": "directory"
+    },
+    {
+      "host": "fipegs.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "hotline-kontakt.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "abyssinia-restaurant-ne.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "colormygeneva.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "benevolatgeneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "architecteromand.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "commercants.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "cabinet-de-massage.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "youfind.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "cartapulse.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "decorateurs.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "meyrincentre.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "livra-restaurant.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "ticari.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "kayak.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "guidehabitat.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "planete-charmilles.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "geaide.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "appt.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "leregistre.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "wirmischenmit.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "developpement-personnel.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "referenzplattform.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "badi-info.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "geneva-essentials.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "artisanlocal.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "marmiteag.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "gooutmag.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "forum1203.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "foodspotters.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "cestundetailmais.com",
+      "kind": "directory"
+    },
+    {
+      "host": "kreditsos.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "localflorist.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "immoscope-ge.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "anousdejouer.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "geneveterroir.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "entreprises-a-geneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "golun.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "agenturscout.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "beautypass.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "reflexologues.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "europastar.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "loisirs.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "clafg.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "local.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "localsearch.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "geneve-cliniques.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "osteopathie-structurelle.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "specialistes-assurances.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "devenir-therapeute.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "l-geneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "lieu-ideal.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "revetements-de-sols.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "avousdejouer.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "garageromand.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "sante-sexuelle.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "massagecomparatif.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "parcoursceramiquecarougeois.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "weinmann-energies.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "fiduciaires-romandes.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "versicherungsfachanwalt.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "genevelesportes.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "shiatsuverband.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "agencedesecurite.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "iddemenagement.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "guideautomobile.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "swisnot.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "tuttisports.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "altersheimkarte.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "parcoursdesatelierscarougeois.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "ivof.com",
+      "kind": "directory"
+    },
+    {
+      "host": "tapernoux-sa.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "mademoiselleb.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "comedien.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "node1922.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "psychoanalyse.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "fidp.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "gemeinde-commune-comune.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "chgemeinden.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "la-notizia.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "agencesdevoyages.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "labelgeneve.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "terrenature.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "droitcollaboratif.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "foodography.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "leman4kids.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "jobs.cagi.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "avv.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "metroshopping.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "thefork.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "thefork.com",
+      "kind": "directory"
+    },
+    {
+      "host": "lafourchette.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "lafourchette.rest",
+      "kind": "directory"
+    },
+    {
+      "host": "just-eat.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "ubereats.com",
+      "kind": "directory"
+    },
+    {
+      "host": "tripadvisor.com",
+      "kind": "directory"
+    },
+    {
+      "host": "tripadvisor.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "polizeinews-genf.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "it-beschaffung.ch",
+      "kind": "directory"
+    },
+    {
+      "host": "ge.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "geneve.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "ville-ge.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "ville-geneve.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "carouge.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "meyrin.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "lancy.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "vernier.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "veyrier.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "dardagny.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "onex.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "cologny.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "bardonnex.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "troinex.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "chene-bourg.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "russin.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "satigny.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "pregny-chambesy.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "thonex.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "choulex.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "grand-saconnex.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "perly-certoux.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "jussy.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "laconnex.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "cartigny.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "plan-les-ouates.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "collex-bossy.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "hermance.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "confignon.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "aire-la-ville.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "avully.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "vandoeuvres.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "mairie-bellevue.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "chancy.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "imad-ge.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "hospicegeneral.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "hug.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "hesge.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "orpcvoirons.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "pompiers-lancy.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "pompiersvernier.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "meyrinculture.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "saisonculturelleplo.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "amenagementplo.ch",
+      "kind": "public_sector"
+    },
+    {
+      "host": "facebook.com",
+      "kind": "social"
+    },
+    {
+      "host": "instagram.com",
+      "kind": "social"
+    },
+    {
+      "host": "linkedin.com",
+      "kind": "social"
+    },
+    {
+      "host": "youtube.com",
+      "kind": "social"
+    },
+    {
+      "host": "tiktok.com",
+      "kind": "social"
+    },
+    {
+      "host": "pinterest.fr",
+      "kind": "social"
+    },
+    {
+      "host": "wa.me",
+      "kind": "social"
+    },
+    {
+      "host": "t.me",
+      "kind": "social"
+    },
+    {
+      "host": "apps.apple.com",
+      "kind": "social"
+    },
+    {
+      "host": "play.google.com",
+      "kind": "social"
+    },
+    {
+      "host": "google.com",
+      "kind": "maps",
+      "subdomains": false
+    },
+    {
+      "host": "google.ch",
+      "kind": "maps",
+      "subdomains": false
+    },
+    {
+      "host": "maps.app.goo.gl",
+      "kind": "maps"
+    },
+    {
+      "host": "goo.gl",
+      "kind": "maps"
+    }
+  ],
+  "platforms": [
+    {
+      "host": "salonkee.ch",
+      "pathPrefix": "/salon/"
+    },
+    {
+      "host": "sites.google.com",
+      "pathPrefix": "/"
+    }
+  ]
+}
