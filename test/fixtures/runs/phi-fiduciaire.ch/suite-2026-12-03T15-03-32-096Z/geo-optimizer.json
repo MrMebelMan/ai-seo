@@ -1,0 +1,522 @@
+{
+  "url": "https://phi-fiduciaire.ch",
+  "timestamp": "2026-12-03T15:03:48.285080+00:00",
+  "audited": true,
+  "error": null,
+  "score": 74,
+  "band": "good",
+  "checks": {
+    "robots_txt": {
+      "score": 15,
+      "max": 18,
+      "passed": true,
+      "details": {
+        "found": true,
+        "bots_allowed": [
+          "GPTBot",
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "anthropic-ai",
+          "ClaudeBot",
+          "Claude-SearchBot",
+          "claude-web",
+          "PerplexityBot",
+          "Perplexity-User",
+          "Google-Extended",
+          "Google-CloudVertexBot",
+          "Bingbot",
+          "Applebot-Extended",
+          "cohere-ai",
+          "DuckAssistBot",
+          "Bytespider",
+          "meta-externalagent",
+          "Meta-ExternalFetcher",
+          "facebookexternalhit",
+          "Amazonbot",
+          "AI2Bot",
+          "AI2Bot-Dolma",
+          "xAI-Bot",
+          "Applebot",
+          "PetalBot",
+          "YouBot",
+          "CCBot"
+        ],
+        "bots_missing": [],
+        "bots_blocked": [],
+        "bots_partial": [],
+        "citation_bots_ok": true,
+        "crawl_delay": null,
+        "citation_bots_explicit": false
+      }
+    },
+    "llms_txt": {
+      "score": 12,
+      "max": 18,
+      "passed": true,
+      "details": {
+        "found": true,
+        "has_h1": true,
+        "has_description": true,
+        "has_sections": true,
+        "has_links": true,
+        "word_count": 566,
+        "has_full": false,
+        "sections_count": 2,
+        "links_count": 17,
+        "has_blockquote": true,
+        "has_optional_section": false,
+        "companion_files_hint": false,
+        "validation_warnings": [
+          "H1 should be the first line of llms.txt"
+        ]
+      }
+    },
+    "schema_jsonld": {
+      "score": 13,
+      "max": 16,
+      "passed": true,
+      "details": {
+        "has_website": true,
+        "has_webapp": false,
+        "has_faq": true,
+        "found_types": [
+          "Place",
+          "AccountingService",
+          "Organization",
+          "WebSite",
+          "ImageObject",
+          "WebPage",
+          "FAQPage"
+        ]
+      }
+    },
+    "meta_tags": {
+      "score": 14,
+      "max": 14,
+      "passed": true,
+      "details": {
+        "has_title": true,
+        "has_description": true,
+        "has_canonical": true,
+        "has_og_title": true,
+        "has_og_description": true,
+        "has_og_image": true,
+        "title_text": "Fiduciaire Gen\u00e8ve | PME & Ind\u00e9pendants | PHI Fiduciaire",
+        "description_text": "Fiduciaire \u00e0 Gen\u00e8ve pour PME et ind\u00e9pendants. Comptabilit\u00e9, fiscalit\u00e9, salaires, cr\u00e9ation de soci\u00e9t\u00e9 et domiciliation. 15 ans d\u2019exp\u00e9rience.",
+        "description_length": 139,
+        "title_length": 55,
+        "canonical_url": "https://phi-fiduciaire.ch/",
+        "x_robots_noindex": false,
+        "x_robots_tag": "",
+        "has_noai": false,
+        "noai_value": ""
+      }
+    },
+    "content": {
+      "score": 12,
+      "max": 12,
+      "passed": true,
+      "details": {
+        "has_h1": true,
+        "heading_count": 23,
+        "has_numbers": true,
+        "has_links": true,
+        "word_count": 1529,
+        "h1_text": "Fiduciaire \u00e0 Gen\u00e8ve depuis 2011",
+        "numbers_count": 15,
+        "external_links_count": 5,
+        "has_heading_hierarchy": true,
+        "has_lists_or_tables": true,
+        "has_front_loading": true
+      }
+    },
+    "signals": {
+      "score": 6,
+      "max": 6,
+      "passed": true,
+      "details": {
+        "has_lang": true,
+        "lang_value": "fr-FR",
+        "has_rss": true,
+        "rss_url": "https://phi-fiduciaire.ch/feed/",
+        "has_freshness": true,
+        "freshness_date": "2026-11-17T22:00:10+00:00"
+      }
+    },
+    "ai_discovery": {
+      "score": 0,
+      "max": 6,
+      "passed": false,
+      "details": {
+        "has_well_known_ai": false,
+        "has_summary": false,
+        "has_faq": false,
+        "has_service": false,
+        "summary_valid": false,
+        "faq_count": 0,
+        "endpoints_found": 0
+      }
+    },
+    "brand_entity": {
+      "score": 5,
+      "max": 10,
+      "passed": true,
+      "details": {
+        "brand_name_consistent": true,
+        "names_found": [
+          "Fiduciaire \u00e0 Gen\u00e8ve depuis 2011",
+          "Fiduciaire Gen\u00e8ve",
+          "Fiduciaire Gen\u00e8ve"
+        ],
+        "schema_desc_matches_meta": false,
+        "kg_pillar_count": 1,
+        "kg_pillar_urls": [
+          "https://www.linkedin.com/company/phi-fiduciaire-s%C3%A0rl/"
+        ],
+        "has_wikipedia": false,
+        "has_wikidata": false,
+        "has_linkedin": true,
+        "has_crunchbase": false,
+        "has_about_link": true,
+        "has_contact_info": false,
+        "has_geo_schema": false,
+        "has_hreflang": true,
+        "hreflang_count": 2,
+        "faq_depth": 0,
+        "has_recent_articles": false
+      }
+    }
+  },
+  "score_breakdown": {
+    "robots": 15,
+    "llms": 12,
+    "schema": 13,
+    "meta": 14,
+    "content": 12,
+    "signals": 6,
+    "ai_discovery": 0,
+    "brand_entity": 5,
+    "negative_penalty": -3
+  },
+  "recommendations": [
+    "H1 should be the first line of llms.txt",
+    "Add more sameAs links to Knowledge Graph pillars (currently 1/4: Wikipedia, Wikidata, LinkedIn, Crunchbase)",
+    "Add address, telephone or contactPoint to Organization schema for entity validation",
+    "Keyword stuffing detected: 'vous' at 2.7% density \u2014 diversify vocabulary",
+    "Create /.well-known/ai.txt to define AI crawler permissions",
+    "Create /ai/summary.json with site name and description for AI engines",
+    "Create /ai/faq.json with structured FAQ for AI search visibility",
+    "Create /ai/service.json to describe service capabilities for AI",
+    "Add descriptive labels to forms (label, aria-label) to make them usable by AI agents",
+    "Consider adding WebMCP toolname/tooldescription attributes to interactive elements for Chrome AI agent support"
+  ],
+  "webmcp": {
+    "readiness_level": "basic",
+    "agent_ready": false,
+    "has_register_tool": false,
+    "has_tool_attributes": false,
+    "tool_count": 0,
+    "has_potential_action": true,
+    "potential_actions": [
+      "SearchAction"
+    ],
+    "has_labeled_forms": false,
+    "labeled_forms_count": 0,
+    "has_openapi": false
+  },
+  "negative_signals": {
+    "severity": "medium",
+    "signals_found": 3,
+    "cta_density_high": false,
+    "cta_count": 0,
+    "has_popup_signals": false,
+    "is_thin_content": false,
+    "broken_links_count": 7,
+    "has_keyword_stuffing": true,
+    "has_author_signal": false,
+    "boilerplate_ratio": 0.24,
+    "has_mixed_signals": false
+  },
+  "cdn_check": {
+    "checked": true,
+    "browser_status": 200,
+    "browser_content_length": 294449,
+    "bot_results": [
+      {
+        "bot": "GPTBot",
+        "status": 200,
+        "content_length": 294449,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "ClaudeBot",
+        "status": 200,
+        "content_length": 294449,
+        "blocked": false,
+        "challenge_detected": false
+      },
+      {
+        "bot": "PerplexityBot",
+        "status": 200,
+        "content_length": 294449,
+        "blocked": false,
+        "challenge_detected": false
+      }
+    ],
+    "any_blocked": false,
+    "cdn_detected": "",
+    "cdn_headers": {
+      "server": "Apache"
+    },
+    "error": ""
+  },
+  "js_rendering": {
+    "checked": true,
+    "raw_word_count": 1520,
+    "raw_heading_count": 23,
+    "has_empty_root": false,
+    "has_noscript_content": false,
+    "framework_detected": "",
+    "js_dependent": false,
+    "details": "1520 words and 23 headings found in raw HTML. Content is accessible without JavaScript."
+  },
+  "trust_stack": {
+    "checked": true,
+    "technical": {
+      "name": "technical",
+      "label": "Technical Trust",
+      "score": 4,
+      "max_score": 5,
+      "signals_found": [
+        "HTTPS",
+        "HSTS",
+        "X-Frame-Options"
+      ],
+      "signals_missing": [
+        "Content-Security-Policy header missing"
+      ],
+      "details": {}
+    },
+    "identity": {
+      "name": "identity",
+      "label": "Identity Trust",
+      "score": 3,
+      "max_score": 5,
+      "signals_found": [
+        "Brand name consistent",
+        "About page",
+        "Organization schema"
+      ],
+      "signals_missing": [
+        "No contact information in schema",
+        "No author attribution found"
+      ],
+      "details": {}
+    },
+    "social": {
+      "name": "social",
+      "label": "Social Trust",
+      "score": 5,
+      "max_score": 5,
+      "signals_found": [
+        "sameAs links (3)",
+        "Multiple sameAs (3+)",
+        "KG pillars (1/4)",
+        "Reviews/testimonials",
+        "Social profiles (linkedin.com, facebook.com)"
+      ],
+      "signals_missing": [],
+      "details": {}
+    },
+    "academic": {
+      "name": "academic",
+      "label": "Academic Trust",
+      "score": 2,
+      "max_score": 5,
+      "signals_found": [
+        "Numbers cited (15)",
+        "External sources (3 non-social links)"
+      ],
+      "signals_missing": [
+        "No links to authoritative sources (DOI, PubMed, Scholar)",
+        "No References/Sources section",
+        "No original research data patterns"
+      ],
+      "details": {
+        "authoritative_domains": [],
+        "statistics_count": 1,
+        "numbers_count": 15
+      }
+    },
+    "consistency": {
+      "name": "consistency",
+      "label": "Consistency Trust",
+      "score": 4,
+      "max_score": 5,
+      "signals_found": [
+        "Brand name consistent across title/H1/schema",
+        "No mixed signals",
+        "dateModified present"
+      ],
+      "signals_missing": [
+        "Schema description differs from meta description"
+      ],
+      "details": {}
+    },
+    "composite_score": 18,
+    "grade": "B",
+    "trust_level": "high"
+  },
+  "prompt_injection": {
+    "checked": true,
+    "hidden_text_found": false,
+    "hidden_text_count": 0,
+    "hidden_text_samples": [],
+    "invisible_unicode_found": false,
+    "invisible_unicode_count": 0,
+    "llm_instruction_found": false,
+    "llm_instruction_count": 0,
+    "llm_instruction_samples": [],
+    "html_comment_injection_found": false,
+    "html_comment_injection_count": 0,
+    "html_comment_samples": [],
+    "monochrome_text_found": false,
+    "monochrome_text_count": 0,
+    "microfont_found": false,
+    "microfont_count": 0,
+    "data_attr_injection_found": false,
+    "data_attr_injection_count": 0,
+    "data_attr_samples": [],
+    "aria_hidden_injection_found": false,
+    "aria_hidden_injection_count": 0,
+    "aria_hidden_samples": [],
+    "patterns_found": 0,
+    "severity": "clean",
+    "risk_level": "none"
+  },
+  "rag_chunk": {
+    "checked": true,
+    "total_sections": 0,
+    "sections_in_range": 0,
+    "avg_section_words": 0.0,
+    "has_definition_opening": false,
+    "heading_as_boundary_ratio": 0.0,
+    "anchor_sentences": 0,
+    "chunk_readiness_score": 0
+  },
+  "embedding_proximity": {
+    "checked": true,
+    "skipped_reason": "sentence-transformers not installed (pip install geo-optimizer-skill[embedding])",
+    "model_name": "",
+    "query_scores": [],
+    "avg_similarity": 0.0,
+    "top_similarity": 0.0,
+    "retrievable_chunks": 0,
+    "total_chunks": 0
+  },
+  "content_decay": {
+    "checked": true,
+    "signals": [
+      {
+        "decay_type": "temporal",
+        "text": "iption des prestations Tarifs 2026 Politique de cookies Param\u00e8tr",
+        "estimated_stale_days": 365,
+        "suggestion": "Use relative time or add dateModified schema for freshness signals"
+      },
+      {
+        "decay_type": "temporal",
+        "text": "transformer une S\u00e0rl en SA \u00a9 2026 PHI Fiduciaire S\u00e0rl \u00b7 Tous dr",
+        "estimated_stale_days": 365,
+        "suggestion": "Use relative time or add dateModified schema for freshness signals"
+      }
+    ],
+    "earliest_decay_days": 365,
+    "decay_risk": "medium",
+    "evergreen_score": 84
+  },
+  "platform_citation": {
+    "checked": true,
+    "platforms": [
+      {
+        "platform": "chatgpt",
+        "score": 80,
+        "strengths": [
+          "GPTBot allowed in robots.txt",
+          "llms.txt present",
+          "FAQ schema present",
+          "Well-structured content",
+          "Citability score 97/100",
+          "Organization schema present"
+        ],
+        "recommendations": []
+      },
+      {
+        "platform": "perplexity",
+        "score": 95,
+        "strengths": [
+          "PerplexityBot allowed",
+          "llms.txt with links",
+          "High citability (97/100)",
+          "Content freshness signals present",
+          "Substantial content depth",
+          "External links for source diversity",
+          "RSS feed available"
+        ],
+        "recommendations": []
+      },
+      {
+        "platform": "google_ai",
+        "score": 90,
+        "strengths": [
+          "Google-Extended allowed",
+          "Complete meta tags",
+          "Open Graph tags present",
+          "Citability score 97/100",
+          "Quality content structure",
+          "Content freshness signals present",
+          "Content available without JS (SSR-safe)",
+          "Descriptive image alt text",
+          "sameAs links for authority signals"
+        ],
+        "recommendations": [
+          "Add more schema types for richer structured data"
+        ]
+      }
+    ]
+  },
+  "context_window": {
+    "checked": true,
+    "total_words": 1520,
+    "total_tokens_estimate": 1976,
+    "front_loaded_ratio": 0.11,
+    "key_info_tokens": 175,
+    "filler_ratio": 0.0,
+    "optimal_for": [
+      "perplexity",
+      "chatgpt",
+      "claude"
+    ],
+    "truncation_risk": "low",
+    "context_efficiency_score": 55
+  },
+  "instruction_readiness": {
+    "checked": true,
+    "labeled_buttons": 16,
+    "unlabeled_buttons": 4,
+    "action_clarity_score": 80,
+    "total_inputs": 4,
+    "labeled_inputs": 4,
+    "typed_inputs": 4,
+    "form_readability_score": 100,
+    "nav_links": 85,
+    "stateful_urls": true,
+    "has_aria_live": true,
+    "has_error_roles": false,
+    "readiness_score": 84,
+    "readiness_level": "advanced"
+  },
+  "http_status": 200,
+  "page_size": 294449,
+  "audit_duration_ms": 13605
+}

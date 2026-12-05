@@ -3,3 +3,4 @@ coverage/
 test/fixtures/
 docs/plan.md
 package-lock.json
+reference/

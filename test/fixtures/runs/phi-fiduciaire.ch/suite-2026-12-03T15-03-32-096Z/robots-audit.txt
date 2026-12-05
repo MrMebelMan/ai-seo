@@ -1,0 +1,21 @@
+
+[1m[36m  robots-txt-audit[0m[2m  by NickCirv[0m
+[2m  ─────────────────────────────────────────[0m
+[2m  Auditing: [0m[37mhttps://phi-fiduciaire.ch/robots.txt[0m
+
+
+[1m  AI Crawler Visibility[0m
+[2m  ─────────────────────────────────────────[0m
+  [32m✓[0m [37mGPTBot              [0m [2m(OpenAI)[0m               [32mALLOWED[0m
+  [32m✓[0m [37mGoogle-Extended     [0m [2m(Google AI)[0m            [32mALLOWED[0m
+  [32m✓[0m [37mClaudeBot           [0m [2m(Anthropic)[0m            [32mALLOWED[0m
+  [32m✓[0m [37mCCBot               [0m [2m(Common Crawl)[0m         [32mALLOWED[0m
+  [32m✓[0m [37mBytespider          [0m [2m(TikTok/ByteDance)[0m     [32mALLOWED[0m
+  [32m✓[0m [37mFacebookBot         [0m [2m(Meta)[0m                 [32mALLOWED[0m
+  [32m✓[0m [37mPerplexityBot       [0m [2m(Perplexity)[0m           [32mALLOWED[0m
+  [32m✓[0m [37mYouBot              [0m [2m(You.com)[0m              [32mALLOWED[0m
+  [32m✓[0m [37mApplebot-Extended   [0m [2m(Apple AI)[0m             [32mALLOWED[0m
+  [32m✓[0m [37mOmgili              [0m [2m(Webz.io)[0m              [32mALLOWED[0m
+  [32m✓[0m [37mDiffBot             [0m [2m(DiffBot)[0m              [32mALLOWED[0m
+  [32m✓[0m [37mAmazonbot           [0m [2m(Amazon Alexa)[0m         [32mALLOWED[0m
+

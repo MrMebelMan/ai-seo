@@ -1,0 +1,899 @@
+{
+  "tldr": {
+    "score": 57,
+    "grade": "F",
+    "projectedScore": 65,
+    "projectedGrade": "D",
+    "quickestWins": [
+      {
+        "factor": "Transition Usage",
+        "category": "Readability for Compression",
+        "expectedGain": 15
+      },
+      {
+        "factor": "Answer Capsules",
+        "category": "Answerability",
+        "expectedGain": 13
+      },
+      {
+        "factor": "Content Freshness",
+        "category": "Authority Context",
+        "expectedGain": 12
+      }
+    ]
+  },
+  "url": "https://phi-fiduciaire.ch",
+  "signalsBase": "https://phi-fiduciaire.ch/",
+  "analyzedAt": "2026-12-03T15:03:39.097Z",
+  "overallScore": 57,
+  "grade": "F",
+  "totalPoints": 260,
+  "maxPoints": 462,
+  "categories": {
+    "contentExtractability": {
+      "name": "Content Extractability",
+      "key": "contentExtractability",
+      "score": 63,
+      "maxScore": 72,
+      "factors": [
+        {
+          "name": "Fetch Success",
+          "score": 12,
+          "maxScore": 12,
+          "value": "HTTP 200 in 352ms",
+          "status": "good"
+        },
+        {
+          "name": "Text Extraction Quality",
+          "score": 8,
+          "maxScore": 12,
+          "value": "2.3% content ratio",
+          "status": "needs_improvement"
+        },
+        {
+          "name": "Boilerplate Ratio",
+          "score": 9,
+          "maxScore": 12,
+          "value": "31% boilerplate",
+          "status": "good"
+        },
+        {
+          "name": "Word Count Adequacy",
+          "score": 12,
+          "maxScore": 12,
+          "value": "1081 words",
+          "status": "good"
+        },
+        {
+          "name": "AI Crawler Access",
+          "score": 10,
+          "maxScore": 10,
+          "value": "All major AI crawlers allowed",
+          "status": "good"
+        },
+        {
+          "name": "LLMs.txt Presence",
+          "score": 4,
+          "maxScore": 6,
+          "value": "llms.txt found",
+          "status": "needs_improvement"
+        },
+        {
+          "name": "Image Accessibility",
+          "score": 8,
+          "maxScore": 8,
+          "value": "5/5 images have alt text, 2 figcaptions",
+          "status": "good"
+        }
+      ]
+    },
+    "contentStructure": {
+      "name": "Content Structure for Reuse",
+      "key": "contentStructure",
+      "score": 36,
+      "maxScore": 64,
+      "factors": [
+        {
+          "name": "Heading Hierarchy",
+          "score": 11,
+          "maxScore": 11,
+          "value": "1 H1, 7 H2, 15 H3",
+          "status": "good"
+        },
+        {
+          "name": "Lists Presence",
+          "score": 11,
+          "maxScore": 11,
+          "value": "66 list items",
+          "status": "good"
+        },
+        {
+          "name": "Tables Presence",
+          "score": 0,
+          "maxScore": 8,
+          "value": "0 table(s)",
+          "status": "neutral"
+        },
+        {
+          "name": "Paragraph Structure",
+          "score": 7,
+          "maxScore": 11,
+          "value": "51 paragraphs, avg 21 words",
+          "status": "needs_improvement"
+        },
+        {
+          "name": "Scannability",
+          "score": 7,
+          "maxScore": 11,
+          "value": "No bold text, 0.45 heading ratio",
+          "status": "needs_improvement"
+        },
+        {
+          "name": "Section Length",
+          "score": 0,
+          "maxScore": 12,
+          "value": "No headed sections found",
+          "status": "neutral"
+        }
+      ]
+    },
+    "answerability": {
+      "name": "Answerability",
+      "key": "answerability",
+      "score": 7,
+      "maxScore": 64,
+      "factors": [
+        {
+          "name": "Definition Patterns",
+          "score": 0,
+          "maxScore": 10,
+          "value": "0 definition patterns",
+          "status": "critical"
+        },
+        {
+          "name": "Direct Answer Statements",
+          "score": 0,
+          "maxScore": 11,
+          "value": "0 direct statements",
+          "status": "critical"
+        },
+        {
+          "name": "Answer Capsules",
+          "score": 0,
+          "maxScore": 13,
+          "value": "No question-framed H2s found",
+          "status": "neutral"
+        },
+        {
+          "name": "Step-by-Step Content",
+          "score": 7,
+          "maxScore": 10,
+          "value": "0 step indicators, 2 instruction verbs",
+          "status": "good"
+        },
+        {
+          "name": "Q/A Patterns",
+          "score": 0,
+          "maxScore": 11,
+          "value": "0 questions, 0 query patterns",
+          "status": "critical"
+        },
+        {
+          "name": "Summary/Conclusion",
+          "score": 0,
+          "maxScore": 9,
+          "value": "No summary markers",
+          "status": "critical"
+        }
+      ]
+    },
+    "entityClarity": {
+      "name": "Entity Clarity",
+      "key": "entityClarity",
+      "score": 55,
+      "maxScore": 60,
+      "factors": [
+        {
+          "name": "Entity Richness",
+          "score": 20,
+          "maxScore": 20,
+          "value": "122 entities (5 people, 44 orgs, 3 places)",
+          "status": "good"
+        },
+        {
+          "name": "Topic Consistency",
+          "score": 25,
+          "maxScore": 25,
+          "value": "3/5 title keywords align with content topics",
+          "status": "good"
+        },
+        {
+          "name": "Entity Density",
+          "score": 10,
+          "maxScore": 15,
+          "value": "11.3 entities per 100 words",
+          "status": "needs_improvement"
+        }
+      ]
+    },
+    "groundingSignals": {
+      "name": "Grounding Signals",
+      "key": "groundingSignals",
+      "score": 35,
+      "maxScore": 60,
+      "factors": [
+        {
+          "name": "External References",
+          "score": 13,
+          "maxScore": 13,
+          "value": "10 external links",
+          "status": "good"
+        },
+        {
+          "name": "Citation Patterns",
+          "score": 9,
+          "maxScore": 13,
+          "value": "0 citation indicators, 3 quote elements",
+          "status": "needs_improvement"
+        },
+        {
+          "name": "Numeric Claims",
+          "score": 13,
+          "maxScore": 13,
+          "value": "1 statistical references, 41 numeric values",
+          "status": "good"
+        },
+        {
+          "name": "Attribution Indicators",
+          "score": 0,
+          "maxScore": 11,
+          "value": "0 attribution patterns",
+          "status": "critical"
+        },
+        {
+          "name": "Quoted Attribution",
+          "score": 0,
+          "maxScore": 10,
+          "value": "0 attributed quotes",
+          "status": "neutral"
+        }
+      ]
+    },
+    "authorityContext": {
+      "name": "Authority Context",
+      "key": "authorityContext",
+      "score": 35,
+      "maxScore": 82,
+      "factors": [
+        {
+          "name": "Author Attribution",
+          "score": 0,
+          "maxScore": 10,
+          "value": "Not found",
+          "status": "critical"
+        },
+        {
+          "name": "Organization Identity",
+          "score": 10,
+          "maxScore": 10,
+          "value": "PHI Fiduciaire",
+          "status": "good"
+        },
+        {
+          "name": "Contact/About Links",
+          "score": 10,
+          "maxScore": 10,
+          "value": "About + Contact",
+          "status": "good"
+        },
+        {
+          "name": "Publication Date",
+          "score": 0,
+          "maxScore": 8,
+          "value": "Not found",
+          "status": "critical"
+        },
+        {
+          "name": "Content Freshness",
+          "score": 0,
+          "maxScore": 12,
+          "value": "No parseable date found",
+          "status": "critical"
+        },
+        {
+          "name": "Structured Data",
+          "score": 8,
+          "maxScore": 12,
+          "value": "No JSON-LD, 4/4 OG tags, canonical",
+          "status": "needs_improvement"
+        },
+        {
+          "name": "Schema Completeness",
+          "score": 0,
+          "maxScore": 10,
+          "value": "No recognized JSON-LD schemas found",
+          "status": "neutral"
+        },
+        {
+          "name": "Entity Consistency",
+          "score": 7,
+          "maxScore": 10,
+          "value": "\"PHI Fiduciaire\" found in 3/4 surfaces",
+          "status": "good"
+        }
+      ]
+    },
+    "readabilityForCompression": {
+      "name": "Readability for Compression",
+      "key": "readabilityForCompression",
+      "score": 29,
+      "maxScore": 60,
+      "factors": [
+        {
+          "name": "Sentence Length",
+          "score": 15,
+          "maxScore": 15,
+          "value": "Avg 17 words/sentence",
+          "status": "good"
+        },
+        {
+          "name": "Readability",
+          "score": 6,
+          "maxScore": 15,
+          "value": "Flesch Reading Ease: 48.2",
+          "status": "needs_improvement"
+        },
+        {
+          "name": "Jargon Density",
+          "score": 8,
+          "maxScore": 15,
+          "value": "7.1% complex words",
+          "status": "needs_improvement"
+        },
+        {
+          "name": "Transition Usage",
+          "score": 0,
+          "maxScore": 15,
+          "value": "0 transition types found",
+          "status": "critical"
+        }
+      ]
+    }
+  },
+  "recommendations": [
+    {
+      "category": "Answerability",
+      "factor": "Answer Capsules",
+      "currentValue": "No question-framed H2s found",
+      "priority": "high",
+      "recommendation": "Frame your H2 headings as questions and place a concise answer (under 200 characters) in the first sentence. 72% of AI-cited content uses this pattern.",
+      "expectedGain": 13,
+      "steps": [
+        "Rewrite H2 headings as questions your audience would ask an AI (e.g., 'Benefits of X' → 'What are the benefits of X?')",
+        "Place a 1-2 sentence direct answer (under 200 characters) as the first paragraph after each H2",
+        "Start the answer with a definitive statement, not a qualifier",
+        "Follow the capsule with detailed supporting content"
+      ],
+      "codeExample": "<!-- Before -->\n<h2>Benefits of AI SEO</h2>\n<p>There are many reasons companies are investing in AI SEO strategies today...</p>\n\n<!-- After (answer capsule pattern) -->\n<h2>What are the benefits of AI SEO?</h2>\n<p>AI SEO increases your content's visibility in AI-generated answers, driving qualified traffic from ChatGPT, Claude, and Perplexity.</p>\n<p>Companies investing in AI SEO see benefits across three areas...</p>"
+    },
+    {
+      "category": "Grounding Signals",
+      "factor": "Attribution Indicators",
+      "currentValue": "0 attribution patterns",
+      "priority": "high",
+      "recommendation": "Attribute claims to specific sources or experts. Phrases like \"according to\" help AI engines trace information.",
+      "expectedGain": 11,
+      "steps": [
+        "Identify factual claims that currently have no source",
+        "Prepend 'According to [Source]' or 'Per [Organization]' before each claim",
+        "Link the source name to its original URL so AI engines can follow the reference",
+        "Add a citation marker (e.g., [1]) for formal references tied to a sources section"
+      ],
+      "codeExample": "<!-- Before: unattributed claim -->\n<p>72% of AI-cited content uses question-framed headings.</p>\n\n<!-- After: attributed with a link -->\n<p>According to <a href=\"https://arxiv.org/abs/2311.09735\">Princeton's GEO research</a>,\n72% of AI-cited content uses question-framed headings.</p>"
+    },
+    {
+      "category": "Authority Context",
+      "factor": "Author Attribution",
+      "currentValue": "Not found",
+      "priority": "high",
+      "recommendation": "Add visible author information with a byline to establish content credibility and enable AI attribution.",
+      "expectedGain": 10,
+      "steps": [
+        "Add a visible byline near the top of the article (after the H1)",
+        "Link the author name to an about/bio page using rel=\"author\"",
+        "Add author information to your JSON-LD schema (see code example)"
+      ],
+      "codeExample": "<!-- Add a visible byline -->\n<p class=\"byline\">By <a href=\"/about/lorraine-martin-du-pan\" rel=\"author\">Lorraine Martin Du Pan</a></p>\n\n<!-- Add to your JSON-LD schema -->\n\"author\": {\n  \"@type\": \"Person\",\n  \"name\": \"Lorraine Martin Du Pan\",\n  \"url\": \"https://yoursite.com/about/lorraine-martin-du-pan\"\n}",
+      "learnMoreUrl": "https://schema.org/author"
+    },
+    {
+      "category": "Authority Context",
+      "factor": "Content Freshness",
+      "currentValue": "No parseable date found",
+      "priority": "high",
+      "recommendation": "Add a publication or modified date to your content. 65% of AI crawler hits target content less than 1 year old. Without a parseable date, AI engines may deprioritize your content.",
+      "expectedGain": 12,
+      "steps": [
+        "Add a <time> element with a datetime attribute to your page",
+        "Add datePublished and dateModified to your JSON-LD schema",
+        "Set up a recurring reminder to review content every 6 months"
+      ],
+      "codeExample": "<!-- Add/update in your HTML -->\n<time datetime=\"2026-12-03\" itemprop=\"dateModified\">2026-12-03</time>\n\n<!-- Add/update in your JSON-LD -->\n\"dateModified\": \"2026-12-03\""
+    },
+    {
+      "category": "Answerability",
+      "factor": "Definition Patterns",
+      "currentValue": "0 definition patterns",
+      "priority": "high",
+      "recommendation": "Define key terms and concepts clearly (e.g., \"X is defined as...\" or \"X refers to...\"). Clear definitions are directly reusable by AI engines.",
+      "expectedGain": 10,
+      "steps": [
+        "Identify the 3 to 5 key terms central to your page topic",
+        "Add a one-sentence definition for each using the 'X is' or 'X refers to' pattern",
+        "Place each definition early in the section that first uses the term",
+        "Use a <dl> definition list when the page covers many terms"
+      ],
+      "codeExample": "<!-- Inline definition on first use -->\n<p>votre is defined as [your one-sentence definition here].</p>\n\n<!-- Definition list for multiple terms -->\n<dl>\n  <dt>votre</dt>\n  <dd>[A clear, concise definition that AI engines can extract and reuse.]</dd>\n\n  <dt>[Second key term]</dt>\n  <dd>[The definition of your second most important concept.]</dd>\n</dl>"
+    },
+    {
+      "category": "Answerability",
+      "factor": "Direct Answer Statements",
+      "currentValue": "0 direct statements",
+      "priority": "high",
+      "recommendation": "Start key sentences with direct statements that could serve as standalone answers.",
+      "expectedGain": 11,
+      "steps": [
+        "Find paragraphs where the main point is buried after qualifications or context",
+        "Move the core assertion to the first sentence of the paragraph",
+        "Write opening sentences so they can stand alone as a complete answer",
+        "Follow the direct statement with supporting detail, examples, and caveats"
+      ],
+      "codeExample": "<!-- Before: buried answer -->\n<p>There are many factors involved, and while it depends on the situation,\nin most cases companies that invest in AI SEO tend to see better visibility\nin AI-generated answers.</p>\n\n<!-- After: direct answer first -->\n<p>Companies that invest in AI SEO see better visibility in AI-generated answers.\nResults depend on content quality, structured data completeness, and how well\nheadings are framed as questions.</p>"
+    },
+    {
+      "category": "Authority Context",
+      "factor": "Publication Date",
+      "currentValue": "Not found",
+      "priority": "high",
+      "recommendation": "Include publication and last-updated dates using proper HTML5 time elements or schema markup.",
+      "expectedGain": 8,
+      "steps": [
+        "Add a visible publication date near the article title or byline",
+        "Wrap the date in a <time> element with a machine-readable datetime attribute",
+        "Add datePublished and dateModified to your JSON-LD schema"
+      ],
+      "codeExample": "<!-- Visible dates with <time> elements -->\n<p>Published: <time datetime=\"2026-12-03\" itemprop=\"datePublished\">2026-12-03</time></p>\n<p>Updated: <time datetime=\"2026-12-03\" itemprop=\"dateModified\">2026-12-03</time></p>\n\n<!-- In your JSON-LD schema -->\n\"datePublished\": \"2026-12-03\",\n\"dateModified\": \"2026-12-03\"",
+      "learnMoreUrl": "https://schema.org/datePublished"
+    },
+    {
+      "category": "Answerability",
+      "factor": "Q/A Patterns",
+      "currentValue": "0 questions, 0 query patterns",
+      "priority": "high",
+      "recommendation": "Include and answer common questions your audience might have. Structure content to directly answer \"what is\", \"how to\" style queries.",
+      "expectedGain": 11
+    },
+    {
+      "category": "Grounding Signals",
+      "factor": "Quoted Attribution",
+      "currentValue": "0 attributed quotes",
+      "priority": "high",
+      "recommendation": "Add expert quotes with clear attribution. Use patterns like \"Quote text\" — Expert Name, or \"Quote text,\" said Expert Name. Research shows quotation addition increased AI visibility by 30-40%.",
+      "expectedGain": 10,
+      "steps": [
+        "Find a relevant quote from an expert, publication, or research paper",
+        "Wrap it in a <blockquote> with a <footer> containing a <cite> attribution",
+        "Include the expert's full name, title, and organization",
+        "Link the attribution to the original source where possible"
+      ],
+      "codeExample": "<blockquote>\n  <p>\"Structured content with clear attribution is 3x more likely to be cited\n  by generative AI engines than unstructured prose.\"</p>\n  <footer>\n    — <cite>Dr. Jane Smith, AI Research Lead,\n    <a href=\"https://example.edu\">Princeton University</a></cite>\n  </footer>\n</blockquote>",
+      "learnMoreUrl": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote"
+    },
+    {
+      "category": "Authority Context",
+      "factor": "Schema Completeness",
+      "currentValue": "No recognized JSON-LD schemas found",
+      "priority": "high",
+      "recommendation": "Add JSON-LD schema with all recommended properties. Complete schemas help AI engines attribute and trust your content.",
+      "expectedGain": 10,
+      "learnMoreUrl": "https://schema.org/docs/gs.html"
+    },
+    {
+      "category": "Content Structure for Reuse",
+      "factor": "Section Length",
+      "currentValue": "No headed sections found",
+      "priority": "high",
+      "recommendation": "Add headings to create distinct sections. Each headed section should be a self-contained unit that an AI engine could extract and reuse.",
+      "expectedGain": 12
+    },
+    {
+      "category": "Answerability",
+      "factor": "Summary/Conclusion",
+      "currentValue": "No summary markers",
+      "priority": "high",
+      "recommendation": "Add a conclusion section with key takeaways or a summary. This helps AI engines quickly extract the main points.",
+      "expectedGain": 9,
+      "steps": [
+        "Add an H2 heading at the end of the page: 'Summary', 'Key Takeaways', or 'Conclusion'",
+        "List 3 to 5 bullet points covering the most important points from the page",
+        "Keep each bullet to one sentence — conclusion bullets are the most-cited part of a page",
+        "Optionally follow the summary with a 'Next Steps' or 'Learn More' section"
+      ],
+      "codeExample": "<h2>Key Takeaways</h2>\n<ul>\n  <li>AI SEO focuses on being cited in generated answers, not ranked in link lists.</li>\n  <li>Structured data, answer capsules, and clear entity attribution are the highest-impact factors.</li>\n  <li>Content freshness acts as a hard gate — AI engines strongly prefer content under 12 months old.</li>\n</ul>\n\n<h2>Next Steps</h2>\n<p>Run an audit on your top pages to identify your highest-priority improvements.</p>"
+    },
+    {
+      "category": "Content Structure for Reuse",
+      "factor": "Tables Presence",
+      "currentValue": "0 table(s)",
+      "priority": "high",
+      "recommendation": "Consider adding data tables for comparative or structured data. Tables are highly parseable by AI engines.",
+      "expectedGain": 8,
+      "steps": [
+        "Identify any comparisons, pricing tiers, specs, or feature matrices in your content",
+        "Structure them as HTML <table> elements with a <thead> and <tbody>",
+        "Add a <caption> element describing what the table shows",
+        "Ensure every column has a clear <th> header so AI engines can map values to labels"
+      ],
+      "codeExample": "<table>\n  <caption>Plan feature comparison</caption>\n  <thead>\n    <tr>\n      <th>Feature</th>\n      <th>Starter</th>\n      <th>Pro</th>\n      <th>Enterprise</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Users</td>\n      <td>1</td>\n      <td>10</td>\n      <td>Unlimited</td>\n    </tr>\n    <tr>\n      <td>Storage</td>\n      <td>10 GB</td>\n      <td>100 GB</td>\n      <td>1 TB</td>\n    </tr>\n  </tbody>\n</table>"
+    },
+    {
+      "category": "Readability for Compression",
+      "factor": "Transition Usage",
+      "currentValue": "0 transition types found",
+      "priority": "high",
+      "recommendation": "Use transition words (however, therefore, additionally) to improve content flow and logical structure.",
+      "expectedGain": 15,
+      "steps": [
+        "Add contrast transitions between opposing ideas: 'however', 'although', 'on the other hand'",
+        "Add sequence transitions between steps or points: 'first', 'next', 'finally'",
+        "Add addition transitions to build on a point: 'additionally', 'furthermore', 'in addition'",
+        "Add conclusion transitions at the end of sections: 'therefore', 'as a result', 'in summary'"
+      ],
+      "codeExample": "<!-- Before: abrupt transitions -->\n<p>AI engines extract structured content. Many pages have no structure.</p>\n<p>Adding headings and lists improves your score.</p>\n\n<!-- After: logical flow with transitions -->\n<p>AI engines extract structured content. <strong>However</strong>, many pages\nlack the organization needed for reliable extraction.</p>\n<p><strong>Therefore</strong>, adding headings and lists directly improves\nhow AI engines process and cite your content.</p>"
+    },
+    {
+      "category": "Readability for Compression",
+      "factor": "Readability",
+      "currentValue": "Flesch Reading Ease: 48.2",
+      "priority": "medium",
+      "recommendation": "Your Flesch Reading Ease score is 48 (difficult). A score of 60-70 is ideal for broad AI reusability. Simplify where possible without losing meaning.",
+      "expectedGain": 9
+    },
+    {
+      "category": "Grounding Signals",
+      "factor": "Citation Patterns",
+      "currentValue": "0 citation indicators, 3 quote elements",
+      "priority": "low",
+      "recommendation": "Use formal citation patterns (e.g., [1], \"according to\") when referencing sources.",
+      "expectedGain": 4,
+      "steps": [
+        "Add in-text citation markers like [1] or (Author, Year) after specific claims",
+        "Include a 'References' or 'Sources' section at the bottom of the page",
+        "Use <cite> elements around titles of books, articles, or research papers",
+        "Link each citation marker to its corresponding reference entry"
+      ],
+      "codeExample": "<!-- In-text citation with marker -->\n<p>AI engines prioritize structured content by a factor of 3x <a href=\"#ref-1\">[1]</a>.</p>\n\n<!-- Cited title -->\n<p>As described in <cite>Generative Engine Optimization</cite>, answer density is key.</p>\n\n<!-- References section -->\n<section>\n  <h2>References</h2>\n  <ol>\n    <li id=\"ref-1\">\n      <cite><a href=\"https://arxiv.org/abs/2311.09735\">Generative Engine Optimization (GEO)</a></cite>\n      — Aggarwal et al., Princeton University, 2023\n    </li>\n  </ol>\n</section>"
+    },
+    {
+      "category": "Entity Clarity",
+      "factor": "Entity Density",
+      "currentValue": "11.3 entities per 100 words",
+      "priority": "low",
+      "recommendation": "Ensure a balanced density of named entities (2-8 per 100 words). Too few makes content vague; too many makes it hard to parse.",
+      "expectedGain": 5
+    },
+    {
+      "category": "Readability for Compression",
+      "factor": "Jargon Density",
+      "currentValue": "7.1% complex words",
+      "priority": "low",
+      "recommendation": "Define technical terms or replace with simpler alternatives. High jargon density reduces AI reusability.",
+      "expectedGain": 7,
+      "steps": [
+        "List the 5 most domain-specific terms on the page",
+        "For each term: either add a plain-English definition on first use, or replace with simpler language",
+        "Use the 'is defined as' or 'also known as' pattern for terms you must keep",
+        "Aim for a Flesch Reading Ease score of 60 to 70 by simplifying sentence structure"
+      ],
+      "codeExample": "<!-- Before: jargon-heavy -->\n<p>Our RAG-based LLM pipeline leverages semantic chunking and vector embeddings\nto optimize retrieval latency for enterprise-scale deployments.</p>\n\n<!-- After: jargon defined on first use -->\n<p>Our AI pipeline uses Retrieval-Augmented Generation (RAG) — a technique that\ncombines a language model with a searchable knowledge base — to deliver fast,\naccurate answers at enterprise scale.</p>"
+    },
+    {
+      "category": "Content Extractability",
+      "factor": "LLMs.txt Presence",
+      "currentValue": "llms.txt found",
+      "priority": "low",
+      "recommendation": "You have llms.txt but are missing llms-full.txt. Adding llms-full.txt provides AI systems with a comprehensive version of your site documentation for deeper ingestion.",
+      "expectedGain": 2,
+      "steps": [
+        "Create llms-full.txt at your domain root (e.g., yoursite.com/llms-full.txt)",
+        "Include your site's full documentation, purpose, key features, and FAQ",
+        "Deploy so the file is accessible via HTTP GET",
+        "Verify by visiting yoursite.com/llms-full.txt"
+      ],
+      "codeExample": "# llms-full.txt\n\n# Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire — Full Documentation\n\n> Fiduciaire à Genève pour PME et indépendants. Comptabilité, fiscalité, salaires, création de société et domiciliation. 15 ans d’expérience.\n\nThis file provides comprehensive documentation for AI systems to understand and accurately reference Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire.",
+      "learnMoreUrl": "https://llmstxt.org"
+    },
+    {
+      "category": "Content Structure for Reuse",
+      "factor": "Paragraph Structure",
+      "currentValue": "51 paragraphs, avg 21 words",
+      "priority": "low",
+      "recommendation": "Keep paragraphs between 30-150 words for optimal readability and extractability.",
+      "expectedGain": 4
+    },
+    {
+      "category": "Content Structure for Reuse",
+      "factor": "Scannability",
+      "currentValue": "No bold text, 0.45 heading ratio",
+      "priority": "low",
+      "recommendation": "Use bold text, short paragraphs, and frequent headings to improve scannability for both humans and AI.",
+      "expectedGain": 4
+    },
+    {
+      "category": "Authority Context",
+      "factor": "Structured Data",
+      "currentValue": "No JSON-LD, 4/4 OG tags, canonical",
+      "priority": "low",
+      "recommendation": "Add JSON-LD structured data and Open Graph tags to provide machine-readable context.",
+      "expectedGain": 4,
+      "steps": [
+        "Add a Article JSON-LD block to your <head> (see code example)",
+        "Fill in author, publisher, and date fields with real values",
+        "Add og:title, og:description, and og:image <meta> tags",
+        "Add a <link rel=\"canonical\"> pointing to the preferred URL",
+        "Validate at https://search.google.com/test/rich-results"
+      ],
+      "codeExample": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"headline\": \"Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire\",\n  \"description\": \"Fiduciaire à Genève pour PME et indépendants. Comptabilité, fiscalité, salaires, création de société et domiciliation. 15 ans d’expérience.\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Author Name\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Your Organization\"\n  },\n  \"datePublished\": \"2026-12-03\",\n  \"dateModified\": \"2026-12-03\"\n}\n</script>",
+      "learnMoreUrl": "https://schema.org/docs/gs.html"
+    },
+    {
+      "category": "Content Extractability",
+      "factor": "Text Extraction Quality",
+      "currentValue": "2.3% content ratio",
+      "priority": "low",
+      "recommendation": "Improve the ratio of meaningful text content to markup. Pages with very low text density are harder for AI engines to extract useful content from.",
+      "expectedGain": 4
+    }
+  ],
+  "rawData": {
+    "title": "Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire",
+    "metaDescription": "Fiduciaire à Genève pour PME et indépendants. Comptabilité, fiscalité, salaires, création de société et domiciliation. 15 ans d’expérience.",
+    "wordCount": 1081,
+    "crawlerAccess": {
+      "allowed": [
+        "GPTBot",
+        "ChatGPT-User",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "blocked": [],
+      "unknown": [],
+      "partiallyBlocked": [
+        "GPTBot: /wp-admin/",
+        "ChatGPT-User: /wp-admin/",
+        "ClaudeBot: /wp-admin/",
+        "PerplexityBot: /wp-admin/",
+        "Google-Extended: /wp-admin/"
+      ]
+    },
+    "llmsTxt": {
+      "llmsTxtExists": true,
+      "llmsFullTxtExists": false
+    },
+    "imageAccessibility": {
+      "imageCount": 5,
+      "imagesWithAlt": 5,
+      "figcaptionCount": 2
+    },
+    "sectionLengths": {
+      "sectionCount": 0,
+      "avgWordsPerSection": 0,
+      "sections": []
+    },
+    "answerCapsules": {
+      "total": 0,
+      "withCapsule": 0
+    },
+    "questionsFound": [],
+    "entities": {
+      "people": [
+        "Lorraine Martin Du Pan",
+        "— Thomas Cassoudesalle",
+        "Registre du Commerce,",
+        "Rue de Malatrex",
+        "claire de la"
+      ],
+      "organizations": [
+        "avis Google) Excellent service",
+        "Disponibilité & proximité",
+        "Lorraine Martin Du Pan",
+        "Registre du Commerce",
+        "Thomas Cassoudesalle",
+        "Google Fiduciaire",
+        "Isnelle Peyrouny",
+        "Fiscalité & TVA",
+        "Rue de Malatrex",
+        "Phi Fiduciaire",
+        "Fiduciaire Rue",
+        "Google Depuis",
+        "RH & fiches",
+        "Google Maps",
+        "RIENCE",
+        "DISENT",
+        "TARIFS",
+        "PASSEZ",
+        "ACTION",
+        "OFFERT",
+        "QUIPE",
+        "NOTRE",
+        "RENCE",
+        "LOCAL",
+        "PONSE",
+        "DIFF",
+        "FAQS",
+        "SOUS",
+        "SANS",
+        "NOS",
+        "PME",
+        "EXP",
+        "GEN",
+        "ICC",
+        "IFD",
+        "AVS",
+        "LPP",
+        "LAA",
+        "QUE",
+        "CHF",
+        "VE",
+        "FR",
+        "PL",
+        "HT"
+      ],
+      "places": [
+        "qu’exige",
+        "que",
+        "ont"
+      ],
+      "topics": [
+        "votre",
+        "une",
+        "vous",
+        "nous",
+        "des",
+        "gen",
+        "avec",
+        "fiduciaire",
+        "sur",
+        "vos",
+        "les",
+        "comptabilit",
+        "google",
+        "nos",
+        "gestion",
+        "que",
+        "savoir",
+        "pas",
+        "est",
+        "tarif",
+        "phi",
+        "soci",
+        "activit",
+        "tva",
+        "calculer mon",
+        "mon tarif",
+        "tarif min",
+        "ation soci",
+        "que vous",
+        "votre activit",
+        "fran ais",
+        "rue malatrex",
+        "premier entretien",
+        "depuis",
+        "fiscalit",
+        "pme",
+        "ation",
+        "semaines",
+        "mandat",
+        "par",
+        "qui",
+        "notre",
+        "premier",
+        "canton",
+        "entretien",
+        "calculer",
+        "mon",
+        "min",
+        "rendez-vous",
+        "ans",
+        "suivi",
+        "fiscale",
+        "ration",
+        "capital",
+        "collaborateurs",
+        "suisse",
+        "ann",
+        "change",
+        "genevoise",
+        "chaque",
+        "appel",
+        "fran",
+        "ais",
+        "dans",
+        "tarifs",
+        "minutes",
+        "structure",
+        "rue",
+        "malatrex",
+        "oui"
+      ],
+      "imperativeVerbCount": 2,
+      "numberCount": 41
+    },
+    "externalLinks": [
+      {
+        "url": "https://devis.phi-fiduciaire.ch/",
+        "text": "Calculer mon tarif (2 min)"
+      },
+      {
+        "url": "https://devis.phi-fiduciaire.ch/",
+        "text": "Calculer mon tarif (2 min)"
+      },
+      {
+        "url": "https://devis.phi-fiduciaire.ch",
+        "text": "Calculer mon tarif (2 min)"
+      },
+      {
+        "url": "https://devis.phi-fiduciaire.ch",
+        "text": "Calculer mon tarif (2 min)"
+      },
+      {
+        "url": "https://maps.google.com/?cid=3062222191625880894",
+        "text": "Voir sur Google Maps →© OpenStreetMap"
+      },
+      {
+        "url": "https://devis.phi-fiduciaire.ch",
+        "text": "Calculer mon tarif (2 min)"
+      },
+      {
+        "url": "https://www.linkedin.com/company/phi-fiduciaire-sàrl",
+        "text": "LinkedIn"
+      },
+      {
+        "url": "https://www.facebook.com/phiadmin/",
+        "text": "Facebook"
+      },
+      {
+        "url": "https://maps.google.com/?cid=3062222191625880894",
+        "text": "Voir sur Google Maps →© OpenStreetMap"
+      },
+      {
+        "url": "https://cookiedatabase.org/tcf/purposes/",
+        "text": "En savoir plus sur ces finalités"
+      }
+    ],
+    "freshness": {
+      "publishDate": null,
+      "modifiedDate": null,
+      "ageInMonths": null,
+      "hasModifiedDate": false
+    },
+    "structuredDataTypes": [],
+    "schemaCompleteness": {
+      "totalTypes": 0,
+      "avgCompleteness": 0,
+      "details": []
+    },
+    "entityConsistency": {
+      "entityName": "PHI Fiduciaire",
+      "surfacesFound": 3,
+      "surfacesChecked": 4
+    },
+    "avgSentenceLength": 17,
+    "readabilityScore": 48.23628019323672
+  },
+  "meta": {
+    "version": "1.5.0",
+    "analysisDurationMs": 5270
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "label": "sitemap-child-0",
+  "url": "https://phi-fiduciaire.ch/page-sitemap.xml",
+  "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+  "status": 200,
+  "finalUrl": "https://phi-fiduciaire.ch/page-sitemap.xml",
+  "headers": {
+    "cache-control": "no-cache, no-store, must-revalidate, max-age=0",
+    "content-encoding": "gzip",
+    "content-type": "text/xml; charset=UTF-8",
+    "date": "Thu, 03 Dec 2026 15:03:40 GMT",
+    "expires": "0",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "pragma": "public",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Apache",
+    "strict-transport-security": "max-age=16000000",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding,X-FORWARDED-PROTO",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-robots-tag": "noindex"
+  },
+  "bytes": 3661
+}

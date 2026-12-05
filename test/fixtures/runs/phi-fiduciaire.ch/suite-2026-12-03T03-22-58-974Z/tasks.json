@@ -1,0 +1,338 @@
+[
+  {
+    "id": "META-01",
+    "title": "Supply missing social preview images",
+    "priority": "P2",
+    "confidence": "confirmed observation",
+    "owner": "WordPress / SEO",
+    "effort": "Typically a shared-template change; verify each listed URL",
+    "affectedUrls": [
+      "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+      "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+      "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+      "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "https://phi-fiduciaire.ch/informations-legales/",
+      "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/choisir-forme-juridique/",
+      "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+      "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+      "https://phi-fiduciaire.ch/services/"
+    ],
+    "evidence": [
+      {
+        "url": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+        "path": "verification.json#/pages/2",
+        "source": "verification/1.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+        "path": "verification.json#/pages/5",
+        "source": "verification/5.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+        "path": "verification.json#/pages/6",
+        "source": "verification/7.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+        "path": "verification.json#/pages/7",
+        "source": "verification/8.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+        "path": "verification.json#/pages/8",
+        "source": "verification/6.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/informations-legales/",
+        "path": "verification.json#/pages/9",
+        "source": "verification/10.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/choisir-forme-juridique/",
+        "path": "verification.json#/pages/10",
+        "source": "verification/11.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+        "path": "verification.json#/pages/11",
+        "source": "verification/9.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+        "path": "verification.json#/pages/13",
+        "source": "verification/13.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/",
+        "path": "verification.json#/pages/14",
+        "source": "verification/15.body"
+      }
+    ],
+    "fix": "Configure a suitable default og:image and page-specific overrides; align twitter:image where appropriate.",
+    "acceptance": "Each affected page emits an absolute image URL that returns HTTP 200 with an image Content-Type. Verify the image and preview, not just tag presence."
+  },
+  {
+    "id": "HTML-01",
+    "title": "Add a main content landmark",
+    "priority": "P2",
+    "confidence": "confirmed observation",
+    "owner": "Front-end / accessibility",
+    "effort": "Estimate after template review",
+    "affectedUrls": [
+      "https://phi-fiduciaire.ch/",
+      "https://phi-fiduciaire.ch/faqs/",
+      "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+      "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+      "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+      "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "https://phi-fiduciaire.ch/informations-legales/",
+      "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+      "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+      "https://phi-fiduciaire.ch/notre-fiduciaire/"
+    ],
+    "evidence": [
+      {
+        "url": "https://phi-fiduciaire.ch/",
+        "path": "verification.json#/pages/0",
+        "source": "verification/0.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/faqs/",
+        "path": "verification.json#/pages/4",
+        "source": "verification/4.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+        "path": "verification.json#/pages/5",
+        "source": "verification/5.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+        "path": "verification.json#/pages/6",
+        "source": "verification/7.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+        "path": "verification.json#/pages/7",
+        "source": "verification/8.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+        "path": "verification.json#/pages/8",
+        "source": "verification/6.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/informations-legales/",
+        "path": "verification.json#/pages/9",
+        "source": "verification/10.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+        "path": "verification.json#/pages/11",
+        "source": "verification/9.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+        "path": "verification.json#/pages/13",
+        "source": "verification/13.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/notre-fiduciaire/",
+        "path": "verification.json#/pages/16",
+        "source": "verification/14.body"
+      }
+    ],
+    "fix": "Wrap the actual primary page content in one main element or an appropriate main role. Keep shared header, navigation and footer outside it; preserve skip links.",
+    "acceptance": "Exactly one exposed main landmark and a working skip-link destination; no nested main landmarks."
+  },
+  {
+    "id": "SCHEMA-02",
+    "title": "Review Article markup on utility pages",
+    "priority": "P2",
+    "confidence": "Article markup confirmed; appropriateness requires editorial review",
+    "owner": "SEO / content",
+    "effort": "Estimate after template review",
+    "affectedUrls": [
+      "https://phi-fiduciaire.ch/services/",
+      "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "https://phi-fiduciaire.ch/politique-de-cookies/"
+    ],
+    "evidence": [
+      {
+        "url": "https://phi-fiduciaire.ch/services/",
+        "path": "verification.json#/pages/14",
+        "source": "verification/15.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/demande/creation-societe/",
+        "path": "verification.json#/pages/15",
+        "source": "verification/16.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/politique-de-cookies/",
+        "path": "verification.json#/pages/20",
+        "source": "verification/20.body"
+      }
+    ],
+    "fix": "Review schema defaults against the page purpose. Keep Article on actual editorial guides; use appropriate page/service/collection semantics for utility pages. Verify authors rather than inventing them.",
+    "acceptance": "Utility pages are not represented as authored articles solely because of plugin defaults; actual editorial attribution matches visible, verified identities."
+  },
+  {
+    "id": "PERF-01",
+    "title": "Profile substantial inline CSS and classic scripts",
+    "priority": "P2",
+    "confidence": "source payload confirmed; user-visible impact unmeasured",
+    "owner": "Front-end / performance",
+    "effort": "Estimate after template review",
+    "affectedUrls": [
+      "https://phi-fiduciaire.ch/",
+      "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/",
+      "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/",
+      "https://phi-fiduciaire.ch/faqs/",
+      "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+      "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+      "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+      "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "https://phi-fiduciaire.ch/informations-legales/",
+      "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+      "https://phi-fiduciaire.ch/contact/",
+      "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+      "https://phi-fiduciaire.ch/services/",
+      "https://phi-fiduciaire.ch/notre-fiduciaire/"
+    ],
+    "evidence": [
+      {
+        "url": "https://phi-fiduciaire.ch/",
+        "path": "verification.json#/pages/0",
+        "source": "verification/0.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/",
+        "path": "verification.json#/pages/1",
+        "source": "verification/2.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+        "path": "verification.json#/pages/2",
+        "source": "verification/1.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/",
+        "path": "verification.json#/pages/3",
+        "source": "verification/3.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/faqs/",
+        "path": "verification.json#/pages/4",
+        "source": "verification/4.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+        "path": "verification.json#/pages/5",
+        "source": "verification/5.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+        "path": "verification.json#/pages/6",
+        "source": "verification/7.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+        "path": "verification.json#/pages/7",
+        "source": "verification/8.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+        "path": "verification.json#/pages/8",
+        "source": "verification/6.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/informations-legales/",
+        "path": "verification.json#/pages/9",
+        "source": "verification/10.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+        "path": "verification.json#/pages/11",
+        "source": "verification/9.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/contact/",
+        "path": "verification.json#/pages/12",
+        "source": "verification/12.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+        "path": "verification.json#/pages/13",
+        "source": "verification/13.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/",
+        "path": "verification.json#/pages/14",
+        "source": "verification/15.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/notre-fiduciaire/",
+        "path": "verification.json#/pages/16",
+        "source": "verification/14.body"
+      }
+    ],
+    "fix": "Measure representative pages in a real browser. Identify unused/repeated widget assets and test scoped loading or cacheable styles. Do not indiscriminately defer dependent scripts.",
+    "acceptance": "Save before/after browser traces and transferred bytes; show improvement without breaking menus, accordions, forms or consent. Source counts alone do not prove a Core Web Vitals failure."
+  },
+  {
+    "id": "PERF-02",
+    "title": "Verify reserved space for images without dimensions",
+    "priority": "P3",
+    "confidence": "missing attributes confirmed; layout impact unmeasured",
+    "owner": "Front-end / accessibility",
+    "effort": "Estimate after template review",
+    "affectedUrls": [
+      "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/",
+      "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/"
+    ],
+    "evidence": [
+      {
+        "url": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/",
+        "path": "verification.json#/pages/1",
+        "source": "verification/2.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+        "path": "verification.json#/pages/2",
+        "source": "verification/1.body"
+      },
+      {
+        "url": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/",
+        "path": "verification.json#/pages/3",
+        "source": "verification/3.body"
+      }
+    ],
+    "fix": "Check CSS dimensions/aspect ratios first. Where space is not reserved, fix the shared image/icon component. Preserve empty alt for genuinely decorative icons.",
+    "acceptance": "A browser confirms stable reserved space and correct layout. Missing width/height alone is not proof of layout shift."
+  },
+  {
+    "id": "UX-01",
+    "title": "Check heading and fallback on noindex utility pages",
+    "priority": "P3",
+    "confidence": "source heading absent; rendered experience untested",
+    "owner": "Forms / accessibility",
+    "effort": "Estimate after template review",
+    "affectedUrls": [
+      "https://phi-fiduciaire.ch/demande/creation-societe/"
+    ],
+    "evidence": [
+      {
+        "url": "https://phi-fiduciaire.ch/demande/creation-societe/",
+        "path": "verification.json#/pages/15",
+        "source": "verification/16.body"
+      }
+    ],
+    "fix": "Inspect the rendered utility experience, keyboard flow, labels and non-JavaScript fallback. Preserve intentional noindex directives.",
+    "acceptance": "The rendered flow has an accessible heading and usable controls. Indexing intent remains deliberate."
+  }
+]

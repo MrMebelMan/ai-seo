@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "url": "https://phi-fiduciaire.ch/",
+  "status_code": 403,
+  "status_ok": false,
+  "response_time_ms": 121,
+  "response_time_rating": "fast",
+  "content_length": 995,
+  "content_type": "text/html; charset=utf-8",
+  "ssl": {
+    "valid": true,
+    "expires": "Apr 24 23:59:59 2027 GMT",
+    "days_until_expiry": 142,
+    "issuer": "Sectigo Limited",
+    "subject": "phi-fiduciaire.ch",
+    "warning": null
+  },
+  "security_headers": {
+    "content-security-policy": null,
+    "strict-transport-security": "max-age=16000000",
+    "x-frame-options": null,
+    "x-content-type-options": null,
+    "referrer-policy": null,
+    "permissions-policy": null
+  },
+  "missing_security_headers": [
+    "content-security-policy",
+    "x-frame-options",
+    "x-content-type-options",
+    "referrer-policy",
+    "permissions-policy"
+  ],
+  "server": "Apache",
+  "redirects": [],
+  "health": "issues_found",
+  "issues": [
+    "HTTP 403 — site is not responding correctly",
+    "Missing 5 security headers"
+  ]
+}

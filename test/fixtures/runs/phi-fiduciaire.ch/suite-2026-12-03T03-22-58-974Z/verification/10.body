@@ -1,0 +1,1433 @@
+<!doctype html>
+<html lang="fr-FR" prefix="og: https://ogp.me/ns#">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<script class="cmplz-native" id="phi-consent">
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){
+	function ck(n){var m=document.cookie.match('(?:^|; )cmplz_'+n+'=([^;]*)');return m?m[1]:null;}
+	function st(ok){return ok?'granted':'denied';}
+	function upd(s,m){gtag('consent','update',{analytics_storage:st(s),ad_storage:st(m),ad_user_data:st(m),ad_personalization:st(m)});}
+	var gtm=false;
+	function load(){if(gtm){return;}gtm=true;dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var j=document.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-MT5MMLZP';(document.head||document.documentElement).appendChild(j);}
+	function clr(s,m){document.cookie.split('; ').forEach(function(c){var n=c.split('=')[0];if((!s&&/^_ga/.test(n))||(!m&&/^(_gcl_|__hs|hubspotutk)/.test(n))){['','; domain=phi-fiduciaire.ch','; domain='+location.hostname].forEach(function(d){document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/'+d;});}});}
+	gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
+	gtag('set','ads_data_redaction',true);
+	var s=ck('statistics')==='allow',m=ck('marketing')==='allow';
+	if(s||m){upd(s,m);load();}
+	clr(s,m);
+	function fromCats(c){c=c||[];var s=c.indexOf('statistics')>-1,m=c.indexOf('marketing')>-1;upd(s,m);if(s||m){load();}clr(s,m);dataLayer.push({event:'phi_consent_update',consent_statistics:s,consent_marketing:m});}
+	document.addEventListener('cmplz_fire_categories',function(e){fromCats(e.detail&&e.detail.categories);});
+	document.addEventListener('cmplz_revoke',function(){fromCats([]);});
+})();
+</script>
+	
+<!-- Optimisation des moteurs de recherche par Rank Math - https://rankmath.com/ -->
+<link media="all" href="https://phi-fiduciaire.ch/wp-content/cache/autoptimize/css/autoptimize_4211c24eb0b0fae4f2eb595694f021e2.css" rel="stylesheet"><title>Mentions légales &amp; Confidentialité | PHI Fiduciaire Genève</title>
+<meta name="description" content="Mentions légales, politique de confidentialité et protection des données de PHI Fiduciaire Sàrl — fiduciaire à Genève, conforme à la LPD révisée 2023."/>
+<meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://phi-fiduciaire.ch/informations-legales/" />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Mentions légales &amp; Confidentialité | PHI Fiduciaire Genève" />
+<meta property="og:description" content="Mentions légales, politique de confidentialité et protection des données de PHI Fiduciaire Sàrl — fiduciaire à Genève, conforme à la LPD révisée 2023." />
+<meta property="og:url" content="https://phi-fiduciaire.ch/informations-legales/" />
+<meta property="og:site_name" content="PHI Fiduciaire" />
+<meta property="article:publisher" content="https://www.facebook.com/phiadmin/" />
+<meta property="og:updated_time" content="2026-11-08T22:34:59+00:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mentions légales &amp; Confidentialité | PHI Fiduciaire Genève" />
+<meta name="twitter:description" content="Mentions légales, politique de confidentialité et protection des données de PHI Fiduciaire Sàrl — fiduciaire à Genève, conforme à la LPD révisée 2023." />
+<meta name="twitter:label1" content="Temps de lecture" />
+<meta name="twitter:data1" content="7 minutes" />
+<!-- /Extension Rank Math WordPress SEO -->
+
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel="alternate" type="application/rss+xml" title="PHI Fiduciaire &raquo; Flux" href="https://phi-fiduciaire.ch/feed/" />
+<link rel="alternate" type="application/rss+xml" title="PHI Fiduciaire &raquo; Flux des commentaires" href="https://phi-fiduciaire.ch/comments/feed/" />
+<link rel="preload" href="https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProRoman.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProHeavy.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="https://phi-fiduciaire.ch/wp-content/uploads/fonts/cormorant-garamond-300.woff2" as="font" type="font/woff2" crossorigin>
+<style id="phi-cormorant">
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300;font-display:swap;src:url(https://phi-fiduciaire.ch/wp-content/uploads/fonts/cormorant-garamond-300.woff2) format('woff2');}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300;font-display:swap;src:url(https://phi-fiduciaire.ch/wp-content/uploads/fonts/cormorant-garamond-300-italic.woff2) format('woff2');}
+</style>
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://phi-fiduciaire.ch/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fphi-fiduciaire.ch%2Finformations-legales%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://phi-fiduciaire.ch/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fphi-fiduciaire.ch%2Finformations-legales%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--avenir-lt-pro: "Avenir LT Pro";--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-avenir-lt-pro-font-family{font-family: var(--wp--preset--font-family--avenir-lt-pro) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+
+
+
+
+<style id="elementor-frontend-inline-css">
+.elementor-kit-12{--e-global-color-primary:#1B3F3F;--e-global-color-secondary:#54595F;--e-global-color-text:#7A7A7A;--e-global-color-accent:#236F6F;--e-global-color-ec05465:#F5F5F5;--e-global-color-d4e073e:#1B3F3F;--e-global-color-5f1f623:#236F6F;--e-global-color-1dccba1:#EF3A24;--e-global-color-42ec70c:#FFFFFF;--e-global-color-39fe3d4:#CFCFCF;--e-global-color-74371de:#C2C2C2;--e-global-color-abbb152:#353535;--e-global-color-09a661e:#F8F6F2;--e-global-color-f86e72f:#F4F1EB;--e-global-color-fba02ad:#F8F6F22E;--e-global-color-0de46b1:#F8F6F21F;--e-global-typography-primary-font-weight:400;--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-weight:400;font-family:"Avenir LT Pro";font-size:16px;letter-spacing:0px;}.elementor-kit-12 e-page-transition{background-color:#FFBC7D;}.elementor-kit-12 a{font-family:"Avenir LT Pro";}.elementor-kit-12 h1{font-family:"Cormorant Garamond";}.elementor-kit-12 h2{font-family:"Cormorant Garamond";font-weight:300;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}.elementor-widget:not(:last-child){--kit-widget-spacing:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}.site-header .site-branding{flex-direction:column;align-items:stretch;}.site-header{padding-inline-end:0px;padding-inline-start:0px;}.site-footer .site-branding{flex-direction:column;align-items:stretch;}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Avenir LT Pro';
+	font-style: normal;
+	font-weight: 400;
+	font-display: auto;
+	src: url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProRoman.woff') format('woff');
+}
+@font-face {
+	font-family: 'Avenir LT Pro';
+	font-style: italic;
+	font-weight: 400;
+	font-display: auto;
+	src: url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProBookOblique.woff') format('woff');
+}
+@font-face {
+	font-family: 'Avenir LT Pro';
+	font-style: normal;
+	font-weight: 700;
+	font-display: auto;
+	src: url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProHeavy.woff') format('woff');
+}
+/* End Custom Fonts CSS */
+.elementor-2782 .elementor-element.elementor-element-d4a6d74{--display:flex;--min-height:0px;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--overlay-opacity:1;--border-radius:0px 0px 0px 0px;--margin-top:-172px;--margin-bottom:40px;--margin-left:0px;--margin-right:0px;--padding-top:231px;--padding-bottom:2px;--padding-left:0px;--padding-right:0px;}.elementor-2782 .elementor-element.elementor-element-d4a6d74::before, .elementor-2782 .elementor-element.elementor-element-d4a6d74 > .elementor-background-video-container::before, .elementor-2782 .elementor-element.elementor-element-d4a6d74 > .e-con-inner > .elementor-background-video-container::before, .elementor-2782 .elementor-element.elementor-element-d4a6d74 > .elementor-background-slideshow::before, .elementor-2782 .elementor-element.elementor-element-d4a6d74 > .e-con-inner > .elementor-background-slideshow::before, .elementor-2782 .elementor-element.elementor-element-d4a6d74 > .elementor-motion-effects-container > .elementor-motion-effects-layer::before{background-color:transparent;--background-overlay:'';background-image:linear-gradient(275grad, #1B3F3F00 0%, var( --e-global-color-d4e073e ) 69%);}.elementor-2782 .elementor-element.elementor-element-d54bb5e{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-widget-divider{--divider-color:var( --e-global-color-secondary );}.elementor-widget-divider .elementor-divider__text{color:var( --e-global-color-secondary );}.elementor-widget-divider.elementor-view-stacked .elementor-icon{background-color:var( --e-global-color-secondary );}.elementor-widget-divider.elementor-view-framed .elementor-icon, .elementor-widget-divider.elementor-view-default .elementor-icon{color:var( --e-global-color-secondary );border-color:var( --e-global-color-secondary );}.elementor-widget-divider.elementor-view-framed .elementor-icon, .elementor-widget-divider.elementor-view-default .elementor-icon svg{fill:var( --e-global-color-secondary );}.elementor-2782 .elementor-element.elementor-element-e79c858{--divider-border-style:solid;--divider-color:rgba(0,0,0,0);--divider-border-width:1px;}.elementor-2782 .elementor-element.elementor-element-e79c858 .elementor-divider-separator{width:35%;margin:0 auto;margin-left:0;}.elementor-2782 .elementor-element.elementor-element-e79c858 .elementor-divider{text-align:left;padding-block-start:15px;padding-block-end:15px;}.elementor-2782 .elementor-element.elementor-element-e79c858 .elementor-divider__text{color:var( --e-global-color-ec05465 );font-family:"Avenir LT Pro";font-size:15px;font-weight:400;letter-spacing:2.1px;}.elementor-widget-heading .elementor-heading-title{color:var( --e-global-color-primary );}.elementor-2782 .elementor-element.elementor-element-513a8b7{padding:0px 150px 0px 0px;}.elementor-2782 .elementor-element.elementor-element-513a8b7 .elementor-heading-title{font-family:"Cormorant Garamond";font-size:45px;font-weight:600;line-height:52px;letter-spacing:0px;word-spacing:0px;color:var( --e-global-color-ec05465 );}.elementor-widget-text-editor{color:var( --e-global-color-text );}.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:var( --e-global-color-primary );}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap, .elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap{color:var( --e-global-color-primary );border-color:var( --e-global-color-primary );}.elementor-2782 .elementor-element.elementor-element-21871b9{margin:1px 0px calc(var(--kit-widget-spacing, 0px) + 112px) 0px;text-align:start;font-family:"Avenir LT Pro";font-size:15px;font-weight:400;letter-spacing:0px;color:var( --e-global-color-39fe3d4 );}.elementor-2782 .elementor-element.elementor-element-66f7444{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2782 .elementor-element.elementor-element-1141bb2{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;border-style:solid;--border-style:solid;border-width:0px 0px 0.5px 0px;--border-top-width:0px;--border-right-width:0px;--border-bottom-width:0.5px;--border-left-width:0px;border-color:var( --e-global-color-39fe3d4 );--border-color:var( --e-global-color-39fe3d4 );--margin-top:-40px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;}.elementor-2782 .elementor-element.elementor-element-1141bb2:not(.elementor-motion-effects-element-type-background), .elementor-2782 .elementor-element.elementor-element-1141bb2 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-42ec70c );}.elementor-widget-nested-tabs.elementor-widget-n-tabs > .e-n-tabs[data-touch-mode='false'] > .e-n-tabs-heading > .e-n-tab-title[aria-selected="false"]:hover{background:var( --e-global-color-accent );}.elementor-widget-nested-tabs.elementor-widget-n-tabs > .e-n-tabs > .e-n-tabs-heading > .e-n-tab-title[aria-selected="true"], .elementor-widget-nested-tabs.elementor-widget-n-tabs > .e-n-tabs[data-touch-mode='true'] > .e-n-tabs-heading > .e-n-tab-title[aria-selected="false"]:hover{background:var( --e-global-color-accent );}.elementor-2782 .elementor-element.elementor-element-468e820{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;}.elementor-2782 .elementor-element.elementor-element-9e6eee6{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2782 .elementor-element.elementor-element-f5decf8{--display:flex;}.elementor-2782 .elementor-element.elementor-element-880aa18{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;border-style:solid;--border-style:solid;border-width:0px 0px 1px 0px;--border-top-width:0px;--border-right-width:0px;--border-bottom-width:1px;--border-left-width:0px;border-color:var( --e-global-color-39fe3d4 );--border-color:var( --e-global-color-39fe3d4 );}.elementor-2782 .elementor-element.elementor-element-91bad38 .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-1dccba1 );}.elementor-2782 .elementor-element.elementor-element-aa1fc89 .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-d4e073e );}.elementor-2782 .elementor-element.elementor-element-47ff966{--divider-border-style:solid;--divider-color:rgba(0,0,0,0);--divider-border-width:2px;margin:-26px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-2782 .elementor-element.elementor-element-47ff966 .elementor-divider-separator{width:22%;}.elementor-2782 .elementor-element.elementor-element-47ff966 .elementor-divider{padding-block-start:15px;padding-block-end:15px;}.elementor-2782 .elementor-element.elementor-element-686533a{margin:-17px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;padding:0px 0px 0px 0px;text-align:start;font-family:"Avenir LT Pro";font-size:15px;font-weight:400;letter-spacing:0px;color:var( --e-global-color-secondary );}.elementor-2782 .elementor-element.elementor-element-71f6776{margin:-35px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;font-family:"Avenir LT Pro";font-size:14px;font-weight:400;color:var( --e-global-color-secondary );}.elementor-2782 .elementor-element.elementor-element-90ff886{--display:flex;}.elementor-2782 .elementor-element.elementor-element-15dd86b{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2782 .elementor-element.elementor-element-551aae9{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;border-style:solid;--border-style:solid;border-width:0px 0px 1px 0px;--border-top-width:0px;--border-right-width:0px;--border-bottom-width:1px;--border-left-width:0px;border-color:var( --e-global-color-39fe3d4 );--border-color:var( --e-global-color-39fe3d4 );}.elementor-2782 .elementor-element.elementor-element-bfa97e6 .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-1dccba1 );}.elementor-2782 .elementor-element.elementor-element-3e6da95 .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-d4e073e );}.elementor-2782 .elementor-element.elementor-element-5329cd5{--divider-border-style:solid;--divider-color:rgba(0,0,0,0);--divider-border-width:2px;margin:-26px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-2782 .elementor-element.elementor-element-5329cd5 .elementor-divider-separator{width:22%;}.elementor-2782 .elementor-element.elementor-element-5329cd5 .elementor-divider{padding-block-start:15px;padding-block-end:15px;}.elementor-2782 .elementor-element.elementor-element-caf1719{margin:-17px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;padding:0px 0px 0px 0px;text-align:start;font-family:"Avenir LT Pro";font-size:15px;font-weight:400;letter-spacing:0px;color:var( --e-global-color-secondary );}.elementor-2782 .elementor-element.elementor-element-570b613{margin:-35px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;font-family:"Avenir LT Pro";font-size:14px;font-weight:400;color:var( --e-global-color-secondary );}.elementor-2782 .elementor-element.elementor-element-060cffc{--display:flex;}.elementor-2782 .elementor-element.elementor-element-fe6c569{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2782 .elementor-element.elementor-element-3c59fe7{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;border-style:solid;--border-style:solid;border-width:0px 0px 1px 0px;--border-top-width:0px;--border-right-width:0px;--border-bottom-width:1px;--border-left-width:0px;border-color:var( --e-global-color-39fe3d4 );--border-color:var( --e-global-color-39fe3d4 );}.elementor-2782 .elementor-element.elementor-element-a01b91b .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-1dccba1 );}.elementor-2782 .elementor-element.elementor-element-b844da5 .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-d4e073e );}.elementor-2782 .elementor-element.elementor-element-1a67cdf{--divider-border-style:solid;--divider-color:rgba(0,0,0,0);--divider-border-width:2px;margin:-26px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-2782 .elementor-element.elementor-element-1a67cdf .elementor-divider-separator{width:34%;}.elementor-2782 .elementor-element.elementor-element-1a67cdf .elementor-divider{padding-block-start:15px;padding-block-end:15px;}.elementor-2782 .elementor-element.elementor-element-bd6af85{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;font-family:"Avenir LT Pro";font-size:14px;font-weight:400;color:var( --e-global-color-secondary );}.elementor-2782 .elementor-element.elementor-element-49698ea{--display:flex;}.elementor-2782 .elementor-element.elementor-element-82f044d{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2782 .elementor-element.elementor-element-aa176f0{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;border-style:solid;--border-style:solid;border-width:0px 0px 1px 0px;--border-top-width:0px;--border-right-width:0px;--border-bottom-width:1px;--border-left-width:0px;border-color:var( --e-global-color-39fe3d4 );--border-color:var( --e-global-color-39fe3d4 );}.elementor-2782 .elementor-element.elementor-element-546dab3 .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-1dccba1 );}.elementor-2782 .elementor-element.elementor-element-0ad43dc .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-d4e073e );}.elementor-2782 .elementor-element.elementor-element-10dcf72{--divider-border-style:solid;--divider-color:rgba(0,0,0,0);--divider-border-width:2px;margin:-26px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-2782 .elementor-element.elementor-element-10dcf72 .elementor-divider-separator{width:22%;}.elementor-2782 .elementor-element.elementor-element-10dcf72 .elementor-divider{padding-block-start:15px;padding-block-end:15px;}.elementor-2782 .elementor-element.elementor-element-3e88c18{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;font-family:"Avenir LT Pro";font-size:14px;font-weight:400;color:var( --e-global-color-secondary );}.elementor-2782 .elementor-element.elementor-element-68dc2bb{--display:flex;}.elementor-2782 .elementor-element.elementor-element-36fb2a5{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;border-style:solid;--border-style:solid;border-width:0px 0px 1px 0px;--border-top-width:0px;--border-right-width:0px;--border-bottom-width:1px;--border-left-width:0px;border-color:var( --e-global-color-39fe3d4 );--border-color:var( --e-global-color-39fe3d4 );}.elementor-2782 .elementor-element.elementor-element-de24cff .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-1dccba1 );}.elementor-2782 .elementor-element.elementor-element-7daab5c .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-d4e073e );}.elementor-2782 .elementor-element.elementor-element-7a89a84{--divider-border-style:solid;--divider-color:rgba(0,0,0,0);--divider-border-width:2px;margin:-26px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-2782 .elementor-element.elementor-element-7a89a84 .elementor-divider-separator{width:22%;}.elementor-2782 .elementor-element.elementor-element-7a89a84 .elementor-divider{padding-block-start:15px;padding-block-end:15px;}.elementor-2782 .elementor-element.elementor-element-66ac9e9{margin:-0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;font-family:"Avenir LT Pro";font-size:14px;font-weight:400;color:var( --e-global-color-secondary );}.elementor-2782 .elementor-element.elementor-element-841ac4a{--n-tabs-direction:row;--n-tabs-heading-direction:column;--n-tabs-heading-width:18%;--n-tabs-title-flex-basis:content;--n-tabs-title-flex-shrink:initial;margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 50px) 0px;--n-tabs-heading-justify-content:flex-start;--n-tabs-title-width:initial;--n-tabs-title-height:initial;--n-tabs-title-align-items:flex-start;--n-tabs-heading-wrap:wrap;--n-tabs-title-justify-content:flex-start;--n-tabs-title-text-align:start;--n-tabs-title-padding-top:7px;--n-tabs-title-padding-right:7px;--n-tabs-title-padding-bottom:7px;--n-tabs-title-padding-left:7px;--n-tabs-title-font-size:12px;--n-tabs-title-color-active:var( --e-global-color-42ec70c );}.elementor-2782 .elementor-element.elementor-element-841ac4a > .e-n-tabs > .e-n-tabs-heading > .e-n-tab-title[aria-selected='false']:not( :hover ){background:var( --e-global-color-42ec70c );}.elementor-2782 .elementor-element.elementor-element-841ac4a.elementor-widget-n-tabs > .e-n-tabs[data-touch-mode='false'] > .e-n-tabs-heading > .e-n-tab-title[aria-selected="false"]:hover{background:var( --e-global-color-5f1f623 );border-style:solid;border-width:0px 0px 0px 1px;border-color:var( --e-global-color-1dccba1 );}.elementor-2782 .elementor-element.elementor-element-841ac4a.elementor-widget-n-tabs > .e-n-tabs > .e-n-tabs-heading > .e-n-tab-title[aria-selected="true"], .elementor-2782 .elementor-element.elementor-element-841ac4a.elementor-widget-n-tabs > .e-n-tabs[data-touch-mode='true'] > .e-n-tabs-heading > .e-n-tab-title[aria-selected="false"]:hover{background:var( --e-global-color-5f1f623 );border-style:solid;border-width:0px 0px 0px 1px;}.elementor-2782 .elementor-element.elementor-element-841ac4a.elementor-widget-n-tabs > .e-n-tabs > .e-n-tabs-heading > .e-n-tab-title[aria-selected="false"]:not( :hover ){border-style:solid;border-width:0px 0px 0px 1px;border-color:var( --e-global-color-39fe3d4 );}.elementor-2782 .elementor-element.elementor-element-841ac4a.elementor-widget-n-tabs > .e-n-tabs > .e-n-tabs-heading > :is( .e-n-tab-title > .e-n-tab-title-text, .e-n-tab-title ){font-family:"Avenir LT Pro";font-weight:400;}.elementor-2782 .elementor-element.elementor-element-841ac4a [data-touch-mode="false"] .e-n-tab-title[aria-selected="false"]:hover{--n-tabs-title-color-hover:var( --e-global-color-42ec70c );}:where( .elementor-2782 .elementor-element.elementor-element-841ac4a.elementor-widget-n-tabs > .e-n-tabs > .e-n-tabs-content ) > .e-con{--padding-top:0px;--padding-right:0px;--padding-bottom:0px;--padding-left:0px;}.elementor-2782 .elementor-element.elementor-element-b47f522{--display:flex;}.elementor-2782 .elementor-element.elementor-element-84768cd{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-2782 .elementor-element.elementor-element-b7c1e00{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;border-style:none;--border-style:none;}.elementor-2782 .elementor-element.elementor-element-b7c1e01 .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-d4e073e );}.elementor-2782 .elementor-element.elementor-element-b7c1e02{--divider-border-style:solid;--divider-color:rgba(0,0,0,0);--divider-border-width:2px;margin:-26px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-2782 .elementor-element.elementor-element-b7c1e02 .elementor-divider-separator{width:19%;}.elementor-2782 .elementor-element.elementor-element-b7c1e02 .elementor-divider{padding-block-start:15px;padding-block-end:15px;}.elementor-2782 .elementor-element.elementor-element-b7c1e03{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;font-family:"Avenir LT Pro";font-size:14px;font-weight:400;color:var( --e-global-color-secondary );}.elementor-2782 .elementor-element.elementor-element-f33ae4a{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;}.elementor-2782 .elementor-element.elementor-element-ac12f17{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;border-style:solid;--border-style:solid;border-width:0px 0px 1px 0px;--border-top-width:0px;--border-right-width:0px;--border-bottom-width:1px;--border-left-width:0px;border-color:var( --e-global-color-39fe3d4 );--border-color:var( --e-global-color-39fe3d4 );}.elementor-2782 .elementor-element.elementor-element-58a9789 .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-1dccba1 );}.elementor-2782 .elementor-element.elementor-element-fdac02d .elementor-heading-title{font-family:"Cormorant Garamond";font-weight:600;color:var( --e-global-color-d4e073e );}.elementor-2782 .elementor-element.elementor-element-14fcc77{--divider-border-style:solid;--divider-color:rgba(0,0,0,0);--divider-border-width:2px;margin:-26px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-2782 .elementor-element.elementor-element-14fcc77 .elementor-divider-separator{width:22%;}.elementor-2782 .elementor-element.elementor-element-14fcc77 .elementor-divider{padding-block-start:15px;padding-block-end:15px;}.elementor-2782 .elementor-element.elementor-element-0c88287{margin:-17px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;padding:0px 0px 0px 0px;text-align:start;font-family:"Avenir LT Pro";font-size:15px;font-weight:400;letter-spacing:0px;color:var( --e-global-color-secondary );}.elementor-2782 .elementor-element.elementor-element-8c6c1b2{--n-tabs-direction:column;--n-tabs-heading-direction:row;--n-tabs-heading-width:initial;--n-tabs-title-flex-basis:content;--n-tabs-title-flex-shrink:0;--n-tabs-heading-justify-content:flex-start;--n-tabs-title-width:initial;--n-tabs-title-height:initial;--n-tabs-title-align-items:center;--n-tabs-title-flex-grow:0;--n-tabs-heading-wrap:wrap;--n-tabs-heading-overflow-x:initial;--n-tabs-title-white-space:initial;--n-tabs-title-font-size:11px;--n-tabs-title-color:var( --e-global-color-d4e073e );--n-tabs-title-color-active:var( --e-global-color-42ec70c );}.elementor-2782 .elementor-element.elementor-element-8c6c1b2 > .e-n-tabs > .e-n-tabs-heading > .e-n-tab-title[aria-selected='false']:not( :hover ){background:var( --e-global-color-42ec70c );}.elementor-2782 .elementor-element.elementor-element-8c6c1b2.elementor-widget-n-tabs > .e-n-tabs[data-touch-mode='false'] > .e-n-tabs-heading > .e-n-tab-title[aria-selected="false"]:hover{background:var( --e-global-color-5f1f623 );border-style:solid;border-width:0px 0px 1px 0px;border-color:var( --e-global-color-1dccba1 );}.elementor-2782 .elementor-element.elementor-element-8c6c1b2.elementor-widget-n-tabs > .e-n-tabs > .e-n-tabs-heading > .e-n-tab-title[aria-selected="true"], .elementor-2782 .elementor-element.elementor-element-8c6c1b2.elementor-widget-n-tabs > .e-n-tabs[data-touch-mode='true'] > .e-n-tabs-heading > .e-n-tab-title[aria-selected="false"]:hover{background:var( --e-global-color-5f1f623 );border-style:solid;border-width:0px 0px 1px 0px;}.elementor-2782 .elementor-element.elementor-element-8c6c1b2.elementor-widget-n-tabs > .e-n-tabs > .e-n-tabs-heading > :is( .e-n-tab-title > .e-n-tab-title-text, .e-n-tab-title ){font-family:"Avenir LT Pro";font-weight:700;text-transform:uppercase;letter-spacing:0.2px;}.elementor-2782 .elementor-element.elementor-element-8c6c1b2 [data-touch-mode="false"] .e-n-tab-title[aria-selected="false"]:hover{--n-tabs-title-color-hover:var( --e-global-color-42ec70c );}@media(max-width:767px){.elementor-2782 .elementor-element.elementor-element-d4a6d74{--padding-top:150px;--padding-bottom:0px;--padding-left:15px;--padding-right:15px;}.elementor-2782 .elementor-element.elementor-element-e79c858 .elementor-divider-separator{width:95%;}.elementor-2782 .elementor-element.elementor-element-513a8b7{margin:50px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;padding:0px 0px 0px 0px;}.elementor-2782 .elementor-element.elementor-element-513a8b7 .elementor-heading-title{font-size:30px;line-height:1.5em;}}@media(min-width:768px){.elementor-2782 .elementor-element.elementor-element-d4a6d74{--content-width:1090px;}.elementor-2782 .elementor-element.elementor-element-d54bb5e{--width:87%;}.elementor-2782 .elementor-element.elementor-element-66f7444{--width:50%;}.elementor-2782 .elementor-element.elementor-element-1141bb2{--content-width:1090px;}}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Avenir LT Pro';
+	font-style: normal;
+	font-weight: 400;
+	font-display: auto;
+	src: url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProRoman.woff') format('woff');
+}
+@font-face {
+	font-family: 'Avenir LT Pro';
+	font-style: italic;
+	font-weight: 400;
+	font-display: auto;
+	src: url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProBookOblique.woff') format('woff');
+}
+@font-face {
+	font-family: 'Avenir LT Pro';
+	font-style: normal;
+	font-weight: 700;
+	font-display: auto;
+	src: url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProHeavy.woff') format('woff');
+}
+/* End Custom Fonts CSS */
+.elementor-729 .elementor-element.elementor-element-f962f38{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;border-style:solid;--border-style:solid;border-width:0px 0px 3px 0px;--border-top-width:0px;--border-right-width:0px;--border-bottom-width:3px;--border-left-width:0px;border-color:#CFCFCF30;--border-color:#CFCFCF30;--border-radius:0px 0px 0px 0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;--z-index:999;}.elementor-729 .elementor-element.elementor-element-f962f38:not(.elementor-motion-effects-element-type-background), .elementor-729 .elementor-element.elementor-element-f962f38 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#1A3F3F00;}.elementor-729 .elementor-element.elementor-element-f962f38.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-729 .elementor-element.elementor-element-f9b865c{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-729 .elementor-element.elementor-element-f9b865c.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-widget-image .widget-image-caption{color:var( --e-global-color-text );}.elementor-729 .elementor-element.elementor-element-cd0acd9 img{width:61%;}.elementor-729 .elementor-element.elementor-element-38aff46{--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:center;}.elementor-729 .elementor-element.elementor-element-38aff46.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-729 .elementor-element.elementor-element-7dc8b57{--display:flex;--flex-direction:row-reverse;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap-reverse;--align-items:center;}.elementor-729 .elementor-element.elementor-element-7dc8b57.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-widget-button .elementor-button{background-color:var( --e-global-color-accent );}.elementor-729 .elementor-element.elementor-element-8bf8e2b .elementor-button{background-color:#1B3F3F00;font-family:"Avenir LT Pro";font-weight:400;fill:var( --e-global-color-39fe3d4 );color:var( --e-global-color-39fe3d4 );border-style:none;border-radius:1px 1px 1px 1px;}.elementor-729 .elementor-element.elementor-element-8bf8e2b{width:auto;max-width:auto;}.elementor-729 .elementor-element.elementor-element-8bf8e2b .elementor-button:hover, .elementor-729 .elementor-element.elementor-element-8bf8e2b .elementor-button:focus{color:var( --e-global-color-42ec70c );}.elementor-729 .elementor-element.elementor-element-8bf8e2b .elementor-button:hover svg, .elementor-729 .elementor-element.elementor-element-8bf8e2b .elementor-button:focus svg{fill:var( --e-global-color-42ec70c );}.elementor-729 .elementor-element.elementor-element-570e15e{--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:center;}.elementor-729 .elementor-element.elementor-element-570e15e.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-729 .elementor-element.elementor-element-9bf9d15 .elementor-button{background-color:#1B3F3F00;font-family:"Avenir LT Pro";font-weight:400;fill:var( --e-global-color-42ec70c );color:var( --e-global-color-42ec70c );border-style:solid;border-width:0.5px 0.5px 0.5px 0.5px;border-radius:30px 30px 30px 30px;}.elementor-729 .elementor-element.elementor-element-9bf9d15 .elementor-button:hover, .elementor-729 .elementor-element.elementor-element-9bf9d15 .elementor-button:focus{background-color:var( --e-global-color-42ec70c );color:var( --e-global-color-d4e073e );}.elementor-729 .elementor-element.elementor-element-9bf9d15 .elementor-button:hover svg, .elementor-729 .elementor-element.elementor-element-9bf9d15 .elementor-button:focus svg{fill:var( --e-global-color-d4e073e );}.elementor-widget-icon.elementor-view-stacked .elementor-icon{background-color:var( --e-global-color-primary );}.elementor-widget-icon.elementor-view-framed .elementor-icon, .elementor-widget-icon.elementor-view-default .elementor-icon{color:var( --e-global-color-primary );border-color:var( --e-global-color-primary );}.elementor-widget-icon.elementor-view-framed .elementor-icon, .elementor-widget-icon.elementor-view-default .elementor-icon svg{fill:var( --e-global-color-primary );}.elementor-729 .elementor-element.elementor-element-8ee4f0f .elementor-icon-wrapper{text-align:center;}.elementor-729 .elementor-element.elementor-element-8ee4f0f.elementor-view-stacked .elementor-icon{background-color:var( --e-global-color-ec05465 );}.elementor-729 .elementor-element.elementor-element-8ee4f0f.elementor-view-framed .elementor-icon, .elementor-729 .elementor-element.elementor-element-8ee4f0f.elementor-view-default .elementor-icon{color:var( --e-global-color-ec05465 );border-color:var( --e-global-color-ec05465 );}.elementor-729 .elementor-element.elementor-element-8ee4f0f.elementor-view-framed .elementor-icon, .elementor-729 .elementor-element.elementor-element-8ee4f0f.elementor-view-default .elementor-icon svg{fill:var( --e-global-color-ec05465 );}.elementor-729 .elementor-element.elementor-element-8ee4f0f .elementor-icon{font-size:21px;}.elementor-729 .elementor-element.elementor-element-8ee4f0f .elementor-icon svg{height:21px;}.elementor-729 .elementor-element.elementor-element-b3e7a51 .elementor-icon-wrapper{text-align:center;}.elementor-729 .elementor-element.elementor-element-b3e7a51.elementor-view-stacked .elementor-icon{background-color:var( --e-global-color-ec05465 );}.elementor-729 .elementor-element.elementor-element-b3e7a51.elementor-view-framed .elementor-icon, .elementor-729 .elementor-element.elementor-element-b3e7a51.elementor-view-default .elementor-icon{color:var( --e-global-color-ec05465 );border-color:var( --e-global-color-ec05465 );}.elementor-729 .elementor-element.elementor-element-b3e7a51.elementor-view-framed .elementor-icon, .elementor-729 .elementor-element.elementor-element-b3e7a51.elementor-view-default .elementor-icon svg{fill:var( --e-global-color-ec05465 );}.elementor-729 .elementor-element.elementor-element-b3e7a51 .elementor-icon{font-size:18px;}.elementor-729 .elementor-element.elementor-element-b3e7a51 .elementor-icon svg{height:18px;}.elementor-729 .elementor-element.elementor-element-87f05eb{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}.elementor-theme-builder-content-area{height:400px;}.elementor-location-header:before, .elementor-location-footer:before{content:"";display:table;clear:both;}@media(min-width:768px){.elementor-729 .elementor-element.elementor-element-f962f38{--content-width:1400px;}.elementor-729 .elementor-element.elementor-element-f9b865c{--width:25%;}.elementor-729 .elementor-element.elementor-element-38aff46{--width:41%;}.elementor-729 .elementor-element.elementor-element-7dc8b57{--width:16%;}.elementor-729 .elementor-element.elementor-element-570e15e{--width:17%;}}@media(max-width:1024px) and (min-width:768px){.elementor-729 .elementor-element.elementor-element-38aff46{--width:19%;}.elementor-729 .elementor-element.elementor-element-7dc8b57{--width:26%;}.elementor-729 .elementor-element.elementor-element-570e15e{--width:30%;}}@media(max-width:1024px){.elementor-729 .elementor-element.elementor-element-cd0acd9 img{width:100%;}.elementor-729 .elementor-element.elementor-element-38aff46{--flex-direction:column-reverse;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:flex-end;}.elementor-729 .elementor-element.elementor-element-7dc8b57{--min-height:0px;}}@media(max-width:767px){.elementor-729 .elementor-element.elementor-element-f962f38{--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:center;--flex-wrap:wrap;--align-content:center;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-729 .elementor-element.elementor-element-f962f38.e-con{--align-self:center;}.elementor-729 .elementor-element.elementor-element-f9b865c{--width:70%;--min-height:0px;--flex-direction:row-reverse;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap-reverse;--justify-content:flex-end;}.elementor-729 .elementor-element.elementor-element-cd0acd9{text-align:start;}.elementor-729 .elementor-element.elementor-element-cd0acd9 img{width:100%;}.elementor-729 .elementor-element.elementor-element-38aff46{--width:25%;--flex-direction:column;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:flex-start;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-729 .elementor-element.elementor-element-7dc8b57{--margin-top:0px;--margin-bottom:30px;--margin-left:0px;--margin-right:0px;}.elementor-729 .elementor-element.elementor-element-570e15e{--width:20%;--min-height:20px;--flex-direction:row-reverse;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap-reverse;--justify-content:flex-start;--align-items:flex-end;--flex-wrap:nowrap;--margin-top:0px;--margin-bottom:30px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-729 .elementor-element.elementor-element-570e15e.e-con{--align-self:flex-end;}.elementor-729 .elementor-element.elementor-element-8ee4f0f{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;padding:-50px 0px 0px 0px;}.elementor-729 .elementor-element.elementor-element-8ee4f0f.elementor-element{--align-self:center;--order:99999 /* order end hack */;}.elementor-729 .elementor-element.elementor-element-b3e7a51{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-729 .elementor-element.elementor-element-b3e7a51.elementor-element{--align-self:center;}}/* Start custom CSS for container, class: .elementor-element-f962f38 *//* Transición suave para el estado inicial */
+.elementor-729 .elementor-element.elementor-element-f962f38 {
+    transition: background-color 0.4s ease-in-out !important;
+}
+
+/* Color de fondo que se activa al hacer scroll */
+.elementor-729 .elementor-element.elementor-element-f962f38.elementor-sticky--effects {
+    background-color: #253a38 !important; /* Verde oscuro basado en tu imagen */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Opcional: añade una ligera sombra */
+}/* End custom CSS */
+.elementor-356 .elementor-element.elementor-element-e0b189d{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--overlay-opacity:1;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:50px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-356 .elementor-element.elementor-element-e0b189d::before, .elementor-356 .elementor-element.elementor-element-e0b189d > .elementor-background-video-container::before, .elementor-356 .elementor-element.elementor-element-e0b189d > .e-con-inner > .elementor-background-video-container::before, .elementor-356 .elementor-element.elementor-element-e0b189d > .elementor-background-slideshow::before, .elementor-356 .elementor-element.elementor-element-e0b189d > .e-con-inner > .elementor-background-slideshow::before, .elementor-356 .elementor-element.elementor-element-e0b189d > .elementor-motion-effects-container > .elementor-motion-effects-layer::before{background-color:var( --e-global-color-d4e073e );--background-overlay:'';}.elementor-356 .elementor-element.elementor-element-32ac6fb{--display:grid;--e-con-grid-template-columns:repeat(4, 1fr);--e-con-grid-template-rows:repeat(1, 1fr);--grid-auto-flow:row;}.elementor-356 .elementor-element.elementor-element-9f78414{--display:flex;}.elementor-widget-image .widget-image-caption{color:var( --e-global-color-text );}.elementor-356 .elementor-element.elementor-element-cc7c516{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 41px;text-align:start;}.elementor-356 .elementor-element.elementor-element-cc7c516 img{width:40%;}.elementor-widget-icon-list .elementor-icon-list-item:not(:last-child):after{border-color:var( --e-global-color-text );}.elementor-widget-icon-list .elementor-icon-list-icon i{color:var( --e-global-color-primary );}.elementor-widget-icon-list .elementor-icon-list-icon svg{fill:var( --e-global-color-primary );}.elementor-widget-icon-list .elementor-icon-list-text{color:var( --e-global-color-secondary );}.elementor-356 .elementor-element.elementor-element-e1421b8{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 50px;--e-icon-list-icon-size:14px;--icon-vertical-align:flex-start;--icon-vertical-offset:4px;}.elementor-356 .elementor-element.elementor-element-e1421b8 .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-e1421b8 .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );transition:fill 0.3s;}.elementor-356 .elementor-element.elementor-element-e1421b8 .elementor-icon-list-icon{padding-inline-end:4px;}.elementor-356 .elementor-element.elementor-element-e1421b8 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-356 .elementor-element.elementor-element-e1421b8 .elementor-icon-list-item > a{font-family:"Avenir LT Pro";font-size:14px;font-weight:300;line-height:25px;}.elementor-356 .elementor-element.elementor-element-e1421b8 .elementor-icon-list-text{color:var( --e-global-color-42ec70c );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-e1421b8 .elementor-icon-list-item:hover .elementor-icon-list-text{color:var( --e-global-color-42ec70c );}.elementor-widget-button .elementor-button{background-color:var( --e-global-color-accent );}.elementor-356 .elementor-element.elementor-element-d7eb622 .elementor-button{background-color:#61CE7000;font-family:"Avenir LT Pro";font-size:13px;font-weight:300;border-radius:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-356 .elementor-element.elementor-element-d7eb622{margin:-20px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 50px;}.elementor-356 .elementor-element.elementor-element-a0d875c .elementor-button{background-color:#61CE7000;font-family:"Avenir LT Pro";font-size:13px;font-weight:300;border-radius:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-356 .elementor-element.elementor-element-a0d875c{margin:-20px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 50px;}.elementor-356 .elementor-element.elementor-element-a2e2a79{margin:-19px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 50px;--e-icon-list-icon-size:14px;--icon-vertical-align:flex-start;--icon-vertical-offset:4px;}.elementor-356 .elementor-element.elementor-element-a2e2a79 .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-a2e2a79 .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );transition:fill 0.3s;}.elementor-356 .elementor-element.elementor-element-a2e2a79 .elementor-icon-list-icon{padding-inline-end:4px;}.elementor-356 .elementor-element.elementor-element-a2e2a79 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-356 .elementor-element.elementor-element-a2e2a79 .elementor-icon-list-item > a{font-family:"Avenir LT Pro";font-size:13px;font-weight:300;line-height:25px;}.elementor-356 .elementor-element.elementor-element-a2e2a79 .elementor-icon-list-text{color:var( --e-global-color-42ec70c );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-a2e2a79 .elementor-icon-list-item:hover .elementor-icon-list-text{color:var( --e-global-color-42ec70c );}.elementor-356 .elementor-element.elementor-element-2db8299{margin:9px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 50px;--e-icon-list-icon-size:22px;--icon-vertical-align:flex-start;--icon-vertical-offset:0px;}.elementor-356 .elementor-element.elementor-element-2db8299 .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-2db8299 .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );transition:fill 0.3s;}.elementor-356 .elementor-element.elementor-element-2db8299 .elementor-icon-list-icon{padding-inline-end:0px;}.elementor-356 .elementor-element.elementor-element-2db8299 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-356 .elementor-element.elementor-element-2db8299 .elementor-icon-list-item > a{font-family:"Avenir LT Pro";font-size:14px;font-weight:300;line-height:25px;}.elementor-356 .elementor-element.elementor-element-2db8299 .elementor-icon-list-text{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-3372b91{--display:flex;}.elementor-356 .elementor-element.elementor-element-5ba3d51{width:var( --container-widget-width, 100.798% );max-width:100.798%;margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;--container-widget-width:100.798%;--container-widget-flex-grow:0;}.elementor-356 .elementor-element.elementor-element-5ba3d51.elementor-element{--flex-grow:0;--flex-shrink:0;}.elementor-356 .elementor-element.elementor-element-ebdf4d6{--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:20px;--padding-right:20px;}.elementor-widget-heading .elementor-heading-title{color:var( --e-global-color-primary );}.elementor-356 .elementor-element.elementor-element-99a2b5c .elementor-heading-title{font-family:"Cormorant Garamond";font-size:12px;font-weight:400;text-transform:uppercase;letter-spacing:1.4px;color:var( --e-global-color-ec05465 );}.elementor-356 .elementor-element.elementor-element-4b35102{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;--e-icon-list-icon-size:14px;--icon-vertical-align:flex-start;--icon-vertical-offset:4px;}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );transition:fill 0.3s;}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-item:hover .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-item:hover .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-icon{padding-inline-end:4px;}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-item > a{font-family:"Avenir LT Pro";font-size:14px;font-weight:300;line-height:40px;}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-text{color:var( --e-global-color-74371de );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-item:hover .elementor-icon-list-text{color:var( --e-global-color-42ec70c );}.elementor-356 .elementor-element.elementor-element-f405a47{--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:20px;--padding-right:20px;}.elementor-356 .elementor-element.elementor-element-9a1bd2c .elementor-heading-title{font-family:"Cormorant Garamond";font-size:12px;font-weight:400;text-transform:uppercase;letter-spacing:1.4px;color:var( --e-global-color-ec05465 );}.elementor-356 .elementor-element.elementor-element-7851d3b{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;--e-icon-list-icon-size:14px;--icon-vertical-align:flex-start;--icon-vertical-offset:4px;}.elementor-356 .elementor-element.elementor-element-7851d3b .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-7851d3b .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );transition:fill 0.3s;}.elementor-356 .elementor-element.elementor-element-7851d3b .elementor-icon-list-item:hover .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );}.elementor-356 .elementor-element.elementor-element-7851d3b .elementor-icon-list-item:hover .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );}.elementor-356 .elementor-element.elementor-element-7851d3b .elementor-icon-list-icon{padding-inline-end:4px;}.elementor-356 .elementor-element.elementor-element-7851d3b .elementor-icon-list-item > .elementor-icon-list-text, .elementor-356 .elementor-element.elementor-element-7851d3b .elementor-icon-list-item > a{font-family:"Avenir LT Pro";font-size:14px;font-weight:300;line-height:40px;}.elementor-356 .elementor-element.elementor-element-7851d3b .elementor-icon-list-text{color:var( --e-global-color-74371de );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-7851d3b .elementor-icon-list-item:hover .elementor-icon-list-text{color:var( --e-global-color-42ec70c );}.elementor-356 .elementor-element.elementor-element-29228cb{margin:24px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-356 .elementor-element.elementor-element-29228cb .elementor-heading-title{font-family:"Cormorant Garamond";font-size:12px;font-weight:400;text-transform:uppercase;letter-spacing:1.4px;color:var( --e-global-color-ec05465 );}.elementor-356 .elementor-element.elementor-element-81b0049{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;--e-icon-list-icon-size:14px;--icon-vertical-align:flex-start;--icon-vertical-offset:4px;}.elementor-356 .elementor-element.elementor-element-81b0049 .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-81b0049 .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );transition:fill 0.3s;}.elementor-356 .elementor-element.elementor-element-81b0049 .elementor-icon-list-item:hover .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );}.elementor-356 .elementor-element.elementor-element-81b0049 .elementor-icon-list-item:hover .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );}.elementor-356 .elementor-element.elementor-element-81b0049 .elementor-icon-list-icon{padding-inline-end:4px;}.elementor-356 .elementor-element.elementor-element-81b0049 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-356 .elementor-element.elementor-element-81b0049 .elementor-icon-list-item > a{font-family:"Avenir LT Pro";font-size:14px;font-weight:300;line-height:40px;}.elementor-356 .elementor-element.elementor-element-81b0049 .elementor-icon-list-text{color:var( --e-global-color-74371de );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-81b0049 .elementor-icon-list-item:hover .elementor-icon-list-text{color:var( --e-global-color-42ec70c );}.elementor-356 .elementor-element.elementor-element-dd16d18{--display:flex;border-style:solid;--border-style:solid;border-width:0.5px 0px 0px 0px;--border-top-width:0.5px;--border-right-width:0px;--border-bottom-width:0px;--border-left-width:0px;border-color:#AFAFAF;--border-color:#AFAFAF;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:20px;--padding-bottom:30px;--padding-left:0px;--padding-right:0px;}.elementor-356 .elementor-element.elementor-element-98c3d8e{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 50px;--e-icon-list-icon-size:22px;--icon-vertical-align:flex-start;--icon-vertical-offset:0px;}.elementor-356 .elementor-element.elementor-element-98c3d8e .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-98c3d8e .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );transition:fill 0.3s;}.elementor-356 .elementor-element.elementor-element-98c3d8e .elementor-icon-list-icon{padding-inline-end:0px;}.elementor-356 .elementor-element.elementor-element-98c3d8e .elementor-icon-list-item > .elementor-icon-list-text, .elementor-356 .elementor-element.elementor-element-98c3d8e .elementor-icon-list-item > a{font-family:"Avenir LT Pro";font-size:14px;font-weight:300;line-height:25px;}.elementor-356 .elementor-element.elementor-element-98c3d8e .elementor-icon-list-text{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-c00c1e3{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 50px;--e-icon-list-icon-size:22px;--icon-vertical-align:flex-start;--icon-vertical-offset:0px;}.elementor-356 .elementor-element.elementor-element-c00c1e3 .elementor-icon-list-icon i{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-356 .elementor-element.elementor-element-c00c1e3 .elementor-icon-list-icon svg{fill:var( --e-global-color-ec05465 );transition:fill 0.3s;}.elementor-356 .elementor-element.elementor-element-c00c1e3 .elementor-icon-list-icon{padding-inline-end:0px;}.elementor-356 .elementor-element.elementor-element-c00c1e3 .elementor-icon-list-item > .elementor-icon-list-text, .elementor-356 .elementor-element.elementor-element-c00c1e3 .elementor-icon-list-item > a{font-family:"Avenir LT Pro";font-size:14px;font-weight:300;line-height:25px;}.elementor-356 .elementor-element.elementor-element-c00c1e3 .elementor-icon-list-text{color:var( --e-global-color-ec05465 );transition:color 0.3s;}.elementor-theme-builder-content-area{height:400px;}.elementor-location-header:before, .elementor-location-footer:before{content:"";display:table;clear:both;}@media(min-width:768px){.elementor-356 .elementor-element.elementor-element-32ac6fb{--width:100%;}.elementor-356 .elementor-element.elementor-element-9f78414{--width:90%;}.elementor-356 .elementor-element.elementor-element-3372b91{--width:90%;}.elementor-356 .elementor-element.elementor-element-ebdf4d6{--width:92%;}.elementor-356 .elementor-element.elementor-element-f405a47{--width:100%;}.elementor-356 .elementor-element.elementor-element-dd16d18{--content-width:1400px;}}@media(max-width:1024px) and (min-width:768px){.elementor-356 .elementor-element.elementor-element-9f78414{--width:100%;}}@media(max-width:1024px){.elementor-356 .elementor-element.elementor-element-32ac6fb{--grid-auto-flow:row;}.elementor-356 .elementor-element.elementor-element-9f78414{--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-356 .elementor-element.elementor-element-cc7c516{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-356 .elementor-element.elementor-element-e1421b8{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 10px;}.elementor-356 .elementor-element.elementor-element-d7eb622{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 10px;}.elementor-356 .elementor-element.elementor-element-a0d875c{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 10px;}.elementor-356 .elementor-element.elementor-element-a2e2a79{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 10px;}.elementor-356 .elementor-element.elementor-element-2db8299{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 10px;}.elementor-356 .elementor-element.elementor-element-ebdf4d6{--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-356 .elementor-element.elementor-element-f405a47{--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}}@media(max-width:767px){.elementor-356 .elementor-element.elementor-element-e0b189d{--padding-top:30px;--padding-bottom:30px;--padding-left:30px;--padding-right:30px;}.elementor-356 .elementor-element.elementor-element-32ac6fb{--e-con-grid-template-columns:repeat(1, 1fr);--grid-auto-flow:row;--padding-top:10px;--padding-bottom:10px;--padding-left:0px;--padding-right:0px;}.elementor-356 .elementor-element.elementor-element-9f78414{--gap:8px 8px;--row-gap:8px;--column-gap:8px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-356 .elementor-element.elementor-element-cc7c516{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) -8px;text-align:start;}.elementor-356 .elementor-element.elementor-element-cc7c516 img{width:31%;}.elementor-356 .elementor-element.elementor-element-e1421b8{margin:32px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-356 .elementor-element.elementor-element-d7eb622{width:var( --container-widget-width, 269px );max-width:269px;margin:12px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;--container-widget-width:269px;--container-widget-flex-grow:0;}.elementor-356 .elementor-element.elementor-element-d7eb622 .elementor-button{line-height:1.5em;}.elementor-356 .elementor-element.elementor-element-a0d875c{width:var( --container-widget-width, 269px );max-width:269px;margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;--container-widget-width:269px;--container-widget-flex-grow:0;}.elementor-356 .elementor-element.elementor-element-a0d875c .elementor-button{line-height:1.5em;}.elementor-356 .elementor-element.elementor-element-a2e2a79{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-356 .elementor-element.elementor-element-2db8299{margin:12px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-356 .elementor-element.elementor-element-3372b91{--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-356 .elementor-element.elementor-element-5ba3d51{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;padding:0px 0px 0px 0px;}.elementor-356 .elementor-element.elementor-element-ebdf4d6{--width:100%;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-356 .elementor-element.elementor-element-4b35102{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;padding:0px 0px 0px 0px;}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:last-child){padding-block-end:calc(0px/2);}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-items:not(.elementor-inline-items) .elementor-icon-list-item:not(:first-child){margin-block-start:calc(0px/2);}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item{margin-inline:calc(0px/2);}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-items.elementor-inline-items{margin-inline:calc(-0px/2);}.elementor-356 .elementor-element.elementor-element-4b35102 .elementor-icon-list-items.elementor-inline-items .elementor-icon-list-item:after{inset-inline-end:calc(-0px/2);}.elementor-356 .elementor-element.elementor-element-f405a47{--width:50%;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:center;}.elementor-356 .elementor-element.elementor-element-98c3d8e{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-356 .elementor-element.elementor-element-c00c1e3{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}}
+/*# sourceURL=elementor-frontend-inline-css */
+</style>
+
+
+
+
+
+
+
+<style id="elementor-pro-custom-fonts-inline-css">
+@font-face {
+	font-family: 'Avenir LT Pro';
+	font-style: normal;
+	font-weight: 400;
+	font-display: auto;
+	src: url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProRoman.woff') format('woff');
+}
+@font-face {
+	font-family: 'Avenir LT Pro';
+	font-style: italic;
+	font-weight: 400;
+	font-display: auto;
+	src: url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProBookOblique.woff') format('woff');
+}
+@font-face {
+	font-family: 'Avenir LT Pro';
+	font-style: normal;
+	font-weight: 700;
+	font-display: auto;
+	src: url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProHeavy.woff') format('woff');
+}
+
+/*# sourceURL=elementor-pro-custom-fonts-inline-css */
+</style>
+<link rel='stylesheet' id='cmplz-banner-1-optin-css' href='https://phi-fiduciaire.ch/wp-content/cache/autoptimize/css/autoptimize_single_cf546cd015cde8ccb6282924a1347503.css?ver=1796103799' media='all' />
+<link rel="https://api.w.org/" href="https://phi-fiduciaire.ch/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://phi-fiduciaire.ch/wp-json/wp/v2/pages/2782" /><meta name="generator" content="WordPress 7.1.5" />
+<link rel='shortlink' href='https://phi-fiduciaire.ch/?p=2782' />
+<meta name="generator" content="Site Kit by Google 1.193.0" /><link rel="alternate" hreflang="fr-FR" href="https://phi-fiduciaire.ch/informations-legales/"/>
+<link rel="alternate" hreflang="fr" href="https://phi-fiduciaire.ch/informations-legales/"/>
+			<style>.cmplz-hidden {
+					display: none !important;
+				}
+
+				/* Sizes the close icon before the banner stylesheet arrives. The
+					same rule is in the generated sheet, and the template carries
+					width/height attributes — but templates/cookiebanner.php is
+					theme-overridable, so a copied template only gets it here. */
+				.cmplz-cookiebanner .cmplz-close svg {
+					width: 20px;
+					height: 20px;
+				}</style>
+				<meta name="generator" content="Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-internal, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<style class="wp-fonts-local">
+@font-face{font-family:"Avenir LT Pro";font-style:italic;font-weight:400;font-display:fallback;src:url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProBookOblique.woff') format('woff');}
+@font-face{font-family:"Avenir LT Pro";font-style:normal;font-weight:400;font-display:fallback;src:url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProRoman.woff') format('woff');}
+@font-face{font-family:"Avenir LT Pro";font-style:italic;font-weight:300;font-display:fallback;src:url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProLightOblique.woff') format('woff');}
+@font-face{font-family:"Avenir LT Pro";font-style:normal;font-weight:500;font-display:fallback;src:url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProMedium.woff') format('woff');}
+@font-face{font-family:"Avenir LT Pro";font-style:italic;font-weight:500;font-display:fallback;src:url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProMediumOblique-1.woff') format('woff');}
+@font-face{font-family:"Avenir LT Pro";font-style:italic;font-weight:750;font-display:fallback;src:url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProBlackOblique.woff') format('woff');}
+@font-face{font-family:"Avenir LT Pro";font-style:normal;font-weight:750;font-display:fallback;src:url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProBlack.woff') format('woff');}
+@font-face{font-family:"Avenir LT Pro";font-style:normal;font-weight:700;font-display:fallback;src:url('https://phi-fiduciaire.ch/wp-content/uploads/fonts/AvenirLTProHeavy.woff') format('woff');}
+</style>
+<link rel="icon" href="https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1-180x180.png" />
+<meta name="msapplication-TileImage" content="https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1-270x270.png" />
+<style id="wp-custom-css">
+.elementor-heading-title {
+    font-family: "Cormorant Garamond" !important;
+    font-weight: 300 !important;
+}
+
+.elementor-widget-text-editor,
+.elementor-widget-text-editor p,
+.elementor-widget-text-editor li,
+.elementor-widget-text-editor a,
+.elementor-widget-text-editor span {
+    font-family: "Avenir LT Pro", sans-serif !important;
+    font-weight: 400 !important;
+}
+
+.elementor-widget-button .elementor-button,
+.elementor-widget-button .elementor-button-text {
+    font-family: "Avenir LT Pro", sans-serif !important;
+    font-weight: 600 !important;
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.site,
+.container,
+.content-area {
+    max-width: 100%;
+}
+
+.tarif-big {
+    font-size: 64px;
+    font-weight: 400;
+}
+.tarif-small {
+    font-size: 14px;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+</style>
+</head>
+<body class="wp-singular page-template page-template-elementor_header_footer page page-id-2782 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor translatepress-fr_FR hello-elementor-default elementor-default elementor-template-full-width elementor-kit-12 elementor-page elementor-page-2782">
+
+
+<a class="skip-link screen-reader-text" href="#content">Aller au contenu</a>
+
+		<header data-elementor-type="header" data-elementor-id="729" class="elementor elementor-729 elementor-location-header" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-f962f38 e-flex e-con-boxed e-con e-parent" data-id="f962f38" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;motion_fx_motion_fx_mouse&quot;:&quot;yes&quot;,&quot;sticky&quot;:&quot;top&quot;,&quot;sticky_effects_offset&quot;:100,&quot;sticky_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;],&quot;sticky_offset&quot;:0,&quot;sticky_anchor_link_offset&quot;:0}">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-f9b865c e-con-full e-flex e-con e-child" data-id="f9b865c" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-cd0acd9 elementor-widget elementor-widget-image" data-id="cd0acd9" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+												<figure class="wp-caption">
+											<a href="https://phi-fiduciaire.ch/">
+							<img fetchpriority="high" width="800" height="291" src="https://phi-fiduciaire.ch/wp-content/uploads/2026/04/phi-horizontal-white-1024x372.png" class="attachment-large size-large wp-image-732" alt="Logo PHI Fiduciaire" srcset="https://phi-fiduciaire.ch/wp-content/uploads/2026/04/phi-horizontal-white-1024x372.png 1024w, https://phi-fiduciaire.ch/wp-content/uploads/2026/04/phi-horizontal-white-300x109.png 300w, https://phi-fiduciaire.ch/wp-content/uploads/2026/04/phi-horizontal-white-768x279.png 768w, https://phi-fiduciaire.ch/wp-content/uploads/2026/04/phi-horizontal-white-18x7.png 18w, https://phi-fiduciaire.ch/wp-content/uploads/2026/04/phi-horizontal-white.png 1518w" sizes="(max-width: 800px) 100vw, 800px" />								</a>
+											<figcaption class="widget-image-caption wp-caption-text"></figcaption>
+										</figure>
+									</div>
+				</div>
+		<div class="elementor-element elementor-element-38aff46 e-con-full elementor-hidden-tablet elementor-hidden-mobile e-flex e-con e-child" data-id="38aff46" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-a9b1c20 elementor-widget elementor-widget-html" data-id="a9b1c20" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+					<style id="phi-nav-css">
+:root{--phi-bar-h:84px;--phi-logo-w:180px}
+.elementor-location-header [data-id="f962f38"].e-con{margin:0!important;padding:0!important;border-bottom:1px solid rgba(248,246,242,.16)!important}
+.elementor-location-header [data-id="f962f38"]>.e-con-inner{flex-wrap:nowrap!important;align-items:center!important;min-height:var(--phi-bar-h);padding:0 clamp(24px,3vw,40px)!important}
+.elementor-location-header [data-id="f9b865c"].e-con{flex:0 0 auto!important;align-self:center!important;width:auto!important;--width:auto;padding:0!important}
+.elementor-location-header [data-id="cd0acd9"]{width:auto!important}
+.elementor-location-header [data-id="cd0acd9"] a{display:block}
+.elementor-location-header [data-id="cd0acd9"] img{display:block;width:var(--phi-logo-w)!important;max-width:none;height:auto!important}
+.elementor-location-header [data-id="38aff46"].e-con{flex:1 1 auto!important;align-self:center!important;width:auto!important;--width:auto}
+.elementor-location-header [data-id="7dc8b57"].e-con,.elementor-location-header [data-id="570e15e"].e-con{flex:0 0 auto!important;align-self:center!important;width:auto!important;--width:auto;min-height:0!important;margin:0!important}
+.elementor-location-header [data-id="7dc8b57"] .elementor-button,.elementor-location-header [data-id="9bf9d15"] .elementor-button{white-space:nowrap}
+@media(max-width:1024px){
+:root{--phi-bar-h:68px;--phi-logo-w:136px}
+.elementor-location-header [data-id="f962f38"].e-con{width:100%!important;max-width:100%!important}
+.elementor-location-header [data-id="f962f38"]>.e-con-inner{justify-content:space-between!important;width:100%!important;max-width:100%!important;padding:0 10px 0 20px!important}
+.elementor-location-header [data-id="570e15e"].e-con{padding:0!important}
+.elementor-location-header [data-id="8ee4f0f"]{width:auto!important;margin:0!important;padding:0!important}
+.elementor-location-header [data-id="8ee4f0f"] .elementor-icon{display:flex;align-items:center;justify-content:center;width:44px;height:44px}
+}
+@media(min-width:768px) and (max-width:1024px){:root{--phi-bar-h:76px;--phi-logo-w:152px}.elementor-location-header [data-id="f962f38"]>.e-con-inner{padding:0 22px 0 32px!important}}
+@media(max-width:360px){:root{--phi-logo-w:116px}.elementor-location-header [data-id="f962f38"]>.e-con-inner{padding-left:16px!important}}
+@media(max-width:340px){:root{--phi-logo-w:104px}}
+.elementor-element-a9b1c20{width:100%!important;max-width:100%!important}
+.phi-nav{display:flex;justify-content:center;width:100%;font-family:"Avenir LT Pro",sans-serif}
+.phi-nav__bar{display:flex;align-items:center;gap:6px;margin:0;padding:0;list-style:none}
+.phi-nav__top{position:relative;display:flex;align-items:center;gap:8px;padding:9px 16px;color:#F8F6F2;font-size:14px;font-weight:400;line-height:19px;text-decoration:none;white-space:nowrap}
+.phi-nav__top:hover,.phi-nav__top:focus-visible{color:#fff}
+.phi-nav__top::after{content:"";position:absolute;left:16px;right:16px;bottom:3px;height:1px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+.phi-nav__top:hover::after,.phi-nav__item.is-open>.phi-nav__top::after{transform:scaleX(1)}
+.phi-nav__chev{width:6px;height:6px;margin-top:-3px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);transition:transform .22s ease}
+.phi-nav__item.is-open .phi-nav__chev{margin-top:3px;transform:rotate(225deg)}
+.phi-mega{position:fixed;left:0;right:0;top:var(--phi-mega-top,96px);z-index:998;visibility:hidden;opacity:0;transform:translateY(-6px);background:#fff;box-shadow:0 26px 50px rgba(27,63,63,.16);transition:opacity .2s ease,transform .2s ease,visibility 0s linear .2s}
+.phi-nav__item.is-open .phi-mega{visibility:visible;opacity:1;transform:none;transition:opacity .2s ease,transform .2s ease}
+.phi-mega__in{box-sizing:border-box;display:grid;grid-template-columns:230px minmax(0,1fr);gap:clamp(32px,4vw,64px);max-width:1240px;margin:0 auto;padding:44px clamp(24px,3vw,40px) 50px}
+.phi-mega__lead{display:flex;flex-direction:column;align-items:flex-start}
+.phi-mega__title{margin:0 0 24px;color:#1B3F3F;font-family:"Cormorant Garamond",serif;font-size:32px;font-weight:300;line-height:1.1}
+.phi-mega a.phi-mega__btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px;padding:0 22px;border-radius:999px;background:#1B3F3F;color:#fff;font-size:14px;font-weight:700;line-height:1.2;white-space:nowrap;text-decoration:none;transition:background-color .2s ease}
+.phi-mega a.phi-mega__btn:hover{background:#236F6F;color:#fff}
+.phi-mega a.phi-mega__alt{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding-bottom:5px;border-bottom:1px solid #EF3A24;color:#1B3F3F;font-size:14px;font-weight:700;line-height:1.2;text-decoration:none}
+.phi-mega__alt span{transition:transform .2s ease}
+.phi-mega a.phi-mega__alt:hover{color:#1B3F3F}
+.phi-mega a.phi-mega__alt:hover span{transform:translateX(4px)}
+.phi-mega__groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,2.4vw,36px)}
+.phi-mega__group{padding-left:clamp(14px,1.6vw,24px);border-left:1px solid rgba(27,63,63,.12)}
+.phi-mega__label{min-height:34px;margin:0 0 12px;color:#8A6416;font-size:11.5px;font-weight:700;letter-spacing:.11em;line-height:1.45;text-transform:uppercase}
+.phi-mega__group ul{margin:0;padding:0;list-style:none}
+.phi-mega__group li+li{margin-top:2px}
+.phi-mega__group a{display:block;padding:6px 0;color:#1B3F3F;font-size:15px;font-weight:400;line-height:1.35;text-decoration:none;transition:color .18s ease}
+.phi-mega__group a:hover,.phi-mega__group a:focus-visible{color:#8A6416}
+.phi-nav a:focus-visible,.phi-drawer a:focus-visible,.phi-drawer button:focus-visible{outline:2px solid #D4AF37;outline-offset:3px}
+.phi-header-open,.page-id-138 [data-id="f962f38"],.page-id-2723 [data-id="f962f38"],.page-id-2782 [data-id="f962f38"],.page-id-7151 [data-id="f962f38"]{background-color:#253a38!important}
+@media(max-width:1180px){.phi-mega__in{grid-template-columns:190px minmax(0,1fr)}.phi-mega__title{font-size:28px}.phi-mega__group a{font-size:14px}.phi-mega a.phi-mega__btn{padding:0 16px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){.phi-mega,.phi-nav__top::after,.phi-nav__chev{transition:none!important}}
+</style>
+<nav class="phi-nav" aria-label="Navigation principale">
+  <ul class="phi-nav__bar">
+    <li class="phi-nav__item phi-nav__item--mega">
+      <a class="phi-nav__top" href="/services/" aria-expanded="false" aria-controls="phi-mega">Services<span class="phi-nav__chev" aria-hidden="true"></span></a>
+      <div class="phi-mega" id="phi-mega">
+        <div class="phi-mega__in">
+          <div class="phi-mega__lead">
+            <p class="phi-mega__title">Nos services</p>
+            <a class="phi-mega__btn" href="https://devis.phi-fiduciaire.ch/">Calculer mon tarif (2 min)</a>
+            <a class="phi-mega__alt" href="/contact/">Prendre rendez-vous <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="phi-mega__groups">
+            <div class="phi-mega__group">
+              <p class="phi-mega__label">Gestion courante</p>
+              <ul>
+                <li><a href="/services/comptabilite-geneve/">Comptabilité PME</a></li>
+                <li><a href="/services/fiscalite-tva-geneve/">Fiscalité &amp; TVA</a></li>
+                <li><a href="/services/gestion-salaires-geneve/">Gestion RH &amp; fiches de salaire</a></li>
+              </ul>
+            </div>
+            <div class="phi-mega__group">
+              <p class="phi-mega__label">Gouvernance &amp; administration</p>
+              <ul>
+                <li><a href="/services/domiciliation-entreprise-geneve/">Domiciliation d’entreprise</a></li>
+                <li><a href="/services/mandat-administrateur-geneve/">Mandat d’administrateur</a></li>
+              </ul>
+            </div>
+            <div class="phi-mega__group">
+              <p class="phi-mega__label">Créer une entreprise</p>
+              <ul>
+                <li><a href="/services/creation-entreprise-geneve/">Vue d’ensemble</a></li>
+                <li><a href="/services/creation-entreprise-geneve/creer-sarl/">Créer une Sàrl</a></li>
+                <li><a href="/services/creation-entreprise-geneve/creer-sa/">Créer une SA</a></li>
+                <li><a href="/services/creation-entreprise-geneve/choisir-forme-juridique/?src=menu&amp;btn=forme">Trouver ma forme juridique</a></li>
+                <li><a href="/demande/creation-societe/">Démarrer ma création</a></li>
+              </ul>
+            </div>
+            <div class="phi-mega__group">
+              <p class="phi-mega__label">Transformer une entreprise</p>
+              <ul>
+                <li><a href="/services/modification-societe-geneve/transformer-sarl-en-sa/">Transformer une Sàrl en SA</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </li>
+    <li class="phi-nav__item"><a class="phi-nav__top" href="/notre-fiduciaire/">À propos</a></li>
+    <li class="phi-nav__item"><a class="phi-nav__top" href="/contact/">Contact</a></li>
+  </ul>
+</nav>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-7dc8b57 e-con-full elementor-hidden-mobile elementor-hidden-tablet e-flex e-con e-child" data-id="7dc8b57" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-8bf8e2b elementor-widget__width-auto elementor-widget elementor-widget-button" data-id="8bf8e2b" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="tel:+41774303693">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">+41 77 430 36 93</span>
+					</span>
+					</a>
+								</div>
+				</div>
+		<div class="elementor-element elementor-element-570e15e e-con-full e-flex e-con e-child" data-id="570e15e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-9bf9d15 elementor-mobile-align-right elementor-hidden-tablet elementor-hidden-mobile elementor-widget elementor-widget-button" data-id="9bf9d15" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="https://phi-fiduciaire.ch/contact/">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">Prendre rendez-vous →</span>
+					</span>
+					</a>
+								</div>
+				<div class="elementor-element elementor-element-8ee4f0f elementor-hidden-desktop elementor-view-default elementor-widget elementor-widget-icon" data-id="8ee4f0f" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+							<div class="elementor-icon-wrapper">
+			<a class="elementor-icon" href="#phi-menu" aria-label="Ouvrir le menu">
+			<svg aria-hidden="true" class="e-font-icon-svg e-fas-bars" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"></path></svg>			</a>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-b3e7a51 elementor-hidden-desktop elementor-view-default elementor-widget elementor-widget-icon" data-id="b3e7a51" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+							<div class="elementor-icon-wrapper">
+			<a class="elementor-icon" href="tel:+41774303693" aria-label="Appeler PHI Fiduciaire">
+			<svg aria-hidden="true" class="e-font-icon-svg e-fas-phone-alt" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M497.39 361.8l-112-48a24 24 0 0 0-28 6.9l-49.6 60.6A370.66 370.66 0 0 1 130.6 204.11l60.6-49.6a23.94 23.94 0 0 0 6.9-28l-48-112A24.16 24.16 0 0 0 122.6.61l-104 24A24 24 0 0 0 0 48c0 256.5 207.9 464 464 464a24 24 0 0 0 23.4-18.6l24-104a24.29 24.29 0 0 0-14.01-27.6z"></path></svg>			</a>
+		</div>
+						</div>
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-87f05eb e-flex e-con-boxed e-con e-parent" data-id="87f05eb" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-a9b1c21 elementor-widget elementor-widget-html" data-id="a9b1c21" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+					<style id="phi-drawer-css">
+html.phi-drawer-open{overflow:hidden}
+.phi-drawer{position:fixed;inset:0;z-index:100000;display:flex;flex-direction:column;box-sizing:border-box;height:100vh;height:100dvh;background:#1B3F3F;color:#F8F6F2;font-family:"Avenir LT Pro",sans-serif;opacity:0;transform:translateY(-8px);transition:opacity .22s ease,transform .22s ease}
+.phi-drawer[hidden]{display:none}
+.phi-drawer.is-open{opacity:1;transform:none}
+.phi-drawer *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+.phi-drawer__top{display:flex;flex:0 0 auto;align-items:center;justify-content:space-between;min-height:var(--phi-bar-h,68px);padding:0 12px 0 20px;border-bottom:1px solid rgba(248,246,242,.1)}
+.phi-drawer__logo img{display:block;width:var(--phi-logo-w,136px);height:auto}
+#phi-drawer .phi-drawer__close{all:unset;position:relative;flex:0 0 44px;width:44px;height:44px;border-radius:50%;color:#F8F6F2;cursor:pointer}
+#phi-drawer .phi-drawer__close::before,#phi-drawer .phi-drawer__close::after{content:"";position:absolute;left:13px;right:13px;top:21px;height:1.25px;background:currentColor}
+#phi-drawer .phi-drawer__close::before{transform:rotate(45deg)}
+#phi-drawer .phi-drawer__close::after{transform:rotate(-45deg)}
+.phi-drawer__body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:32px 24px 36px}
+.phi-drawer__inner{max-width:880px}
+.phi-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 28px;align-items:start}
+.phi-menu__group{min-width:0}
+#phi-drawer .phi-menu__title{margin:0 0 8px;padding:0;color:#F8F6F2;font-family:"Avenir LT Pro",sans-serif;font-size:17px;font-weight:400;letter-spacing:0;line-height:1.25;text-transform:none}
+.phi-menu__group ul{margin:0;padding:0;list-style:none}
+#phi-drawer .phi-menu__group a{display:flex;align-items:center;min-height:40px;padding:4px 0;color:rgba(248,246,242,.72);font-family:"Avenir LT Pro",sans-serif;font-size:15px;font-weight:400;line-height:1.3;text-decoration:none;transition:color .2s ease}
+#phi-drawer .phi-menu__group a[aria-current="page"]{color:#F8F6F2;text-decoration:underline;text-decoration-color:#EF3A24;text-decoration-thickness:1px;text-underline-offset:5px}
+#phi-drawer .phi-menu__forme a{position:relative;display:block;min-height:0;padding:1px 0 3px 17px;color:#F8F6F2;font-family:"Avenir LT Pro",sans-serif;font-size:17px;font-weight:400;line-height:1.25;text-decoration:underline;text-decoration-color:#EF3A24;text-decoration-thickness:1.5px;text-underline-offset:6px}
+#phi-drawer .phi-menu__forme a::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:50%;background:#EF3A24;animation:phi-dot 1.8s ease-in-out infinite}
+#phi-drawer .phi-menu__forme p{margin:10px 0 0;padding-left:17px;color:rgba(248,246,242,.6);font-family:"Avenir LT Pro",sans-serif;font-size:14px;line-height:1.4}
+@keyframes phi-dot{0%,100%{opacity:1}50%{opacity:.3}}
+.phi-drawer__foot{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px 24px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(248,246,242,.12);background:#1B3F3F}
+#phi-drawer .phi-drawer__btn{font-family:"Avenir LT Pro",sans-serif;display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;padding:0 24px;border:1px solid #F8F6F2;border-radius:999px;background:#F8F6F2;color:#1B3F3F;font-size:15px;font-weight:700;letter-spacing:.2px;line-height:1.2;text-decoration:none;transition:background .2s ease,color .2s ease}
+#phi-drawer .phi-drawer__rdv{font-family:"Avenir LT Pro",sans-serif;display:inline-flex;align-items:center;min-height:44px;color:#F8F6F2;font-size:15px;font-weight:700;line-height:1.2;text-decoration:underline;text-decoration-color:#EF3A24;text-decoration-thickness:1.5px;text-underline-offset:7px}
+#phi-drawer a:focus,#phi-drawer button:focus,#phi-drawer a:focus-visible,#phi-drawer button:focus-visible{outline:none!important}
+html.phi-kbd #phi-drawer a:focus,html.phi-kbd #phi-drawer button:focus{outline:2px solid #F8F6F2!important;outline-offset:3px}
+@media(hover:hover){#phi-drawer .phi-menu__group a:hover{color:#F8F6F2}#phi-drawer .phi-drawer__btn:hover{background:transparent;color:#F8F6F2}#phi-drawer .phi-drawer__rdv:hover,#phi-drawer .phi-menu__forme a:hover{color:#F8F6F2;text-decoration-color:#F8F6F2}}
+@media(max-width:374px){.phi-drawer__top{padding:0 8px 0 16px}.phi-drawer__body{padding:24px 18px 28px}.phi-menu{gap:30px 18px}#phi-drawer .phi-menu__title{font-size:16px}#phi-drawer .phi-menu__group a{font-size:14px;min-height:38px}#phi-drawer .phi-menu__forme a{font-size:16px}#phi-drawer .phi-menu__forme p{font-size:13px}.phi-drawer__foot{padding-left:18px;padding-right:18px}}
+@media(max-width:339px){.phi-menu{gap:26px 16px}#phi-drawer .phi-menu__title{font-size:15px}}
+@media(max-height:620px){.phi-drawer__body{padding-top:22px}.phi-menu{row-gap:26px}#phi-drawer .phi-menu__group a{min-height:36px}.phi-drawer__foot{padding-top:12px}#phi-drawer .phi-drawer__btn{min-height:48px}}
+@media(min-width:768px){.phi-drawer__top{padding:0 22px 0 32px}.phi-drawer__body{padding:48px 40px 48px}.phi-menu{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 40px}#phi-drawer .phi-menu__title{font-size:19px;margin-bottom:12px}#phi-drawer .phi-menu__group a{font-size:16px;min-height:42px}#phi-drawer .phi-menu__forme a{font-size:19px}.phi-drawer__foot{flex-direction:row;justify-content:flex-start;gap:32px;padding:20px 40px calc(20px + env(safe-area-inset-bottom,0px))}#phi-drawer .phi-drawer__btn{width:auto;min-width:300px}}
+@media(prefers-reduced-motion:reduce){.phi-drawer{transition:none}#phi-drawer .phi-menu__forme a::before{animation:none}}
+@media(max-width:1024px){.elementor-729 .elementor-element-570e15e{gap:4px!important;width:auto!important}.elementor-729 .elementor-element-b3e7a51{order:-1}.elementor-729 .elementor-element-b3e7a51 .elementor-icon-wrapper{display:flex}.elementor-729 .elementor-element-b3e7a51 a.elementor-icon{display:flex;align-items:center;justify-content:center;width:44px;height:44px;-webkit-tap-highlight-color:transparent}}
+@media(max-width:767px){.elementor-729 .elementor-element-b3e7a51{order:100000}}
+</style>
+<div class="phi-drawer" id="phi-drawer" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="phi-drawer__top">
+    <a class="phi-drawer__logo" href="/" aria-label="PHI Fiduciaire, accueil"><img loading="lazy" src="/wp-content/uploads/2026/04/phi-horizontal-white-1024x372.png" alt="PHI Fiduciaire" width="150" height="54" loading="lazy"></a>
+    <button class="phi-drawer__close" type="button" aria-label="Fermer le menu"></button>
+  </div>
+  <div class="phi-drawer__body">
+    <nav class="phi-drawer__inner" aria-label="Menu principal">
+      <div class="phi-menu">
+        <div class="phi-menu__group">
+          <p class="phi-menu__title" id="phi-m-1">Gestion courante</p>
+          <ul aria-labelledby="phi-m-1">
+            <li><a href="/services/comptabilite-geneve/">Comptabilité</a></li>
+            <li><a href="/services/fiscalite-tva-geneve/">Fiscalité &amp; TVA</a></li>
+            <li><a href="/services/gestion-salaires-geneve/">Gestion RH &amp; fiches de salaire</a></li>
+          </ul>
+        </div>
+        <div class="phi-menu__group">
+          <p class="phi-menu__title" id="phi-m-2">Création de société</p>
+          <ul aria-labelledby="phi-m-2">
+            <li><a href="/services/creation-entreprise-geneve/">Créer une entreprise</a></li>
+            <li><a href="/services/creation-entreprise-geneve/creer-sarl/">Créer une Sàrl</a></li>
+            <li><a href="/services/creation-entreprise-geneve/creer-sa/">Créer une SA</a></li>
+          </ul>
+        </div>
+        <div class="phi-menu__group">
+          <p class="phi-menu__title" id="phi-m-3">Gouvernance &amp; administration</p>
+          <ul aria-labelledby="phi-m-3">
+            <li><a href="/services/domiciliation-entreprise-geneve/">Domiciliation d’entreprise</a></li>
+            <li><a href="/services/mandat-administrateur-geneve/">Mandat d’administrateur</a></li>
+          </ul>
+        </div>
+        <div class="phi-menu__group">
+          <p class="phi-menu__title" id="phi-m-4">Transformer une entreprise</p>
+          <ul aria-labelledby="phi-m-4">
+            <li><a href="/services/modification-societe-geneve/transformer-sarl-en-sa/">Transformer une Sàrl en SA</a></li>
+          </ul>
+        </div>
+        <div class="phi-menu__group">
+          <p class="phi-menu__title" id="phi-m-5">À propos</p>
+          <ul aria-labelledby="phi-m-5">
+            <li><a href="/notre-fiduciaire/">Qui sommes-nous ?</a></li>
+            <li><a href="/faqs/">FAQ</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div class="phi-menu__group phi-menu__forme">
+          <a href="/services/creation-entreprise-geneve/choisir-forme-juridique/?src=menu&amp;btn=forme">Trouver ma forme juridique</a>
+          <p>Sàrl, SA ou raison individuelle ?</p>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <div class="phi-drawer__foot">
+    <a class="phi-drawer__btn" href="https://devis.phi-fiduciaire.ch/">Calculer mon tarif (2 min)</a>
+    <a class="phi-drawer__rdv" href="/contact/">Prendre rendez-vous</a>
+  </div>
+</div>
+<script id="phi-nav-js">
+(function () {
+  var item = document.querySelector('.phi-nav__item--mega');
+  var bar = document.querySelector('.elementor-location-header .elementor-sticky--active') || document.querySelector('[data-id="f962f38"]');
+  var openTimer, closeTimer, returnTo = null, escaping = false;
+
+  function headerEl() {
+    return document.querySelector('.elementor-location-header .elementor-sticky--active') || bar;
+  }
+  function setMega(open) {
+    if (!item) { return; }
+    var header = headerEl();
+    var top = item.querySelector('.phi-nav__top');
+    if (open && header) {
+      item.querySelector('.phi-mega').style.setProperty('--phi-mega-top', Math.round(header.getBoundingClientRect().bottom) + 'px');
+    }
+    item.classList.toggle('is-open', open);
+    top.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (header) { header.classList.toggle('phi-header-open', open); }
+  }
+  if (item) {
+    var top = item.querySelector('.phi-nav__top');
+    item.addEventListener('mouseenter', function () {
+      clearTimeout(closeTimer);
+      openTimer = setTimeout(function () { setMega(true); }, 70);
+    });
+    item.addEventListener('mouseleave', function () {
+      clearTimeout(openTimer);
+      closeTimer = setTimeout(function () { setMega(false); }, 180);
+    });
+    item.addEventListener('focusin', function () { if (escaping) { return; } clearTimeout(closeTimer); setMega(true); });
+    item.addEventListener('focusout', function (e) {
+      if (!item.contains(e.relatedTarget)) { closeTimer = setTimeout(function () { setMega(false); }, 180); }
+    });
+    var touched = false;
+    top.addEventListener('pointerdown', function (e) { touched = e.pointerType === 'touch' && !item.classList.contains('is-open'); });
+    top.addEventListener('click', function (e) {
+      if (touched) { e.preventDefault(); touched = false; setMega(true); }
+    });
+    document.addEventListener('pointerdown', function (e) { if (!item.contains(e.target)) { setMega(false); } });
+  }
+
+  var drawer = document.getElementById('phi-drawer');
+  function setDrawer(open) {
+    if (!drawer) { return; }
+    document.documentElement.classList.toggle('phi-drawer-open', open);
+    if (open) {
+      returnTo = document.activeElement;
+      drawer.hidden = false;
+      void drawer.offsetHeight;
+      drawer.classList.add('is-open');
+      drawer.querySelector('.phi-drawer__close').focus({ preventScroll: true });
+    } else {
+      drawer.classList.remove('is-open');
+      drawer.hidden = true;
+      if (returnTo && returnTo.focus) { returnTo.focus({ preventScroll: true }); }
+    }
+  }
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest ? e.target.closest('a[href="#phi-menu"]') : null;
+    if (link) { e.preventDefault(); e.stopPropagation(); setDrawer(true); }
+  }, true);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Tab') { document.documentElement.classList.add('phi-kbd'); } });
+  document.addEventListener('pointerdown', function () { document.documentElement.classList.remove('phi-kbd'); });
+  if (drawer) {
+    var here = location.pathname.replace(/\/+$/, '/');
+    Array.prototype.forEach.call(drawer.querySelectorAll('.phi-menu a[href^="/"]'), function (a) {
+      if (a.pathname.replace(/\/+$/, '/') === here && here !== '/') { a.setAttribute('aria-current', 'page'); }
+    });
+    drawer.querySelector('.phi-drawer__close').addEventListener('click', function () { setDrawer(false); });
+    drawer.addEventListener('keydown', function (e) {
+      if (e.key !== 'Tab') { return; }
+      var f = drawer.querySelectorAll('a[href],button');
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+    window.matchMedia('(min-width:1025px)').addEventListener('change', function (m) {
+      if (m.matches && !drawer.hidden) { setDrawer(false); }
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') { return; }
+    if (drawer && !drawer.hidden) { setDrawer(false); }
+    if (item && item.classList.contains('is-open')) {
+      setMega(false);
+      escaping = true;
+      item.querySelector('.phi-nav__top').focus();
+      escaping = false;
+    }
+  });
+})();
+</script>
+				</div>
+					</div>
+				</div>
+				</header>
+				<div data-elementor-type="wp-page" data-elementor-id="2782" class="elementor elementor-2782" data-elementor-post-type="page">
+				<div class="elementor-element elementor-element-d4a6d74 e-flex e-con-boxed e-con e-parent" data-id="d4a6d74" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-d54bb5e e-con-full e-flex e-con e-child" data-id="d54bb5e" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-e79c858 elementor-widget-divider--view-line_text elementor-widget-divider--element-align-left elementor-widget elementor-widget-divider" data-id="e79c858" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+							<h1 class="elementor-divider__text elementor-divider__element">
+				Informations légales				</h1>
+						</span>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-513a8b7 elementor-widget elementor-widget-heading" data-id="513a8b7" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Mentions légales &amp;
+Politique de <span style="font-style: italic;color: #EBEBEB">confidentialité.</span></h3>				</div>
+				<div class="elementor-element elementor-element-21871b9 elementor-widget elementor-widget-text-editor" data-id="21871b9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									
+<p class="hero__desc">Conformément à la Loi fédérale sur la protection des données (LPD, révisée 2023) · phi-fiduciaire.ch</p>
+								</div>
+				</div>
+		<div class="elementor-element elementor-element-66f7444 e-con-full elementor-hidden-tablet elementor-hidden-mobile e-flex e-con e-child" data-id="66f7444" data-element_type="container" data-e-type="container">
+				</div>
+					</div>
+				</div>
+		<div class="elementor-element elementor-element-1141bb2 e-flex e-con-boxed e-con e-parent" data-id="1141bb2" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-8c6c1b2 e-n-tabs-mobile elementor-widget elementor-widget-n-tabs" data-id="8c6c1b2" data-element_type="widget" data-e-type="widget" data-settings="{&quot;tabs_justify_horizontal&quot;:&quot;start&quot;,&quot;horizontal_scroll&quot;:&quot;disable&quot;}" data-widget_type="nested-tabs.default">
+							<div class="e-n-tabs" data-widget-number="147243442" aria-label="Onglets. Ouvrez des éléments avec Entrer ou Espace, fermez-les avec Echape et naviguez à l&#039;aide des touches fléchées.">
+			<div class="e-n-tabs-heading" role="tablist">
+					<button id="e-n-tab-title-1472434421" data-tab-title-id="e-n-tab-title-1472434421" class="e-n-tab-title" aria-selected="true" data-tab-index="1" role="tab" tabindex="0" aria-controls="e-n-tab-content-1472434421" style="--n-tabs-title-order: 1;">
+						<span class="e-n-tab-title-text">
+				Mentions légales			</span>
+		</button>
+				<button id="e-n-tab-title-1472434422" data-tab-title-id="e-n-tab-title-1472434422" class="e-n-tab-title" aria-selected="false" data-tab-index="2" role="tab" tabindex="-1" aria-controls="e-n-tab-content-1472434422" style="--n-tabs-title-order: 2;">
+						<span class="e-n-tab-title-text">
+				Politique de confidentialité			</span>
+		</button>
+				<button id="e-n-tab-title-1472434423" data-tab-title-id="e-n-tab-title-1472434423" class="e-n-tab-title" aria-selected="false" data-tab-index="3" role="tab" tabindex="-1" aria-controls="e-n-tab-content-1472434423" style="--n-tabs-title-order: 3;">
+						<span class="e-n-tab-title-text">
+				Documents contractuels			</span>
+		</button>
+					</div>
+			<div class="e-n-tabs-content">
+				<div id="e-n-tab-content-1472434421" role="tabpanel" aria-labelledby="e-n-tab-title-1472434421" data-tab-index="1" style="--n-tabs-title-order: 1;" class="e-active elementor-element elementor-element-468e820 e-con-full e-flex e-con e-child" data-id="468e820" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-9e6eee6 e-flex e-con-boxed e-con e-child" data-id="9e6eee6" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-841ac4a e-n-tabs-mobile elementor-widget elementor-widget-n-tabs" data-id="841ac4a" data-element_type="widget" data-e-type="widget" data-settings="{&quot;motion_fx_motion_fx_scrolling&quot;:&quot;yes&quot;,&quot;motion_fx_devices&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;]}" data-widget_type="nested-tabs.default">
+							<div class="e-n-tabs" data-widget-number="138521674" aria-label="Onglets. Ouvrez des éléments avec Entrer ou Espace, fermez-les avec Echape et naviguez à l&#039;aide des touches fléchées.">
+			<div class="e-n-tabs-heading" role="tablist">
+					<button id="e-n-tab-title-1385216741" data-tab-title-id="e-n-tab-title-1385216741" class="e-n-tab-title" aria-selected="true" data-tab-index="1" role="tab" tabindex="0" aria-controls="e-n-tab-content-1385216741" style="--n-tabs-title-order: 1;">
+						<span class="e-n-tab-title-text">
+				Éditeur du site			</span>
+		</button>
+				<button id="#hebergement" data-tab-title-id="e-n-tab-title-1385216742" class="e-n-tab-title" aria-selected="false" data-tab-index="2" role="tab" tabindex="-1" aria-controls="e-n-tab-content-1385216742" style="--n-tabs-title-order: 2;">
+						<span class="e-n-tab-title-text">
+				Hébergement			</span>
+		</button>
+				<button id="e-n-tab-title-1385216743" data-tab-title-id="e-n-tab-title-1385216743" class="e-n-tab-title" aria-selected="false" data-tab-index="3" role="tab" tabindex="-1" aria-controls="e-n-tab-content-1385216743" style="--n-tabs-title-order: 3;">
+						<span class="e-n-tab-title-text">
+				Propriété intellectuelle			</span>
+		</button>
+				<button id="e-n-tab-title-1385216744" data-tab-title-id="e-n-tab-title-1385216744" class="e-n-tab-title" aria-selected="false" data-tab-index="4" role="tab" tabindex="-1" aria-controls="e-n-tab-content-1385216744" style="--n-tabs-title-order: 4;">
+						<span class="e-n-tab-title-text">
+				Responsabilité			</span>
+		</button>
+				<button id="e-n-tab-title-1385216745" data-tab-title-id="e-n-tab-title-1385216745" class="e-n-tab-title" aria-selected="false" data-tab-index="5" role="tab" tabindex="-1" aria-controls="e-n-tab-content-1385216745" style="--n-tabs-title-order: 5;">
+						<span class="e-n-tab-title-text">
+				Liens externes			</span>
+		</button>
+					</div>
+			<div class="e-n-tabs-content">
+				<div id="e-n-tab-content-1385216741" role="tabpanel" aria-labelledby="e-n-tab-title-1385216741" data-tab-index="1" style="--n-tabs-title-order: 1;" class="e-active elementor-element elementor-element-f5decf8 e-flex e-con-boxed e-con e-child" data-id="f5decf8" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-880aa18 e-con-full e-flex e-con e-child" data-id="880aa18" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-91bad38 elementor-widget elementor-widget-heading" data-id="91bad38" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">01</h2>				</div>
+				<div class="elementor-element elementor-element-aa1fc89 elementor-widget elementor-widget-heading" data-id="aa1fc89" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Éditeur du site</h2>				</div>
+				<div class="elementor-element elementor-element-47ff966 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="47ff966" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-686533a elementor-widget elementor-widget-text-editor" data-id="686533a" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<div class="services__header"><div class="description__header"><div class="description__header"><div class="page-hero"><p>Le présent site internet accessible à l’adresse <strong>phi-fiduciaire.ch</strong> est édité par :</p></div><nav class="tab-nav"></nav><div class="faq-search-container"><div class="faq-search-wrapper"> </div></div></div></div></div>								</div>
+				<div class="elementor-element elementor-element-71f6776 elementor-widget elementor-widget-text-editor" data-id="71f6776" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p><strong>PHI Fiduciaire Sàrl</strong></p><p>Rue de Malatrex 38<br />CH-1201 Genève<br />Suisse</p><p>Forme juridique : Société à responsabilité limitée<br />Registre du commerce : Canton de Genève<br />IDE : CHE-116.259.509<br />N° TVA : CHE-116.259.509 TVA</p><p>Téléphone : <a href="tel:+41774303693">077 430 36 93</a><br />E-mail : <a href="mailto:info@phi-fiduciaire.ch">info@phi-fiduciaire.ch</a></p>								</div>
+				</div>
+					</div>
+				</div>
+		<div id="e-n-tab-content-1385216742" role="tabpanel" aria-labelledby="#hebergement" data-tab-index="2" style="--n-tabs-title-order: 2;" class=" elementor-element elementor-element-90ff886 e-con-full e-flex e-con e-child" data-id="90ff886" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-15dd86b e-flex e-con-boxed e-con e-child" data-id="15dd86b" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-551aae9 e-con-full e-flex e-con e-child" data-id="551aae9" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-bfa97e6 elementor-widget elementor-widget-heading" data-id="bfa97e6" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">02</h2>				</div>
+				<div class="elementor-element elementor-element-3e6da95 elementor-widget elementor-widget-heading" data-id="3e6da95" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Hébergement
+</h2>				</div>
+				<div class="elementor-element elementor-element-5329cd5 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="5329cd5" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-caf1719 elementor-widget elementor-widget-text-editor" data-id="caf1719" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<div class="services__header"><div class="description__header"><div class="description__header"><div class="page-hero"><p>Le site est hébergé par :</p></div><nav class="tab-nav"></nav><div class="faq-search-container"><div class="faq-search-wrapper"> </div></div></div></div></div>								</div>
+				<div class="elementor-element elementor-element-570b613 elementor-widget elementor-widget-text-editor" data-id="570b613" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<div id="hebergement" class="legal-section"><div class="address-block"><strong>Infomaniak Network SA</strong>, Suisse — <a href="https://www.infomaniak.com" target="_blank" rel="noopener">www.infomaniak.com</a></div><p>Les données liées au site et aux formulaires sont hébergées en Suisse auprès d’Infomaniak.</p></div><div id="propriete" class="legal-section"> </div>								</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		<div id="e-n-tab-content-1385216743" role="tabpanel" aria-labelledby="e-n-tab-title-1385216743" data-tab-index="3" style="--n-tabs-title-order: 3;" class=" elementor-element elementor-element-060cffc e-con-full e-flex e-con e-child" data-id="060cffc" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-fe6c569 e-flex e-con-boxed e-con e-child" data-id="fe6c569" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-3c59fe7 e-con-full e-flex e-con e-child" data-id="3c59fe7" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-a01b91b elementor-widget elementor-widget-heading" data-id="a01b91b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">03</h2>				</div>
+				<div class="elementor-element elementor-element-b844da5 elementor-widget elementor-widget-heading" data-id="b844da5" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Propriété intellectuelle</h2>				</div>
+				<div class="elementor-element elementor-element-1a67cdf elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="1a67cdf" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-bd6af85 elementor-widget elementor-widget-text-editor" data-id="bd6af85" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<div id="hebergement" class="legal-section"><div class="address-block"><p>L’ensemble des contenus présents sur ce site — textes, images, logos, éléments graphiques, structure et tout autre élément accessible — est protégé par le droit de la propriété intellectuelle.</p><p>Sauf autorisation écrite préalable de PHI Fiduciaire Sàrl, toute reproduction, représentation, modification, diffusion ou exploitation, totale ou partielle, des contenus du site est interdite.</p></div></div><div id="propriete" class="legal-section"> </div>								</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		<div id="e-n-tab-content-1385216744" role="tabpanel" aria-labelledby="e-n-tab-title-1385216744" data-tab-index="4" style="--n-tabs-title-order: 4;" class=" elementor-element elementor-element-49698ea e-flex e-con-boxed e-con e-child" data-id="49698ea" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-82f044d e-con-full e-flex e-con e-child" data-id="82f044d" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-aa176f0 e-con-full e-flex e-con e-child" data-id="aa176f0" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-546dab3 elementor-widget elementor-widget-heading" data-id="546dab3" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">04</h2>				</div>
+				<div class="elementor-element elementor-element-0ad43dc elementor-widget elementor-widget-heading" data-id="0ad43dc" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Responsabilité
+</h2>				</div>
+				<div class="elementor-element elementor-element-10dcf72 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="10dcf72" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-3e88c18 elementor-widget elementor-widget-text-editor" data-id="3e88c18" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<div id="hebergement" class="legal-section"><div class="address-block"><div id="responsabilite" class="legal-section"><p>PHI Fiduciaire Sàrl s’efforce de fournir des informations exactes, à jour et complètes. Toutefois, elle ne peut garantir l’absence totale d’erreurs, d’omissions ou d’informations devenues obsolètes.</p><div class="notice-box">Les informations publiées sur ce site sont fournies à titre informatif et ne constituent pas un conseil personnalisé. Pour toute situation comptable, fiscale, administrative ou juridique spécifique, il est recommandé de contacter directement PHI Fiduciaire Sàrl afin d’obtenir un accompagnement adapté.</div><div class="notice-box"> </div><p>PHI Fiduciaire Sàrl ne peut être tenue responsable des dommages directs ou indirects résultant de l’utilisation du site ou de l’impossibilité d’y accéder.</p></div><div id="liens" class="legal-section"> </div></div></div><div id="propriete" class="legal-section"> </div>								</div>
+				</div>
+				</div>
+					</div>
+				</div>
+		<div id="e-n-tab-content-1385216745" role="tabpanel" aria-labelledby="e-n-tab-title-1385216745" data-tab-index="5" style="--n-tabs-title-order: 5;" class=" elementor-element elementor-element-68dc2bb e-con-full e-flex e-con e-child" data-id="68dc2bb" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-36fb2a5 e-con-full e-flex e-con e-child" data-id="36fb2a5" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-de24cff elementor-widget elementor-widget-heading" data-id="de24cff" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">05</h2>				</div>
+				<div class="elementor-element elementor-element-7daab5c elementor-widget elementor-widget-heading" data-id="7daab5c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Liens externes</h2>				</div>
+				<div class="elementor-element elementor-element-7a89a84 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="7a89a84" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-66ac9e9 elementor-widget elementor-widget-text-editor" data-id="66ac9e9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<div id="hebergement" class="legal-section"><div class="address-block"><div id="liens" class="legal-section"><p>Le site peut contenir des liens vers des sites tiers. PHI Fiduciaire Sàrl n’exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu, leur fonctionnement ou leur politique de confidentialité.</p></div></div></div><div id="propriete" class="legal-section"> </div>								</div>
+				</div>
+				</div>
+					</div>
+		</div>
+						</div>
+					</div>
+				</div>
+				</div>
+		<div id="e-n-tab-content-1472434422" role="tabpanel" aria-labelledby="e-n-tab-title-1472434422" data-tab-index="2" style="--n-tabs-title-order: 2;" class=" elementor-element elementor-element-b47f522 e-con-full e-flex e-con e-child" data-id="b47f522" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-84768cd e-flex e-con-boxed e-con e-child" data-id="84768cd" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+		<div class="elementor-element elementor-element-b7c1e00 e-con-full e-flex e-con e-child" data-id="b7c1e00" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-b7c1e01 elementor-widget elementor-widget-heading" data-id="b7c1e01" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Politique de confidentialité</h2>				</div>
+				<div class="elementor-element elementor-element-b7c1e02 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="b7c1e02" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-b7c1e03 elementor-widget elementor-widget-text-editor" data-id="b7c1e03" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<div class="legal-section"><p><em>Dernière mise à jour : 07.11.2026</em></p><p><strong>Responsable du traitement.</strong> PHI Fiduciaire Sàrl, Rue de Malatrex 38, 1201 Genève, <a href="mailto:info@phi-fiduciaire.ch">info@phi-fiduciaire.ch</a>.</p><p><strong>Finalités.</strong> Nous traitons les données que vous nous communiquez (formulaires, devis, dossier de création) pour répondre à votre demande, établir votre devis, suivre la relation commerciale et exécuter un éventuel mandat. Avec votre consentement, nous mesurons l’audience de notre site et l’efficacité de nos annonces publicitaires, notamment avec Google Analytics et Google Ads. L’origine de votre visite (source, support, campagne) peut être enregistrée avec votre demande.</p><p><strong>Destinataires.</strong> Vos données sont transmises à des prestataires qui nous fournissent des services d’hébergement, de gestion de la relation client, d’automatisation et de messagerie, ainsi qu’à Google pour la mesure d’audience et la publicité. Ces prestataires n’agissent que pour notre compte, sauf Google pour ses propres finalités.</p><p><strong>Communication à l’étranger.</strong> Certains prestataires traitent des données dans l’Union européenne ou aux États-Unis. La protection est assurée par des clauses contractuelles types.</p><p><strong>Cookies.</strong> Les cookies de mesure d’audience et de publicité ne sont déposés qu’avec votre consentement, que vous pouvez modifier ou retirer à tout moment via le lien « Paramètres des cookies » en pied de page.</p><p><strong>Conservation.</strong> Nous conservons vos données le temps nécessaire à ces finalités : 24 mois après le dernier contact pour une demande sans suite, 10 ans pour les clients (obligations comptables et fiscales).</p><p><strong>Vos droits.</strong> Vous pouvez demander l’accès, la rectification, l’effacement de vos données ou vous opposer à leur traitement en écrivant à <a href="mailto:info@phi-fiduciaire.ch">info@phi-fiduciaire.ch</a>. Vous pouvez déposer une plainte auprès du Préposé fédéral à la protection des données et à la transparence (PFPD).</p></div>								</div>
+				</div>
+					</div>
+				</div>
+				</div>
+		<div id="e-n-tab-content-1472434423" role="tabpanel" aria-labelledby="e-n-tab-title-1472434423" data-tab-index="3" style="--n-tabs-title-order: 3;" class=" elementor-element elementor-element-f33ae4a e-con-full e-flex e-con e-child" data-id="f33ae4a" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-ac12f17 e-con-full e-flex e-con e-child" data-id="ac12f17" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-58a9789 elementor-widget elementor-widget-heading" data-id="58a9789" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">PDF</h2>				</div>
+				<div class="elementor-element elementor-element-fdac02d elementor-widget elementor-widget-heading" data-id="fdac02d" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Documents contractuels</h2>				</div>
+				<div class="elementor-element elementor-element-14fcc77 elementor-widget-divider--view-line elementor-widget elementor-widget-divider" data-id="14fcc77" data-element_type="widget" data-e-type="widget" data-widget_type="divider.default">
+							<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+						</div>
+				<div class="elementor-element elementor-element-0c88287 elementor-widget elementor-widget-text-editor" data-id="0c88287" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Les documents ci-dessous s’appliquent aux prestations de PHI Fiduciaire Sàrl. Ils s’ouvrent en PDF dans un nouvel onglet.</p><ul><li><a href="/documents/conditions-generales/" target="_blank" rel="noopener" style="color:#1B3F3F;text-decoration:underline;text-underline-offset:3px">Conditions générales</a> — version 1.2, 2026</li><li><a href="/documents/description-prestations/" target="_blank" rel="noopener" style="color:#1B3F3F;text-decoration:underline;text-underline-offset:3px">Description des prestations</a> — version 1.1, en vigueur dès le 20 octobre 2026</li><li><a href="/documents/tarifs/" target="_blank" rel="noopener" style="color:#1B3F3F;text-decoration:underline;text-underline-offset:3px">Tarifs 2026</a> — tarifs des prestations, hors TVA</li></ul>								</div>
+				</div>
+				</div>
+					</div>
+		</div>
+						</div>
+					</div>
+				</div>
+				</div>
+				<footer data-elementor-type="footer" data-elementor-id="356" class="elementor elementor-356 elementor-location-footer" data-elementor-post-type="elementor_library">
+			<div class="elementor-element elementor-element-e0b189d e-con-full e-flex e-con e-parent" data-id="e0b189d" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+		<div class="elementor-element elementor-element-32ac6fb e-grid e-con-full e-con e-child" data-id="32ac6fb" data-element_type="container" data-e-type="container">
+		<div class="elementor-element elementor-element-9f78414 e-con-full e-flex e-con e-child" data-id="9f78414" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-cc7c516 elementor-widget elementor-widget-image" data-id="cc7c516" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+												<figure class="wp-caption">
+										<img width="211" height="131" src="https://phi-fiduciaire.ch/wp-content/uploads/2026/03/favicon.png" class="attachment-large size-large wp-image-718" alt="Logo PHI Fiduciaire" srcset="https://phi-fiduciaire.ch/wp-content/uploads/2026/03/favicon.png 211w, https://phi-fiduciaire.ch/wp-content/uploads/2026/03/favicon-18x12.png 18w" sizes="(max-width: 211px) 100vw, 211px" />											<figcaption class="widget-image-caption wp-caption-text"></figcaption>
+										</figure>
+									</div>
+				<div class="elementor-element elementor-element-e1421b8 elementor-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="e1421b8" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Rue de Malatrex 38 <p>1201 Genève</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-d7eb622 elementor-widget-mobile__width-initial elementor-widget elementor-widget-button" data-id="d7eb622" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="tel:+41774303693">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">+41 77 430 36 93</span>
+					</span>
+					</a>
+								</div>
+				<div class="elementor-element elementor-element-a0d875c elementor-widget-mobile__width-initial elementor-widget elementor-widget-button" data-id="a0d875c" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+										<a class="elementor-button elementor-button-link elementor-size-sm" href="mailto:info@phi-fiduciaire.ch">
+						<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">info@phi-fiduciaire.ch</span>
+					</span>
+					</a>
+								</div>
+				<div class="elementor-element elementor-element-a2e2a79 elementor-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="a2e2a79" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Lun–Ven 8:30–17:30</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-2db8299 elementor-align-start elementor-icon-list--layout-inline elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="2db8299" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items elementor-inline-items">
+							<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://www.linkedin.com/company/phi-fiduciaire-sàrl">
+
+												<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fab-linkedin" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">LinkedIn</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://www.facebook.com/phiadmin/">
+
+												<span class="elementor-icon-list-icon">
+							<svg aria-hidden="true" class="e-font-icon-svg e-fab-facebook" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M504 256C504 119 393 8 256 8S8 119 8 256c0 123.78 90.69 226.38 209.25 245V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.28c-30.8 0-40.41 19.12-40.41 38.73V256h68.78l-11 71.69h-57.78V501C413.31 482.38 504 379.78 504 256z"></path></svg>						</span>
+										<span class="elementor-icon-list-text">Facebook</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-3372b91 e-con-full elementor-hidden-mobile e-flex e-con e-child" data-id="3372b91" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-5ba3d51 elementor-widget__width-initial elementor-widget elementor-widget-html" data-id="5ba3d51" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+					<a class="phi-map" href="https://maps.google.com/?cid=3062222191625880894" target="_blank" rel="noopener" aria-label="PHI Fiduciaire sur Google Maps (s’ouvre dans un nouvel onglet)"><img src="https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-geneve.webp" width="600" height="380" alt="Plan : PHI Fiduciaire, Rue de Malatrex 38, 1201 Genève" loading="lazy" decoding="async"><span class="phi-map__cta">Voir sur Google Maps →</span><span class="phi-map__credit">© OpenStreetMap</span></a><style>.phi-map{position:relative;display:block;height:190px;overflow:hidden}.phi-map img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s ease}.phi-map:hover img,.phi-map:focus-visible img{transform:scale(1.04)}.phi-map__cta{position:absolute;left:8px;bottom:8px;background:#fff;color:#1B3F3F;font:600 12px/1 "Avenir LT Pro",Arial,sans-serif;padding:7px 10px}.phi-map__credit{position:absolute;right:3px;bottom:2px;font:9px/1.3 Arial,sans-serif;color:#1B3F3F;background:rgba(255,255,255,.75);padding:0 3px}</style>				</div>
+				</div>
+		<div class="elementor-element elementor-element-ebdf4d6 e-con-full e-flex e-con e-child" data-id="ebdf4d6" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-99a2b5c phi-fold elementor-widget elementor-widget-heading" data-id="99a2b5c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default">Services</p>				</div>
+				<div class="elementor-element elementor-element-4b35102 elementor-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="4b35102" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="/services/comptabilite-geneve/">
+
+											<span class="elementor-icon-list-text">Comptabilité PME</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/services/fiscalite-tva-geneve/">
+
+											<span class="elementor-icon-list-text">Fiscalité &amp; TVA</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/services/gestion-salaires-geneve/">
+
+											<span class="elementor-icon-list-text">Gestion RH &amp; fiches de salaire</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/services/creation-entreprise-geneve/">
+
+											<span class="elementor-icon-list-text">Création de société</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/">
+
+											<span class="elementor-icon-list-text">Domiciliation d’entreprise</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/">
+
+											<span class="elementor-icon-list-text">Mandat d’administrateur</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+		<div class="elementor-element elementor-element-f405a47 e-con-full e-flex e-con e-child" data-id="f405a47" data-element_type="container" data-e-type="container">
+				<div class="elementor-element elementor-element-9a1bd2c phi-fold elementor-widget elementor-widget-heading" data-id="9a1bd2c" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default">LIENS</p>				</div>
+				<div class="elementor-element elementor-element-7851d3b elementor-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="7851d3b" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="/notre-fiduciaire/">
+
+											<span class="elementor-icon-list-text">À propos</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/contact/">
+
+											<span class="elementor-icon-list-text">Contact</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/faqs/">
+
+											<span class="elementor-icon-list-text">Questions fréquentes</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/informations-legales/">
+
+											<span class="elementor-icon-list-text">Informations légales</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/documents/conditions-generales/" target="_blank">
+
+											<span class="elementor-icon-list-text">Conditions générales</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/documents/description-prestations/" target="_blank">
+
+											<span class="elementor-icon-list-text">Description des prestations</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/documents/tarifs/" target="_blank">
+
+											<span class="elementor-icon-list-text">Tarifs 2026</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/politique-de-cookies/">
+
+											<span class="elementor-icon-list-text">Politique de cookies</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="#gerer-cookies">
+
+											<span class="elementor-icon-list-text">Paramètres des cookies</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-29228cb phi-fold elementor-widget elementor-widget-heading" data-id="29228cb" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<p class="elementor-heading-title elementor-size-default">GUIDES PRATIQUES</p>				</div>
+				<div class="elementor-element elementor-element-81b0049 elementor-align-start elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="81b0049" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="/services/creation-entreprise-geneve/creer-sarl/">
+
+											<span class="elementor-icon-list-text">Guide : créer une Sàrl</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/services/creation-entreprise-geneve/creer-sa/">
+
+											<span class="elementor-icon-list-text">Guide : créer une SA</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="/services/modification-societe-geneve/transformer-sarl-en-sa/">
+
+											<span class="elementor-icon-list-text">Guide : transformer une Sàrl en SA</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				</div>
+				</div>
+		<div class="elementor-element elementor-element-dd16d18 e-flex e-con-boxed e-con e-child" data-id="dd16d18" data-element_type="container" data-e-type="container">
+					<div class="e-con-inner">
+				<div class="elementor-element elementor-element-98c3d8e elementor-align-start elementor-icon-list--layout-inline elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="98c3d8e" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items elementor-inline-items">
+							<li class="elementor-icon-list-item elementor-inline-item">
+										<span class="elementor-icon-list-text">© 2026 PHI Fiduciaire Sàrl · Tous droits réservés</span>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-c00c1e3 elementor-align-start elementor-icon-list--layout-inline elementor-hidden-desktop elementor-hidden-tablet elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="c00c1e3" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
+							<ul class="elementor-icon-list-items elementor-inline-items">
+							<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="/informations-legales/">
+
+											<span class="elementor-icon-list-text">Informations légales</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="/documents/conditions-generales/" target="_blank">
+
+											<span class="elementor-icon-list-text">Conditions générales</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="/politique-de-cookies/">
+
+											<span class="elementor-icon-list-text">Politique de cookies</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="#gerer-cookies">
+
+											<span class="elementor-icon-list-text">Paramètres des cookies</span>
+											</a>
+									</li>
+						</ul>
+						</div>
+				<div class="elementor-element elementor-element-f01d356 phi-fold-js elementor-widget elementor-widget-html" data-id="f01d356" data-element_type="widget" data-e-type="widget" data-widget_type="html.default">
+					<style>
+.phi-fold-js{display:none!important}
+@media (max-width:767px){
+.phi-fold-ready .elementor-element-32ac6fb{row-gap:0!important}
+.phi-fold-ready .elementor-element-9f78414{margin-bottom:20px}
+.phi-fold-ready .elementor-element-ebdf4d6,.phi-fold-ready .elementor-element-f405a47{width:100%!important;max-width:100%!important;flex-direction:column!important;align-items:stretch!important;gap:0!important}
+.phi-fold-ready .phi-fold,.phi-fold-ready .phi-fold + .elementor-widget-icon-list{width:100%!important;max-width:100%!important;margin:0!important}
+.phi-fold-ready .phi-fold + .elementor-widget-icon-list{padding-bottom:14px}
+.phi-fold-ready .elementor-element-29228cb{border-bottom:0}
+.phi-fold-ready .phi-fold{border-top:1px solid rgba(255,255,255,.15)}
+.phi-fold-ready .phi-fold .elementor-heading-title{display:flex;justify-content:space-between;align-items:center;min-height:48px;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.phi-fold-ready .phi-fold .elementor-heading-title::after{content:"";flex:none;width:8px;height:8px;margin:0 4px 4px 12px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform .2s}
+.phi-fold-ready .phi-fold.is-open .elementor-heading-title::after{transform:rotate(-135deg);margin-bottom:-4px}
+.phi-fold-ready .phi-fold:not(.is-open) + .elementor-widget-icon-list{display:none}
+.phi-fold-ready .phi-fold .elementor-heading-title:focus-visible{outline:2px solid #fff;outline-offset:2px}
+}
+@media (max-width:767px){
+.elementor-356 .elementor-element-e0b189d{row-gap:0!important}
+.elementor-356 .elementor-element-e0b189d .elementor-icon-list-text,.elementor-356 .elementor-element-e0b189d .elementor-icon-list-text p,.elementor-356 .elementor-element-e0b189d .elementor-button-text{font-family:'Avenir LT Pro',sans-serif!important;font-size:14px!important;font-weight:400!important;line-height:1.6!important;letter-spacing:0!important;text-transform:none!important}
+.elementor-356 .elementor-element-9f78414{row-gap:6px!important}
+.elementor-356 .elementor-element-cc7c516{margin-bottom:44px!important}
+.elementor-356 .elementor-element-e1421b8 .elementor-icon-list-text p{margin:0!important}
+.elementor-356 .elementor-element-a2e2a79 .elementor-icon-list-text{color:rgba(255,255,255,.7)!important}
+.elementor-356 .elementor-element-2db8299{margin-top:12px!important}
+.elementor-356 .elementor-element-9f78414 .elementor-icon-list-item,.elementor-356 .elementor-element-9f78414 .elementor-button{padding-top:0!important;padding-bottom:0!important;margin-top:0!important;margin-bottom:0!important;min-height:0!important}
+.elementor-356 .elementor-element-ebdf4d6{margin-top:8px!important}
+.elementor-356 .elementor-element-e1421b8{margin-top:0!important}
+.elementor-356 .elementor-element-d7eb622{margin-top:6px!important}
+.phi-fold-ready .phi-fold .elementor-heading-title{font-family:'Avenir LT Pro',sans-serif!important;font-size:13px!important;font-weight:400!important;letter-spacing:1.2px!important;line-height:1.3!important}
+.phi-fold-ready .elementor-element-29228cb{border-bottom:1px solid rgba(255,255,255,.15)!important}
+.phi-fold-ready .phi-fold + .elementor-widget-icon-list .elementor-icon-list-item{padding:7px 0!important;margin:0!important}
+.phi-fold-ready .phi-fold + .elementor-widget-icon-list{padding-bottom:10px!important}
+.elementor-356 .elementor-element-dd16d18{border-top:0!important;padding-top:8px!important;row-gap:10px!important;gap:10px!important}
+.elementor-356 .elementor-element-98c3d8e .elementor-icon-list-text,.elementor-356 .elementor-element-c00c1e3 .elementor-icon-list-text{font-size:13px!important;color:rgba(255,255,255,.7)!important}
+.elementor-356 .elementor-element-c00c1e3 .elementor-icon-list-items{column-gap:18px!important;row-gap:2px!important;margin:0!important}
+.elementor-356 .elementor-element-c00c1e3 .elementor-icon-list-item{margin:0!important;padding:0!important}
+}
+@media (max-width:767px){
+.phi-fold,.phi-fold *{-webkit-tap-highlight-color:transparent!important}
+.phi-fold .elementor-heading-title:focus:not(:focus-visible){outline:none!important}
+.elementor-356 .elementor-element-2db8299 .elementor-icon-list-items{column-gap:12px!important}
+.elementor-356 .elementor-element-c00c1e3 .elementor-icon-list-items{display:grid!important;grid-template-columns:auto auto;justify-content:start;column-gap:28px!important;row-gap:8px!important}
+.elementor-356 .elementor-element-cc7c516{margin-left:-13px!important}
+}
+</style>
+<script>
+(function(){
+var mq=window.matchMedia('(max-width:767px)');
+function init(){
+var heads=document.querySelectorAll('.phi-fold');
+if(!heads.length)return;
+heads.forEach(function(h,i){
+var t=h.querySelector('.elementor-heading-title'),list=h.nextElementSibling;
+if(!t||!list)return;
+if(!list.id)list.id='phi-fold-list-'+i;
+function sync(){
+if(mq.matches){t.setAttribute('role','button');t.setAttribute('tabindex','0');t.setAttribute('aria-controls',list.id);t.setAttribute('aria-expanded',h.classList.contains('is-open')?'true':'false');}
+else{['role','tabindex','aria-controls','aria-expanded'].forEach(function(a){t.removeAttribute(a);});}
+}
+function toggle(){if(!mq.matches)return;h.classList.toggle('is-open');sync();}
+t.addEventListener('click',toggle);
+t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});
+if(mq.addEventListener){mq.addEventListener('change',sync);}else{mq.addListener(sync);}
+sync();
+});
+document.documentElement.classList.add('phi-fold-ready');
+}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init);}else{init();}
+})();
+</script>
+				</div>
+					</div>
+				</div>
+				</div>
+				</footer>
+		
+<template id="tp-language" data-tp-language="fr_FR"></template>
+<!-- Consent Management powered by Complianz | GDPR/CCPA Cookie Consent https://wordpress.org/plugins/complianz-gdpr -->
+<div id="cmplz-cookiebanner-container"><div id="cmplz-cookiebanner-1-optin" class="cmplz-cookiebanner cmplz-hidden banner-1 phi-banniere optin cmplz-bottom-right cmplz-categories-type-view-preferences" aria-modal="true" data-nosnippet="true" role="dialog" aria-live="polite" aria-labelledby="cmplz-header-1-optin" aria-describedby="cmplz-message-1-optin">
+	<div class="cmplz-header">
+		<div class="cmplz-logo"></div>
+		<div class="cmplz-title" id="cmplz-header-1-optin">Gérer vos cookies</div>
+		<div class="cmplz-close" tabindex="0" role="button" aria-label="Fermer la boîte de dialogue">
+			<svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="times" class="svg-inline--fa fa-times fa-w-11" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512" width="20" height="20"><path fill="currentColor" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
+		</div>
+	</div>
+
+	<div class="cmplz-divider cmplz-divider-header"></div>
+	<div class="cmplz-body">
+		<div class="cmplz-message" id="cmplz-message-1-optin">Nous utilisons des cookies pour mesurer l’audience de notre site et l’efficacité de nos annonces (Google Analytics, Google Ads, HubSpot). Vous pouvez accepter, refuser ou choisir par catégorie. Vous pouvez modifier votre choix à tout moment.</div>
+		<!-- categories start -->
+		<div class="cmplz-categories">
+			<div class="cmplz-category cmplz-functional">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-functional-1-optin">Nécessaires</span>
+					<span class='cmplz-always-active'>
+						<span class="cmplz-banner-checkbox">
+							<input type="checkbox"
+									id="cmplz-functional-optin"
+									data-category="cmplz_functional"
+									class="cmplz-consent-checkbox cmplz-functional"
+									size="40"
+									value="1"/>
+							<label class="cmplz-label" for="cmplz-functional-optin"><span class="screen-reader-text">Nécessaires</span></label>
+						</span>
+						Toujours activé					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-functional-1-optin"
+							aria-labelledby="cmplz-title-functional-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-functional-1-optin" hidden>
+					<span class="cmplz-description-functional">Indispensables au fonctionnement du site (sécurité, mémorisation de votre choix de cookies). Ils ne peuvent pas être désactivés.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-preferences">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-preferences-1-optin">Préférences</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-preferences-optin"
+								data-category="cmplz_preferences"
+								class="cmplz-consent-checkbox cmplz-preferences"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-preferences-optin"><span class="screen-reader-text">Préférences</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-preferences-1-optin"
+							aria-labelledby="cmplz-title-preferences-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-preferences-1-optin" hidden>
+					<span class="cmplz-description-preferences">The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-statistics">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-statistics-1-optin">Statistiques</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-statistics-optin"
+								data-category="cmplz_statistics"
+								class="cmplz-consent-checkbox cmplz-statistics"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-statistics-optin"><span class="screen-reader-text">Statistiques</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-statistics-1-optin"
+							aria-labelledby="cmplz-title-statistics-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-statistics-1-optin" hidden>
+					<span class="cmplz-description-statistics">Mesure d’audience avec Google Analytics : pages vues, provenance des visites, demandes envoyées. Les données servent uniquement à améliorer le site.</span>
+					<span class="cmplz-description-statistics-anonymous">The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-marketing">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-marketing-1-optin">Marketing</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-marketing-optin"
+								data-category="cmplz_marketing"
+								class="cmplz-consent-checkbox cmplz-marketing"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-marketing-optin"><span class="screen-reader-text">Marketing</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-marketing-1-optin"
+							aria-labelledby="cmplz-title-marketing-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-marketing-1-optin" hidden>
+					<span class="cmplz-description-marketing">Mesure et optimisation de nos campagnes Google Ads (conversions, audiences publicitaires) et suivi des visites dans notre CRM HubSpot.</span>
+				</div>
+			</div>
+		</div><!-- categories end -->
+			</div>
+
+	<div class="cmplz-links cmplz-information">
+		<ul>
+			<li><a class="cmplz-link cmplz-manage-options cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Gérer les options</a></li>
+			<li><a class="cmplz-link cmplz-manage-third-parties cookie-statement" href="#" data-relative_url="#cmplz-cookies-overview">Gérer les services</a></li>
+			<li><a class="cmplz-link cmplz-manage-vendors tcf cookie-statement" href="#" data-relative_url="#cmplz-tcf-wrapper">Gérer {vendor_count} fournisseurs</a></li>
+			<li><a class="cmplz-link cmplz-external cmplz-read-more-purposes tcf" target="_blank" rel="noopener noreferrer nofollow" href="https://cookiedatabase.org/tcf/purposes/" aria-label="En savoir plus sur les finalités de TCF de la base de données de cookies">En savoir plus sur ces finalités</a></li>
+		</ul>
+			</div>
+
+	<div class="cmplz-divider cmplz-footer"></div>
+
+	<div class="cmplz-buttons">
+		<button class="cmplz-btn cmplz-accept">Accepter</button>
+		<button class="cmplz-btn cmplz-deny">Refuser</button>
+		<button class="cmplz-btn cmplz-view-preferences">Personnaliser</button>
+		<button class="cmplz-btn cmplz-save-preferences">Enregistrer mes choix</button>
+		<a class="cmplz-btn cmplz-manage-options tcf cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Personnaliser</a>
+			</div>
+
+
+	<div class="cmplz-documents cmplz-links">
+		<ul>
+			<li><a class="cmplz-link cookie-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link privacy-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link impressum" href="#" data-relative_url="">{title}</a></li>
+		</ul>
+			</div>
+</div>
+</div>
+					<div id="cmplz-manage-consent" data-nosnippet="true"><button class="cmplz-btn cmplz-hidden cmplz-manage-consent manage-consent-1" aria-haspopup="dialog" aria-controls="cmplz-cookiebanner-1-optin">Gérer le consentement</button>
+
+</div>			<script>
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			<script id="hello-theme-frontend-js" src="https://phi-fiduciaire.ch/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.5.2"></script>
+<script id="elementor-webpack-runtime-js" src="https://phi-fiduciaire.ch/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.1"></script>
+<script id="jquery-core-js" src="https://phi-fiduciaire.ch/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://phi-fiduciaire.ch/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="elementor-frontend-modules-js" src="https://phi-fiduciaire.ch/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.1"></script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="https://phi-fiduciaire.ch/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"></script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Partager sur Facebook","shareOnX":"Partager sur X","pinIt":"L\u2019\u00e9pingler","download":"T\u00e9l\u00e9charger","downloadImage":"T\u00e9l\u00e9charger une image","fullscreen":"Plein \u00e9cran","zoom":"Zoom","share":"Partager","playVideo":"Lire la vid\u00e9o","previous":"Pr\u00e9c\u00e9dent","next":"Suivant","close":"Fermer","a11yCarouselPrevSlideMessage":"Diapositive pr\u00e9c\u00e9dente","a11yCarouselNextSlideMessage":"Diapositive suivante","a11yCarouselFirstSlideMessage":"Ceci est la premi\u00e8re diapositive","a11yCarouselLastSlideMessage":"Ceci est la derni\u00e8re diapositive","a11yCarouselPaginationBulletMessage":"Aller \u00e0 la diapositive"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Portrait mobile","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Paysage","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablette en mode portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablette en mode paysage","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Portable","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"\u00c9cran large","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.1","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"theme_builder_v2":true,"hello-theme-header-footer":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true,"mega-menu":true},"urls":{"assets":"https:\/\/phi-fiduciaire.ch\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/phi-fiduciaire.ch\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/phi-fiduciaire.ch\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"69d8e25586","atomicFormsSendForm":"61366af226"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"logo","hello_header_menu_layout":"horizontal","hello_footer_logo_type":"logo"},"post":{"id":2782,"title":"Mentions%20l%C3%A9gales%20%26%20Confidentialit%C3%A9%20%7C%20PHI%20Fiduciaire%20Gen%C3%A8ve","excerpt":"","featuredImage":false}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script id="elementor-frontend-js" src="https://phi-fiduciaire.ch/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.1"></script>
+<script id="e-sticky-js" src="https://phi-fiduciaire.ch/wp-content/plugins/pro-elements/assets/lib/sticky/jquery.sticky.min.js?ver=4.4.2"></script>
+<script id="cmplz-cookiebanner-js-extra">
+var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"3","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"https://phi-fiduciaire.ch/wp-json/complianz/v1/","locale":"lang=fr&locale=fr_FR","set_cookies_on_root":"1","cookie_domain":"phi-fiduciaire.ch","current_policy_id":"1","cookie_path":"/","categories":{"statistics":"statistiques","marketing":"marketing"},"tcf_active":"","placeholdertext":"Cliquez pour accepter les cookies {category} et activer ce contenu","css_file":"https://phi-fiduciaire.ch/wp-content/uploads/complianz/css/banner-1-optin.css?v=3","page_links":{"eu":{"cookie-statement":{"title":"Politique de cookies","url":"https://phi-fiduciaire.ch/politique-de-cookies/"},"privacy-statement":{"title":"D\u00e9claration de confidentialit\u00e9","url":"https://phi-fiduciaire.ch/informations-legales/"}}},"tm_categories":"1","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Cliquez pour accepter les cookies {category} et activer ce contenu","iapi_nav":"fallback","is_cookiepolicy_page":""};
+//# sourceURL=cmplz-cookiebanner-js-extra
+</script>
+<script defer id="cmplz-cookiebanner-js" src="https://phi-fiduciaire.ch/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1796103796"></script>
+<script id="cmplz-cookiebanner-js-after">
+	
+		if ('undefined' != typeof window.jQuery) {
+			jQuery(document).ready(function ($) {
+				$(document).on('elementor/popup/show', () => {
+					let rev_cats = cmplz_categories.reverse();
+					for (let key in rev_cats) {
+						if (rev_cats.hasOwnProperty(key)) {
+							let category = cmplz_categories[key];
+							if (cmplz_has_consent(category)) {
+								document.querySelectorAll('[data-category="' + category + '"]').forEach(obj => {
+									cmplz_remove_placeholder(obj);
+								});
+							}
+						}
+					}
+
+					let services = cmplz_get_services_on_page();
+					for (let key in services) {
+						if (services.hasOwnProperty(key)) {
+							let service = services[key].service;
+							let category = services[key].category;
+							if (cmplz_has_service_consent(service, category)) {
+								document.querySelectorAll('[data-service="' + service + '"]').forEach(obj => {
+									cmplz_remove_placeholder(obj);
+								});
+							}
+						}
+					}
+				});
+			});
+		}
+	
+	
+//# sourceURL=cmplz-cookiebanner-js-after
+</script>
+<script id="wp-hooks-js" src="https://phi-fiduciaire.ch/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://phi-fiduciaire.ch/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/phi-fiduciaire.ch\/wp-admin\/admin-ajax.php","nonce":"828a3de2f9","urls":{"assets":"https:\/\/phi-fiduciaire.ch\/wp-content\/plugins\/pro-elements\/assets\/","rest":"https:\/\/phi-fiduciaire.ch\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"fr_FR","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/phi-fiduciaire.ch\/wp-content\/plugins\/pro-elements\/modules\/lottie\/assets\/animations\/default.json"}};
+//# sourceURL=elementor-pro-frontend-js-before
+</script>
+<script id="elementor-pro-frontend-js" src="https://phi-fiduciaire.ch/wp-content/plugins/pro-elements/assets/js/frontend.min.js?ver=4.4.2"></script>
+<script id="pro-elements-handlers-js" src="https://phi-fiduciaire.ch/wp-content/plugins/pro-elements/assets/js/elements-handlers.min.js?ver=4.4.2"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://phi-fiduciaire.ch/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://phi-fiduciaire.ch/wp-includes/js/wp-emoji-loader.min.js
+</script>
+<script class="cmplz-native" id="phi-manage-cookies">
+document.addEventListener('click',function(e){
+	var a=e.target.closest?e.target.closest('a[href="#gerer-cookies"]'):null;
+	if(!a){return;}
+	e.preventDefault();
+	var b=document.querySelector('#cmplz-manage-consent .cmplz-manage-consent');
+	if(b){b.click();}else{location.href='/politique-de-cookies/';}
+});
+</script>
+	<script class="cmplz-native" id="phi-lead-events">
+window.addEventListener('load',function(){
+	if(!window.jQuery){return;}
+	jQuery(document).on('submit_success',function(e){
+		var f=e.target&&e.target.closest?e.target.closest('form'):null;
+		(window.dataLayer=window.dataLayer||[]).push({event:'generate_lead',lead_source:'contact_form',form_name:(f&&f.getAttribute('name'))||'elementor_form'});
+	});
+});
+</script>
+	
+</body>
+</html>

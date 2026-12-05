@@ -1,0 +1,2154 @@
+[
+  {
+    "label": "robots-txt",
+    "url": "https://phi-fiduciaire.ch/robots.txt",
+    "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+    "status": 200,
+    "finalUrl": "https://phi-fiduciaire.ch/robots.txt",
+    "headers": {
+      "accept-ranges": "bytes",
+      "connection": "Upgrade",
+      "content-encoding": "gzip",
+      "content-length": "115",
+      "content-type": "text/plain",
+      "date": "Thu, 03 Dec 2026 15:03:32 GMT",
+      "etag": "\"78-658884dec5afb-gzip\"",
+      "last-modified": "Sat, 08 Aug 2026 12:31:46 GMT",
+      "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Apache",
+      "strict-transport-security": "max-age=16000000",
+      "vary": "Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "bytes": 120,
+    "elapsedMs": 116
+  },
+  {
+    "label": "homepage",
+    "url": "https://phi-fiduciaire.ch/",
+    "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+    "status": 200,
+    "finalUrl": "https://phi-fiduciaire.ch/",
+    "headers": {
+      "connection": "Upgrade",
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 03 Dec 2026 15:03:32 GMT",
+      "link": "<https://phi-fiduciaire.ch/wp-json/>; rel=\"https://api.w.org/\", <https://phi-fiduciaire.ch/wp-json/wp/v2/pages/725>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://phi-fiduciaire.ch/>; rel=shortlink",
+      "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Apache",
+      "strict-transport-security": "max-age=16000000",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding,X-FORWARDED-PROTO",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "bytes": 294181,
+    "page": {
+      "title": "Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire",
+      "description": "Fiduciaire à Genève pour PME et indépendants. Comptabilité, fiscalité, salaires, création de société et domiciliation. 15 ans d’expérience.",
+      "canonical": "https://phi-fiduciaire.ch/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "language": "fr-FR",
+      "h1": [
+        "Fiduciaire à Genève depuis 2011"
+      ],
+      "headings": [
+        "Votre comptabilité et votre fiscalité gérées de A à Z",
+        "Des services fiduciaires\nsur mesure à Genève",
+        "Comptabilité",
+        "Fiscalité & TVA",
+        "Création de société (Sàrl / SA)",
+        "Gestion RH & fiches de salaire",
+        "Domiciliation d’entreprise",
+        "Mandat d’administrateur",
+        "Ce qui change\nlorsque vous travaillez avec PHI",
+        "Suivi personnalisé",
+        "Disponibilité & proximité",
+        "Expertise multilingue",
+        "Calculez votre tarif en 2 minutes.",
+        "Établis à Genève depuis 15 ans –\nnous connaissons votre canton.",
+        "Questions fréquentes sur nos services à Genève",
+        "Quels sont vos tarifs pour la comptabilité d’une PME à Genève ?",
+        "Dois-je m’engager sur une longue durée ?",
+        "Comment se passe la transition si je change de fiduciaire ?",
+        "Accompagnez-vous la création de société (Sàrl ou SA) à Genève?",
+        "Proposez-vous un premier entretien gratuit ?",
+        "Travaillez-vous avec des sociétés étrangères établies en Suisse ?",
+        "Confiez-nous votre gestion administrative dès cette semaine."
+      ],
+      "alternates": [
+        {
+          "language": "fr-FR",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "language": "fr",
+          "href": "https://phi-fiduciaire.ch/"
+        }
+      ],
+      "og": [
+        {
+          "name": "og:locale",
+          "content": "fr_FR"
+        },
+        {
+          "name": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "og:title",
+          "content": "Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire"
+        },
+        {
+          "name": "og:description",
+          "content": "Fiduciaire à Genève pour PME et indépendants. Comptabilité, fiscalité, salaires, création de société et domiciliation. 15 ans d’expérience."
+        },
+        {
+          "name": "og:url",
+          "content": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "name": "og:site_name",
+          "content": "PHI Fiduciaire"
+        },
+        {
+          "name": "og:updated_time",
+          "content": "2026-11-17T22:00:10+00:00"
+        },
+        {
+          "name": "og:image",
+          "content": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi-1024x340.png"
+        },
+        {
+          "name": "og:image:secure_url",
+          "content": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi-1024x340.png"
+        },
+        {
+          "name": "og:image:width",
+          "content": "800"
+        },
+        {
+          "name": "og:image:height",
+          "content": "266"
+        },
+        {
+          "name": "og:image:alt",
+          "content": "Logo PHI Fiduciaire"
+        },
+        {
+          "name": "og:image:type",
+          "content": "image/png"
+        }
+      ],
+      "schemas": [
+        {
+          "index": 0,
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Place",
+                "@id": "https://phi-fiduciaire.ch/#place",
+                "geo": {
+                  "@type": "GeoCoordinates",
+                  "latitude": "46.2072721",
+                  "longitude": " 6.138091"
+                },
+                "hasMap": "https://www.google.com/maps/search/?api=1&amp;query=46.2072721, 6.138091",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Rue de Malatrex 38",
+                  "addressLocality": "Genève",
+                  "addressRegion": "Genève",
+                  "postalCode": "1201",
+                  "addressCountry": "CH"
+                }
+              },
+              {
+                "@type": [
+                  "AccountingService",
+                  "Organization"
+                ],
+                "@id": "https://phi-fiduciaire.ch/#organization",
+                "name": "PHI Fiduciaire",
+                "url": "https://phi-fiduciaire.ch/",
+                "sameAs": [
+                  "https://www.facebook.com/phiadmin/",
+                  "https://www.linkedin.com/company/phi-fiduciaire-s%C3%A0rl/",
+                  "https://maps.google.com/?cid=3062222191625880894"
+                ],
+                "email": "info@phi-fiduciaire.ch",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Rue de Malatrex 38",
+                  "addressLocality": "Genève",
+                  "addressRegion": "Genève",
+                  "postalCode": "1201",
+                  "addressCountry": "CH"
+                },
+                "logo": {
+                  "@type": "ImageObject",
+                  "@id": "https://phi-fiduciaire.ch/#logo",
+                  "url": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+                  "contentUrl": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+                  "caption": "PHI Fiduciaire",
+                  "inLanguage": "fr-FR",
+                  "width": "512",
+                  "height": "512"
+                },
+                "priceRange": "$$",
+                "openingHours": [
+                  "Mo,Tu,We,Th,Fr 08:30-17:30"
+                ],
+                "description": "Fiduciaire à Genève accompagnant les PME, indépendants et entrepreneurs dans la comptabilité, la fiscalité, la TVA, la gestion des salaires, la création de société, la domiciliation et l’administration d’entreprise.",
+                "legalName": "PHI Fiduciaire Sàrl",
+                "location": {
+                  "@id": "https://phi-fiduciaire.ch/#place"
+                },
+                "image": {
+                  "@id": "https://phi-fiduciaire.ch/#logo"
+                },
+                "telephone": "+41774303693"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://phi-fiduciaire.ch/#website",
+                "url": "https://phi-fiduciaire.ch",
+                "name": "PHI Fiduciaire",
+                "alternateName": "PHI",
+                "publisher": {
+                  "@id": "https://phi-fiduciaire.ch/#organization"
+                },
+                "inLanguage": "fr-FR",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://phi-fiduciaire.ch/?s={search_term_string}",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "ImageObject",
+                "@id": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp",
+                "url": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp",
+                "width": "740",
+                "height": "600",
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": [
+                  "WebPage",
+                  "FAQPage"
+                ],
+                "@id": "https://phi-fiduciaire.ch/#webpage",
+                "url": "https://phi-fiduciaire.ch/",
+                "name": "Fiduciaire Genève | PME &amp; Indépendants | PHI Fiduciaire",
+                "datePublished": "2026-04-16T22:23:20+00:00",
+                "dateModified": "2026-11-17T22:00:10+00:00",
+                "about": {
+                  "@id": "https://phi-fiduciaire.ch/#organization"
+                },
+                "isPartOf": {
+                  "@id": "https://phi-fiduciaire.ch/#website"
+                },
+                "primaryImageOfPage": {
+                  "@id": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp"
+                },
+                "inLanguage": "fr-FR",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Quels sont vos tarifs pour la comptabilité d'une PME à Genève ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Pour une PME de 1 à 5 collaborateurs sans assujettissement à la TVA : forfait dès CHF 400.- HT par mois (TVA 8,1 % en sus) pour la tenue de la comptabilité courante, selon la fréquence des saisies et le volume de transactions ; la clôture annuelle et les états financiers sont facturés séparément. Pour les sociétés avec TVA ou une activité plus complexe, le tarif est établi sur mesure après analyse de votre situation."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Dois-je m'engager sur une longue durée ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Non. Le mandat porte sur un exercice comptable et se renouvelle d’année en année. Si vous ne souhaitez pas le renouveler, il suffit de nous l’écrire, en principe 30 jours avant la fin de l’exercice. Vous pouvez aussi y mettre fin en tout temps (art. 404 CO)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Comment se passe la transition si je change de fiduciaire ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Nous gérons l’ensemble du processus : prise de contact avec votre ancien fiduciaire, récupération des balances et grands livres, vérification de la cohérence de la comptabilité existante. Un entretien de mise en place de 60 à 90 minutes suffit pour nous transmettre l’essentiel. La transition est en général finalisée en 2 à 4 semaines, sans interruption de service ni période d’inactivité."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Accompagnez-vous la création de société (Sàrl ou SA) à Genève?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Oui, de A à Z : rédaction des statuts, coordination avec le notaire, inscription au Registre du Commerce, ouverture du compte bancaire de libération du capital, affiliations AVS/LAA/LPP. Pour une Sàrl avec un capital de CHF 20’000, comptez en moyenne 3 à 4 semaines. Nous vous guidons également sur le choix de la structure juridique la mieux adaptée à votre activité et à vos objectifs."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Proposez-vous un premier entretien gratuit ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Oui. Nous offrons un premier entretien de 30 minutes — en présentiel à notre bureau de la Rue de Malatrex ou par appel vidéo. Cet échange nous permet de comprendre votre activité, votre structure actuelle et vos besoins. À l’issue, vous repartez avec une estimation tarifaire indicative et une vision claire de la manière dont nous pouvons vous accompagner."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Travaillez-vous avec des sociétés étrangères établies en Suisse ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Oui, c’est une partie importante de notre activité. Nous accompagnons régulièrement des groupes étrangers dans leur implantation genevoise : création de filiale suisse, domiciliation, mise en conformité fiscale et sociale, gestion de la paie pour les premiers collaborateurs. Nos quatre langues de travail — le français, l’anglais, l’allemand et le polonais — facilitent les échanges directs avec les sièges étrangers, sans intermédiaire."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "mainWords": 1287,
+      "text": "Aller au contenu Fiduciaire à Genève depuis 2011 Votre comptabilité et votre fiscalité gérées de A à Z Une fiduciaire moderne pour indépendants, PME et entrepreneurs. Calculer mon tarif (2 min) Prendre rendez-vous 15 ANS D’EXPÉRIENCE À GENÈVE 4.9 / 5 31 AVIS GOOGLE FR · EN · DE · PL ÉQUIPE MULTILINGUE NOS SERVICES Des services fiduciaires sur mesure à Genève PHI prend en charge l’ensemble de votre gestion administrative – comptabilité, fiscalité, RH, création de société – afin que vous puissiez vous concentrer sur l’essentiel : développer votre activité Comptabilité Vos livres toujours à jour, votre bouclement réalisé sans stress : bilans, suivi mensuel, comptes de résultats. En savoir plus → Fiscalité & TVA Vous payez ce que vous devez – pas davantage. ICC, IFD, TVA, optimisation fiscale et accompagnement lors de contrôles. En savoir plus → Création de société (Sàrl / SA) Votre Sàrl ou SA opérationnelle en 3 à 4 semaines : statuts, inscription RC, libération du capital, affiliations sociales comprises. En savoir plus → Gestion RH & fiches de salaire Vos collaborateurs payés à temps, vos charges sociales en ordre : paie, AVS/LPP/LAA et impôt à la source externalisés. En savoir plus → Domiciliation d’entreprise Une adresse commerciale au cœur de Genève, gestion du courrier incluse – tout ce qu’exige le Registre du Commerce, sans bureau physique. En savoir plus → Mandat d’administrateur Implantez-vous en Suisse sans contrainte de résidence. PHI met à disposition l’administrateur domicilié requis par le CO – art. 718 et 814. En savoir plus → CE QUE DISENT NOS CLIENTS · 4.9 / 5 (31 avis Google) Excellent service et conseils aux petites entreprises. Ils tiennent compte de votre situation fiscale personnelle et fournissent une analyse complète. Je ne peux que les recommander — Lorraine Martin Du Pan · Google Depuis une dizaine d’années, Phi Fiduciaire Sàrl se charge de ma déclaration d’impôts. L’équipe est charmante et réactive. Aucune raison de changer pour ma part. — Isnelle Peyrouny · Google Fiduciaire au top, toujours de bon conseil et surtout des réponses rapides… ce qui est rare de nos jours ! — Thomas Cassoudesalle · Google NOTRE DIFFÉRENCE Ce qui change lorsque vous travaillez avec PHI Une fiduciaire genevoise qui vous connaît vraiment – pas un cabinet impersonnel. Nous construisons des relations durables avec des entrepreneurs et PME qui ont mieux à faire que de réexpliquer leur dossier à chaque appel. Suivi personnalisé Votre dossier maîtrisé, votre secteur compris, vos objectifs anticipés. Pas de remise à zéro à chaque appel – un suivi continu, du premier mandat à la clôture annuelle. Disponibilité & proximité Réponse rapide, rendez-vous à Genève sans attendre trois semaines. Pas seulement en début de mandat – à chaque étape, quand vous en avez besoin. Expertise multilingue Genève est internationale – nos clients aussi. Nous travaillons en français, en anglais, en allemand et en polonais, sans intermédiaire ni approximation. Vos obligations suisses gérées dans la langue de votre entreprise. TARIFS TRANSPARENTS Calculez votre tarif en 2 minutes. Estimation immédiate, gratuite, sans engagement – adaptée à votre structure. Calculer mon tarif (2 min) ANCRAGE LOCAL Établis à Genève depuis 15 ans – nous connaissons votre canton. Installés rue de Malatrex 38, à deux pas de la gare Cornavin, depuis 15 ans, nous connaissons intimement le canton. Fiscalité cantonale genevoise, gestion des frontaliers français, obligations spécifiques aux Sàrl et SA du canton – ces réalités font partie de notre quotidien. Que vous soyez établi à Plainpalais, Eaux-Vives, Carouge ou ailleurs dans le canton, nous maîtrisons votre environnement fiscal et administratif. Prendre rendez-vous Voir sur Google Maps →© OpenStreetMap COORDONNÉES PHI Fiduciaire Rue de Malatrex 38 1201 Genève +41 77 430 36 93 info@phi-fiduciaire.ch Lun–Ven 8:30 – 17:30 FAQS Questions fréquentes sur nos services à Genève Des réponses claires, des tarifs transparents. Quels sont vos tarifs pour la comptabilité d’une PME à Genève ? Pour une PME de 1 à 5 collaborateurs sans assujettissement à la TVA : forfait dès CHF 400.- HT par mois (TVA 8,1 % en sus) pour la tenue de la comptabilité courante, selon la fréquence des saisies et le volume de transactions ; la clôture annuelle et les états financiers sont facturés séparément. Pour les sociétés avec TVA ou une activité plus complexe, le tarif est établi sur mesure après analyse de votre situation. Dois-je m’engager sur une longue durée ? Non. Le mandat porte sur un exercice comptable et se renouvelle d’année en année. Si vous ne souhaitez pas le renouveler, il suffit de nous l’écrire, en principe 30 jours avant la fin de l’exercice. Vous pouvez aussi y mettre fin en tout temps (art. 404 CO). Comment se passe la transition si je change de fiduciaire ? Nous gérons l’ensemble du processus : prise de contact avec votre ancien fiduciaire, récupération des balances et grands livres, vérification de la cohérence de la comptabilité existante. Un entretien de mise en place de 60 à 90 minutes suffit pour nous transmettre l’essentiel. La transition est en général finalisée en 2 à 4 semaines, sans interruption de service ni période d’inactivité. Accompagnez-vous la création de société (Sàrl ou SA) à Genève? Oui, de A à Z : rédaction des statuts, coordination avec le notaire, inscription au Registre du Commerce, ouverture du compte bancaire de libération du capital, affiliations AVS/LAA/LPP. Pour une Sàrl avec un capital de CHF 20'000.-, comptez en moyenne 3 à 4 semaines. Nous vous guidons également sur le choix de la structure juridique la mieux adaptée à votre activité et à vos objectifs. Proposez-vous un premier entretien gratuit ? Oui. Nous offrons un premier entretien de 30 minutes – en présentiel à notre bureau de la Rue de Malatrex ou par appel vidéo. Cet échange nous permet de comprendre votre activité, votre structure actuelle et vos besoins. À l’issue, vous repartez avec une estimation tarifaire indicative et une vision claire de la manière dont nous pouvons vous accompagner. Travaillez-vous avec des sociétés étrangères établies en Suisse ? Oui, c’est une partie importante de notre activité. Nous accompagnons régulièrement des groupes étrangers dans leur implantation genevoise : création de filiale suisse, domiciliation, mise en conformité fiscale et sociale, gestion de la paie pour les premiers collaborateurs. Nos quatre langues de travail – le français, l’anglais, l’allemand et le polonais – facilitent les échanges directs avec les sièges étrangers, sans intermédiaire. PASSEZ À L’ACTION Confiez-nous votre gestion administrative dès cette semaine. PREMIER ENTRETIEN OFFERT · RÉPONSE SOUS 48 H OUVRABLES · SANS ENGAGEMENT Calculer mon tarif (2 min) Gérer vos cookies Nous utilisons des cookies pour mesurer l’audience de notre site et l’efficacité de nos annonces (Google Analytics, Google Ads, HubSpot). Vous pouvez accepter, refuser ou choisir par catégorie. Vous pouvez modifier votre choix à tout moment. Nécessaires Nécessaires Toujours activé Indispensables au fonctionnement du site (sécurité, mémorisation de votre choix de cookies). Ils ne peuvent pas être désactivés. Préférences Préférences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistiques Statistiques Mesure d’audience avec Google Analytics : pages vues, provenance des visites, demandes envoyées. Les données servent uniquement à améliorer le site. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing Mesure et optimisation de nos campagnes Google Ads (conversions, audiences publicitaires) et suivi des visites dans notre CRM HubSpot. Gérer les options Gérer les services Gérer {vendor_count} fournisseurs En savoir plus sur ces finalités Accepter Refuser Personnaliser Enregistrer mes choix Personnaliser {title} {title} {title} Gérer le consentement",
+      "links": [
+        {
+          "text": "Aller au contenu",
+          "href": "#content"
+        },
+        {
+          "text": "",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "Services",
+          "href": "/services/"
+        },
+        {
+          "text": "Calculer mon tarif (2 min)",
+          "href": "https://devis.phi-fiduciaire.ch/"
+        },
+        {
+          "text": "Prendre rendez-vous →",
+          "href": "/contact/"
+        },
+        {
+          "text": "Comptabilité PME",
+          "href": "/services/comptabilite-geneve/"
+        },
+        {
+          "text": "Fiscalité & TVA",
+          "href": "/services/fiscalite-tva-geneve/"
+        },
+        {
+          "text": "Gestion RH & fiches de salaire",
+          "href": "/services/gestion-salaires-geneve/"
+        },
+        {
+          "text": "Domiciliation d’entreprise",
+          "href": "/services/domiciliation-entreprise-geneve/"
+        },
+        {
+          "text": "Mandat d’administrateur",
+          "href": "/services/mandat-administrateur-geneve/"
+        },
+        {
+          "text": "Vue d’ensemble",
+          "href": "/services/creation-entreprise-geneve/"
+        },
+        {
+          "text": "Créer une Sàrl",
+          "href": "/services/creation-entreprise-geneve/creer-sarl/"
+        },
+        {
+          "text": "Créer une SA",
+          "href": "/services/creation-entreprise-geneve/creer-sa/"
+        },
+        {
+          "text": "Trouver ma forme juridique",
+          "href": "/services/creation-entreprise-geneve/choisir-forme-juridique/?src=menu&btn=forme"
+        },
+        {
+          "text": "Démarrer ma création",
+          "href": "/demande/creation-societe/"
+        },
+        {
+          "text": "Transformer une Sàrl en SA",
+          "href": "/services/modification-societe-geneve/transformer-sarl-en-sa/"
+        },
+        {
+          "text": "À propos",
+          "href": "/notre-fiduciaire/"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "text": "+41 77 430 36 93",
+          "href": "tel:+41774303693"
+        },
+        {
+          "text": "Prendre rendez-vous →",
+          "href": "https://phi-fiduciaire.ch/contact/"
+        },
+        {
+          "text": "",
+          "href": "#phi-menu"
+        },
+        {
+          "text": "",
+          "href": "tel:+41774303693"
+        },
+        {
+          "text": "",
+          "href": "/"
+        },
+        {
+          "text": "Comptabilité",
+          "href": "/services/comptabilite-geneve/"
+        },
+        {
+          "text": "Fiscalité & TVA",
+          "href": "/services/fiscalite-tva-geneve/"
+        },
+        {
+          "text": "Gestion RH & fiches de salaire",
+          "href": "/services/gestion-salaires-geneve/"
+        },
+        {
+          "text": "Créer une entreprise",
+          "href": "/services/creation-entreprise-geneve/"
+        },
+        {
+          "text": "Créer une Sàrl",
+          "href": "/services/creation-entreprise-geneve/creer-sarl/"
+        },
+        {
+          "text": "Créer une SA",
+          "href": "/services/creation-entreprise-geneve/creer-sa/"
+        },
+        {
+          "text": "Domiciliation d’entreprise",
+          "href": "/services/domiciliation-entreprise-geneve/"
+        },
+        {
+          "text": "Mandat d’administrateur",
+          "href": "/services/mandat-administrateur-geneve/"
+        },
+        {
+          "text": "Transformer une Sàrl en SA",
+          "href": "/services/modification-societe-geneve/transformer-sarl-en-sa/"
+        },
+        {
+          "text": "Qui sommes-nous ?",
+          "href": "/notre-fiduciaire/"
+        },
+        {
+          "text": "FAQ",
+          "href": "/faqs/"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "text": "Trouver ma forme juridique",
+          "href": "/services/creation-entreprise-geneve/choisir-forme-juridique/?src=menu&btn=forme"
+        },
+        {
+          "text": "Calculer mon tarif (2 min)",
+          "href": "https://devis.phi-fiduciaire.ch/"
+        },
+        {
+          "text": "Prendre rendez-vous",
+          "href": "/contact/"
+        },
+        {
+          "text": "Calculer mon tarif (2 min)",
+          "href": "https://devis.phi-fiduciaire.ch"
+        },
+        {
+          "text": "Prendre rendez-vous",
+          "href": "/contact/"
+        },
+        {
+          "text": "Comptabilité\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tVos livres toujours à jour, votre bouclement réalisé sans stress : bilans, suivi mensuel, comptes de résultats.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/comptabilite-geneve/"
+        },
+        {
+          "text": "Fiscalité & TVA\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tVous payez ce que vous devez – pas davantage. ICC, IFD, TVA, optimisation fiscale et accompagnement lors de contrôles.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/fiscalite-tva-geneve/"
+        },
+        {
+          "text": "Création de société (Sàrl / SA)\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tVotre Sàrl ou SA opérationnelle en 3 à 4 semaines : statuts, inscription RC, libération du capital, affiliations sociales comprises.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/creation-entreprise-geneve/"
+        },
+        {
+          "text": "Gestion RH & fiches de salaire\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tVos collaborateurs payés à temps, vos charges sociales en ordre : paie, AVS/LPP/LAA et impôt à la source externalisés.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/gestion-salaires-geneve/"
+        },
+        {
+          "text": "Domiciliation d’entreprise\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tUne adresse commerciale au cœur de Genève, gestion du courrier incluse – tout ce qu’exige le Registre du Commerce, sans bureau physique.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/domiciliation-entreprise-geneve/"
+        },
+        {
+          "text": "Mandat d’administrateur\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tImplantez-vous en Suisse sans contrainte de résidence. PHI met à disposition l’administrateur domicilié requis par le CO – art. 718 et 814.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/mandat-administrateur-geneve/"
+        },
+        {
+          "text": "Calculer mon tarif (2 min)",
+          "href": "https://devis.phi-fiduciaire.ch"
+        },
+        {
+          "text": "Prendre rendez-vous",
+          "href": "/contact/"
+        },
+        {
+          "text": "Voir sur Google Maps →© OpenStreetMap",
+          "href": "https://maps.google.com/?cid=3062222191625880894"
+        },
+        {
+          "text": "Calculer mon tarif (2 min)",
+          "href": "https://devis.phi-fiduciaire.ch"
+        },
+        {
+          "text": "+41 77 430 36 93",
+          "href": "tel:+41774303693"
+        },
+        {
+          "text": "info@phi-fiduciaire.ch",
+          "href": "mailto:info@phi-fiduciaire.ch"
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/company/phi-fiduciaire-sàrl"
+        },
+        {
+          "text": "Facebook",
+          "href": "https://www.facebook.com/phiadmin/"
+        },
+        {
+          "text": "Voir sur Google Maps →© OpenStreetMap",
+          "href": "https://maps.google.com/?cid=3062222191625880894"
+        },
+        {
+          "text": "Comptabilité PME",
+          "href": "/services/comptabilite-geneve/"
+        },
+        {
+          "text": "Fiscalité & TVA",
+          "href": "/services/fiscalite-tva-geneve/"
+        },
+        {
+          "text": "Gestion RH & fiches de salaire",
+          "href": "/services/gestion-salaires-geneve/"
+        },
+        {
+          "text": "Création de société",
+          "href": "/services/creation-entreprise-geneve/"
+        },
+        {
+          "text": "Domiciliation d’entreprise",
+          "href": "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/"
+        },
+        {
+          "text": "Mandat d’administrateur",
+          "href": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/"
+        },
+        {
+          "text": "À propos",
+          "href": "/notre-fiduciaire/"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "text": "Questions fréquentes",
+          "href": "/faqs/"
+        },
+        {
+          "text": "Informations légales",
+          "href": "/informations-legales/"
+        },
+        {
+          "text": "Conditions générales",
+          "href": "/documents/conditions-generales/"
+        },
+        {
+          "text": "Description des prestations",
+          "href": "/documents/description-prestations/"
+        },
+        {
+          "text": "Tarifs 2026",
+          "href": "/documents/tarifs/"
+        },
+        {
+          "text": "Politique de cookies",
+          "href": "/politique-de-cookies/"
+        },
+        {
+          "text": "Paramètres des cookies",
+          "href": "#gerer-cookies"
+        },
+        {
+          "text": "Guide : créer une Sàrl",
+          "href": "/services/creation-entreprise-geneve/creer-sarl/"
+        },
+        {
+          "text": "Guide : créer une SA",
+          "href": "/services/creation-entreprise-geneve/creer-sa/"
+        },
+        {
+          "text": "Guide : transformer une Sàrl en SA",
+          "href": "/services/modification-societe-geneve/transformer-sarl-en-sa/"
+        },
+        {
+          "text": "Informations légales",
+          "href": "/informations-legales/"
+        },
+        {
+          "text": "Conditions générales",
+          "href": "/documents/conditions-generales/"
+        },
+        {
+          "text": "Politique de cookies",
+          "href": "/politique-de-cookies/"
+        },
+        {
+          "text": "Paramètres des cookies",
+          "href": "#gerer-cookies"
+        },
+        {
+          "text": "Gérer les options",
+          "href": "#"
+        },
+        {
+          "text": "Gérer les services",
+          "href": "#"
+        },
+        {
+          "text": "Gérer {vendor_count} fournisseurs",
+          "href": "#"
+        },
+        {
+          "text": "En savoir plus sur ces finalités",
+          "href": "https://cookiedatabase.org/tcf/purposes/"
+        },
+        {
+          "text": "Personnaliser",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/04/phi-horizontal-white-1024x372.png",
+          "alt": "Logo PHI Fiduciaire",
+          "width": "800",
+          "height": "291"
+        },
+        {
+          "src": "/wp-content/uploads/2026/04/phi-horizontal-white-1024x372.png",
+          "alt": "PHI Fiduciaire",
+          "width": "150",
+          "height": "54"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp",
+          "alt": "Plan : PHI Fiduciaire, Rue de Malatrex 38, 1201 Genève, près de la gare Cornavin",
+          "width": "740",
+          "height": "600"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/03/favicon.png",
+          "alt": "Logo PHI Fiduciaire",
+          "width": "211",
+          "height": "131"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-geneve.webp",
+          "alt": "Plan : PHI Fiduciaire, Rue de Malatrex 38, 1201 Genève",
+          "width": "600",
+          "height": "380"
+        }
+      ]
+    },
+    "elapsedMs": 2912
+  },
+  {
+    "label": "sitemap-xml",
+    "url": "https://phi-fiduciaire.ch/sitemap.xml",
+    "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+    "status": 200,
+    "finalUrl": "https://phi-fiduciaire.ch/sitemap_index.xml",
+    "headers": {
+      "cache-control": "no-cache, no-store, must-revalidate, max-age=0",
+      "connection": "Upgrade",
+      "content-encoding": "gzip",
+      "content-type": "text/xml; charset=UTF-8",
+      "date": "Thu, 03 Dec 2026 15:03:34 GMT",
+      "expires": "0",
+      "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "pragma": "public",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Apache",
+      "strict-transport-security": "max-age=16000000",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding,X-FORWARDED-PROTO",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-robots-tag": "noindex"
+    },
+    "bytes": 409,
+    "sitemap": {
+      "type": "index",
+      "locations": [
+        "https://phi-fiduciaire.ch/page-sitemap.xml"
+      ]
+    },
+    "elapsedMs": 3284
+  },
+  {
+    "label": "llms-txt",
+    "url": "https://phi-fiduciaire.ch/llms.txt",
+    "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+    "status": 200,
+    "finalUrl": "https://phi-fiduciaire.ch/llms.txt",
+    "headers": {
+      "content-encoding": "gzip",
+      "content-type": "text/plain; charset=utf-8",
+      "date": "Thu, 03 Dec 2026 15:03:35 GMT",
+      "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Apache",
+      "strict-transport-security": "max-age=16000000",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding,X-FORWARDED-PROTO",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-robots-tag": "noindex, nofollow"
+    },
+    "bytes": 4898,
+    "elapsedMs": 2633
+  },
+  {
+    "label": "llms-full-txt",
+    "url": "https://phi-fiduciaire.ch/llms-full.txt",
+    "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+    "status": 404,
+    "finalUrl": "https://phi-fiduciaire.ch/llms-full.txt",
+    "headers": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 03 Dec 2026 15:03:36 GMT",
+      "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+      "link": "<https://phi-fiduciaire.ch/wp-json/>; rel=\"https://api.w.org/\"",
+      "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Apache",
+      "strict-transport-security": "max-age=16000000",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding,X-FORWARDED-PROTO",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "bytes": 59227,
+    "page": {
+      "title": "Page Not Found | PHI Fiduciaire",
+      "robots": "follow, noindex",
+      "language": "fr-FR",
+      "h1": [],
+      "headings": [
+        "Nous avons perdu cette page."
+      ],
+      "alternates": [
+        {
+          "language": "fr-FR",
+          "href": "https://phi-fiduciaire.ch/llms-full.txt"
+        },
+        {
+          "language": "fr",
+          "href": "https://phi-fiduciaire.ch/llms-full.txt"
+        }
+      ],
+      "og": [
+        {
+          "name": "og:locale",
+          "content": "fr_FR"
+        },
+        {
+          "name": "og:type",
+          "content": "article"
+        },
+        {
+          "name": "og:title",
+          "content": "Page Not Found | PHI Fiduciaire"
+        },
+        {
+          "name": "og:url",
+          "content": "https://phi-fiduciaire.ch/llms-full.txt"
+        },
+        {
+          "name": "og:site_name",
+          "content": "PHI Fiduciaire"
+        }
+      ],
+      "schemas": [
+        {
+          "index": 0,
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Place",
+                "@id": "https://phi-fiduciaire.ch/#place",
+                "geo": {
+                  "@type": "GeoCoordinates",
+                  "latitude": "46.2072721",
+                  "longitude": " 6.138091"
+                },
+                "hasMap": "https://www.google.com/maps/search/?api=1&amp;query=46.2072721, 6.138091",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Rue de Malatrex 38",
+                  "addressLocality": "Genève",
+                  "addressRegion": "Genève",
+                  "postalCode": "1201",
+                  "addressCountry": "CH"
+                }
+              },
+              {
+                "@type": "AccountingService",
+                "@id": "https://phi-fiduciaire.ch/#organization",
+                "name": "PHI Fiduciaire",
+                "url": "https://phi-fiduciaire.ch/",
+                "sameAs": [
+                  "https://www.facebook.com/phiadmin/",
+                  "https://www.linkedin.com/company/phi-fiduciaire-s%C3%A0rl/",
+                  "https://maps.google.com/?cid=3062222191625880894"
+                ],
+                "email": "info@phi-fiduciaire.ch",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Rue de Malatrex 38",
+                  "addressLocality": "Genève",
+                  "addressRegion": "Genève",
+                  "postalCode": "1201",
+                  "addressCountry": "CH"
+                },
+                "logo": {
+                  "@type": "ImageObject",
+                  "@id": "https://phi-fiduciaire.ch/#logo",
+                  "url": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+                  "contentUrl": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+                  "caption": "PHI Fiduciaire",
+                  "inLanguage": "fr-FR",
+                  "width": "512",
+                  "height": "512"
+                },
+                "priceRange": "$$",
+                "openingHours": [
+                  "Mo,Tu,We,Th,Fr 08:30-17:30"
+                ],
+                "description": "Fiduciaire à Genève accompagnant les PME, indépendants et entrepreneurs dans la comptabilité, la fiscalité, la TVA, la gestion des salaires, la création de société, la domiciliation et l’administration d’entreprise.",
+                "legalName": "PHI Fiduciaire Sàrl",
+                "location": {
+                  "@id": "https://phi-fiduciaire.ch/#place"
+                },
+                "image": {
+                  "@id": "https://phi-fiduciaire.ch/#logo"
+                },
+                "telephone": "+41774303693"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://phi-fiduciaire.ch/#website",
+                "url": "https://phi-fiduciaire.ch",
+                "name": "PHI Fiduciaire",
+                "alternateName": "PHI",
+                "publisher": {
+                  "@id": "https://phi-fiduciaire.ch/#organization"
+                },
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://phi-fiduciaire.ch/llms-full.txt#webpage",
+                "url": "https://phi-fiduciaire.ch/llms-full.txt",
+                "name": "Page Not Found | PHI Fiduciaire",
+                "isPartOf": {
+                  "@id": "https://phi-fiduciaire.ch/#website"
+                },
+                "inLanguage": "fr-FR"
+              }
+            ]
+          }
+        }
+      ],
+      "mainWords": 236,
+      "text": "Aller au contenu Nous avons perdu cette page. Nous avons cherché partout, mais nous n’avons pas trouvé ce que vous cherchez. Trouvons-vous un meilleur endroit où aller. retour à l’accueil Gérer vos cookies Nous utilisons des cookies pour mesurer l’audience de notre site et l’efficacité de nos annonces (Google Analytics, Google Ads, HubSpot). Vous pouvez accepter, refuser ou choisir par catégorie. Vous pouvez modifier votre choix à tout moment. Nécessaires Nécessaires Toujours activé Indispensables au fonctionnement du site (sécurité, mémorisation de votre choix de cookies). Ils ne peuvent pas être désactivés. Préférences Préférences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistiques Statistiques Mesure d’audience avec Google Analytics : pages vues, provenance des visites, demandes envoyées. Les données servent uniquement à améliorer le site. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing Mesure et optimisation de nos campagnes Google Ads (conversions, audiences publicitaires) et suivi des visites dans notre CRM HubSpot. Gérer les options Gérer les services Gérer {vendor_count} fournisseurs En savoir plus sur ces finalités Accepter Refuser Personnaliser Enregistrer mes choix Personnaliser {title} {title} {title} Gérer le consentement",
+      "links": [
+        {
+          "text": "Aller au contenu",
+          "href": "#content"
+        },
+        {
+          "text": "",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "retour à l’accueil",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "Gérer les options",
+          "href": "#"
+        },
+        {
+          "text": "Gérer les services",
+          "href": "#"
+        },
+        {
+          "text": "Gérer {vendor_count} fournisseurs",
+          "href": "#"
+        },
+        {
+          "text": "En savoir plus sur ces finalités",
+          "href": "https://cookiedatabase.org/tcf/purposes/"
+        },
+        {
+          "text": "Personnaliser",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi.png",
+          "alt": "Logo PHI Fiduciaire",
+          "width": "2499",
+          "height": "829"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/404-1024x641.png",
+          "alt": "",
+          "width": "800",
+          "height": "501"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi.png",
+          "alt": "Logo PHI Fiduciaire",
+          "width": "2499",
+          "height": "829"
+        }
+      ]
+    },
+    "elapsedMs": 2259
+  },
+  {
+    "label": "rss-xml",
+    "url": "https://phi-fiduciaire.ch/rss.xml",
+    "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+    "status": 404,
+    "finalUrl": "https://phi-fiduciaire.ch/rss.xml",
+    "headers": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 03 Dec 2026 15:03:38 GMT",
+      "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+      "link": "<https://phi-fiduciaire.ch/wp-json/>; rel=\"https://api.w.org/\"",
+      "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Apache",
+      "strict-transport-security": "max-age=16000000",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding,X-FORWARDED-PROTO",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "bytes": 59197,
+    "page": {
+      "title": "Page Not Found | PHI Fiduciaire",
+      "robots": "follow, noindex",
+      "language": "fr-FR",
+      "h1": [],
+      "headings": [
+        "Nous avons perdu cette page."
+      ],
+      "alternates": [
+        {
+          "language": "fr-FR",
+          "href": "https://phi-fiduciaire.ch/rss.xml"
+        },
+        {
+          "language": "fr",
+          "href": "https://phi-fiduciaire.ch/rss.xml"
+        }
+      ],
+      "og": [
+        {
+          "name": "og:locale",
+          "content": "fr_FR"
+        },
+        {
+          "name": "og:type",
+          "content": "article"
+        },
+        {
+          "name": "og:title",
+          "content": "Page Not Found | PHI Fiduciaire"
+        },
+        {
+          "name": "og:url",
+          "content": "https://phi-fiduciaire.ch/rss.xml"
+        },
+        {
+          "name": "og:site_name",
+          "content": "PHI Fiduciaire"
+        }
+      ],
+      "schemas": [
+        {
+          "index": 0,
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Place",
+                "@id": "https://phi-fiduciaire.ch/#place",
+                "geo": {
+                  "@type": "GeoCoordinates",
+                  "latitude": "46.2072721",
+                  "longitude": " 6.138091"
+                },
+                "hasMap": "https://www.google.com/maps/search/?api=1&amp;query=46.2072721, 6.138091",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Rue de Malatrex 38",
+                  "addressLocality": "Genève",
+                  "addressRegion": "Genève",
+                  "postalCode": "1201",
+                  "addressCountry": "CH"
+                }
+              },
+              {
+                "@type": "AccountingService",
+                "@id": "https://phi-fiduciaire.ch/#organization",
+                "name": "PHI Fiduciaire",
+                "url": "https://phi-fiduciaire.ch/",
+                "sameAs": [
+                  "https://www.facebook.com/phiadmin/",
+                  "https://www.linkedin.com/company/phi-fiduciaire-s%C3%A0rl/",
+                  "https://maps.google.com/?cid=3062222191625880894"
+                ],
+                "email": "info@phi-fiduciaire.ch",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Rue de Malatrex 38",
+                  "addressLocality": "Genève",
+                  "addressRegion": "Genève",
+                  "postalCode": "1201",
+                  "addressCountry": "CH"
+                },
+                "logo": {
+                  "@type": "ImageObject",
+                  "@id": "https://phi-fiduciaire.ch/#logo",
+                  "url": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+                  "contentUrl": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+                  "caption": "PHI Fiduciaire",
+                  "inLanguage": "fr-FR",
+                  "width": "512",
+                  "height": "512"
+                },
+                "priceRange": "$$",
+                "openingHours": [
+                  "Mo,Tu,We,Th,Fr 08:30-17:30"
+                ],
+                "description": "Fiduciaire à Genève accompagnant les PME, indépendants et entrepreneurs dans la comptabilité, la fiscalité, la TVA, la gestion des salaires, la création de société, la domiciliation et l’administration d’entreprise.",
+                "legalName": "PHI Fiduciaire Sàrl",
+                "location": {
+                  "@id": "https://phi-fiduciaire.ch/#place"
+                },
+                "image": {
+                  "@id": "https://phi-fiduciaire.ch/#logo"
+                },
+                "telephone": "+41774303693"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://phi-fiduciaire.ch/#website",
+                "url": "https://phi-fiduciaire.ch",
+                "name": "PHI Fiduciaire",
+                "alternateName": "PHI",
+                "publisher": {
+                  "@id": "https://phi-fiduciaire.ch/#organization"
+                },
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://phi-fiduciaire.ch/rss.xml#webpage",
+                "url": "https://phi-fiduciaire.ch/rss.xml",
+                "name": "Page Not Found | PHI Fiduciaire",
+                "isPartOf": {
+                  "@id": "https://phi-fiduciaire.ch/#website"
+                },
+                "inLanguage": "fr-FR"
+              }
+            ]
+          }
+        }
+      ],
+      "mainWords": 236,
+      "text": "Aller au contenu Nous avons perdu cette page. Nous avons cherché partout, mais nous n’avons pas trouvé ce que vous cherchez. Trouvons-vous un meilleur endroit où aller. retour à l’accueil Gérer vos cookies Nous utilisons des cookies pour mesurer l’audience de notre site et l’efficacité de nos annonces (Google Analytics, Google Ads, HubSpot). Vous pouvez accepter, refuser ou choisir par catégorie. Vous pouvez modifier votre choix à tout moment. Nécessaires Nécessaires Toujours activé Indispensables au fonctionnement du site (sécurité, mémorisation de votre choix de cookies). Ils ne peuvent pas être désactivés. Préférences Préférences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistiques Statistiques Mesure d’audience avec Google Analytics : pages vues, provenance des visites, demandes envoyées. Les données servent uniquement à améliorer le site. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing Mesure et optimisation de nos campagnes Google Ads (conversions, audiences publicitaires) et suivi des visites dans notre CRM HubSpot. Gérer les options Gérer les services Gérer {vendor_count} fournisseurs En savoir plus sur ces finalités Accepter Refuser Personnaliser Enregistrer mes choix Personnaliser {title} {title} {title} Gérer le consentement",
+      "links": [
+        {
+          "text": "Aller au contenu",
+          "href": "#content"
+        },
+        {
+          "text": "",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "retour à l’accueil",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "Gérer les options",
+          "href": "#"
+        },
+        {
+          "text": "Gérer les services",
+          "href": "#"
+        },
+        {
+          "text": "Gérer {vendor_count} fournisseurs",
+          "href": "#"
+        },
+        {
+          "text": "En savoir plus sur ces finalités",
+          "href": "https://cookiedatabase.org/tcf/purposes/"
+        },
+        {
+          "text": "Personnaliser",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi.png",
+          "alt": "Logo PHI Fiduciaire",
+          "width": "2499",
+          "height": "829"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/404-1024x641.png",
+          "alt": "",
+          "width": "800",
+          "height": "501"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi.png",
+          "alt": "Logo PHI Fiduciaire",
+          "width": "2499",
+          "height": "829"
+        }
+      ]
+    },
+    "elapsedMs": 2174
+  },
+  {
+    "label": "feed-xml",
+    "url": "https://phi-fiduciaire.ch/feed.xml",
+    "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+    "status": 404,
+    "finalUrl": "https://phi-fiduciaire.ch/feed.xml",
+    "headers": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 03 Dec 2026 15:03:38 GMT",
+      "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+      "link": "<https://phi-fiduciaire.ch/wp-json/>; rel=\"https://api.w.org/\"",
+      "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Apache",
+      "strict-transport-security": "max-age=16000000",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding,X-FORWARDED-PROTO",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "bytes": 59202,
+    "page": {
+      "title": "Page Not Found | PHI Fiduciaire",
+      "robots": "follow, noindex",
+      "language": "fr-FR",
+      "h1": [],
+      "headings": [
+        "Nous avons perdu cette page."
+      ],
+      "alternates": [
+        {
+          "language": "fr-FR",
+          "href": "https://phi-fiduciaire.ch/feed.xml"
+        },
+        {
+          "language": "fr",
+          "href": "https://phi-fiduciaire.ch/feed.xml"
+        }
+      ],
+      "og": [
+        {
+          "name": "og:locale",
+          "content": "fr_FR"
+        },
+        {
+          "name": "og:type",
+          "content": "article"
+        },
+        {
+          "name": "og:title",
+          "content": "Page Not Found | PHI Fiduciaire"
+        },
+        {
+          "name": "og:url",
+          "content": "https://phi-fiduciaire.ch/feed.xml"
+        },
+        {
+          "name": "og:site_name",
+          "content": "PHI Fiduciaire"
+        }
+      ],
+      "schemas": [
+        {
+          "index": 0,
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Place",
+                "@id": "https://phi-fiduciaire.ch/#place",
+                "geo": {
+                  "@type": "GeoCoordinates",
+                  "latitude": "46.2072721",
+                  "longitude": " 6.138091"
+                },
+                "hasMap": "https://www.google.com/maps/search/?api=1&amp;query=46.2072721, 6.138091",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Rue de Malatrex 38",
+                  "addressLocality": "Genève",
+                  "addressRegion": "Genève",
+                  "postalCode": "1201",
+                  "addressCountry": "CH"
+                }
+              },
+              {
+                "@type": "AccountingService",
+                "@id": "https://phi-fiduciaire.ch/#organization",
+                "name": "PHI Fiduciaire",
+                "url": "https://phi-fiduciaire.ch/",
+                "sameAs": [
+                  "https://www.facebook.com/phiadmin/",
+                  "https://www.linkedin.com/company/phi-fiduciaire-s%C3%A0rl/",
+                  "https://maps.google.com/?cid=3062222191625880894"
+                ],
+                "email": "info@phi-fiduciaire.ch",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Rue de Malatrex 38",
+                  "addressLocality": "Genève",
+                  "addressRegion": "Genève",
+                  "postalCode": "1201",
+                  "addressCountry": "CH"
+                },
+                "logo": {
+                  "@type": "ImageObject",
+                  "@id": "https://phi-fiduciaire.ch/#logo",
+                  "url": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+                  "contentUrl": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+                  "caption": "PHI Fiduciaire",
+                  "inLanguage": "fr-FR",
+                  "width": "512",
+                  "height": "512"
+                },
+                "priceRange": "$$",
+                "openingHours": [
+                  "Mo,Tu,We,Th,Fr 08:30-17:30"
+                ],
+                "description": "Fiduciaire à Genève accompagnant les PME, indépendants et entrepreneurs dans la comptabilité, la fiscalité, la TVA, la gestion des salaires, la création de société, la domiciliation et l’administration d’entreprise.",
+                "legalName": "PHI Fiduciaire Sàrl",
+                "location": {
+                  "@id": "https://phi-fiduciaire.ch/#place"
+                },
+                "image": {
+                  "@id": "https://phi-fiduciaire.ch/#logo"
+                },
+                "telephone": "+41774303693"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://phi-fiduciaire.ch/#website",
+                "url": "https://phi-fiduciaire.ch",
+                "name": "PHI Fiduciaire",
+                "alternateName": "PHI",
+                "publisher": {
+                  "@id": "https://phi-fiduciaire.ch/#organization"
+                },
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://phi-fiduciaire.ch/feed.xml#webpage",
+                "url": "https://phi-fiduciaire.ch/feed.xml",
+                "name": "Page Not Found | PHI Fiduciaire",
+                "isPartOf": {
+                  "@id": "https://phi-fiduciaire.ch/#website"
+                },
+                "inLanguage": "fr-FR"
+              }
+            ]
+          }
+        }
+      ],
+      "mainWords": 236,
+      "text": "Aller au contenu Nous avons perdu cette page. Nous avons cherché partout, mais nous n’avons pas trouvé ce que vous cherchez. Trouvons-vous un meilleur endroit où aller. retour à l’accueil Gérer vos cookies Nous utilisons des cookies pour mesurer l’audience de notre site et l’efficacité de nos annonces (Google Analytics, Google Ads, HubSpot). Vous pouvez accepter, refuser ou choisir par catégorie. Vous pouvez modifier votre choix à tout moment. Nécessaires Nécessaires Toujours activé Indispensables au fonctionnement du site (sécurité, mémorisation de votre choix de cookies). Ils ne peuvent pas être désactivés. Préférences Préférences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistiques Statistiques Mesure d’audience avec Google Analytics : pages vues, provenance des visites, demandes envoyées. Les données servent uniquement à améliorer le site. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing Mesure et optimisation de nos campagnes Google Ads (conversions, audiences publicitaires) et suivi des visites dans notre CRM HubSpot. Gérer les options Gérer les services Gérer {vendor_count} fournisseurs En savoir plus sur ces finalités Accepter Refuser Personnaliser Enregistrer mes choix Personnaliser {title} {title} {title} Gérer le consentement",
+      "links": [
+        {
+          "text": "Aller au contenu",
+          "href": "#content"
+        },
+        {
+          "text": "",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "retour à l’accueil",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "Gérer les options",
+          "href": "#"
+        },
+        {
+          "text": "Gérer les services",
+          "href": "#"
+        },
+        {
+          "text": "Gérer {vendor_count} fournisseurs",
+          "href": "#"
+        },
+        {
+          "text": "En savoir plus sur ces finalités",
+          "href": "https://cookiedatabase.org/tcf/purposes/"
+        },
+        {
+          "text": "Personnaliser",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi.png",
+          "alt": "Logo PHI Fiduciaire",
+          "width": "2499",
+          "height": "829"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/404-1024x641.png",
+          "alt": "",
+          "width": "800",
+          "height": "501"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi.png",
+          "alt": "Logo PHI Fiduciaire",
+          "width": "2499",
+          "height": "829"
+        }
+      ]
+    },
+    "elapsedMs": 2070
+  },
+  {
+    "label": "sitemap-child-0",
+    "url": "https://phi-fiduciaire.ch/page-sitemap.xml",
+    "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+    "status": 200,
+    "finalUrl": "https://phi-fiduciaire.ch/page-sitemap.xml",
+    "headers": {
+      "cache-control": "no-cache, no-store, must-revalidate, max-age=0",
+      "content-encoding": "gzip",
+      "content-type": "text/xml; charset=UTF-8",
+      "date": "Thu, 03 Dec 2026 15:03:40 GMT",
+      "expires": "0",
+      "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "pragma": "public",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Apache",
+      "strict-transport-security": "max-age=16000000",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding,X-FORWARDED-PROTO",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-robots-tag": "noindex"
+    },
+    "bytes": 3661,
+    "sitemap": {
+      "type": "urlset",
+      "locations": [
+        "https://phi-fiduciaire.ch/",
+        "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+        "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/",
+        "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/",
+        "https://phi-fiduciaire.ch/faqs/",
+        "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+        "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+        "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+        "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+        "https://phi-fiduciaire.ch/informations-legales/",
+        "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/choisir-forme-juridique/",
+        "https://phi-fiduciaire.ch/contact/",
+        "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+        "https://phi-fiduciaire.ch/notre-fiduciaire/",
+        "https://phi-fiduciaire.ch/services/"
+      ]
+    },
+    "elapsedMs": 1292
+  },
+  {
+    "label": "homepage-browser-ua",
+    "url": "https://phi-fiduciaire.ch/",
+    "userAgent": "Mozilla/5.0 (compatible; LLMAudit/1.0; site-owner-requested audit)",
+    "status": 200,
+    "finalUrl": "https://phi-fiduciaire.ch/",
+    "headers": {
+      "content-encoding": "gzip",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Thu, 03 Dec 2026 15:03:41 GMT",
+      "link": "<https://phi-fiduciaire.ch/wp-json/>; rel=\"https://api.w.org/\", <https://phi-fiduciaire.ch/wp-json/wp/v2/pages/725>; rel=\"alternate\"; title=\"JSON\"; type=\"application/json\", <https://phi-fiduciaire.ch/>; rel=shortlink",
+      "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Apache",
+      "strict-transport-security": "max-age=16000000",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding,X-FORWARDED-PROTO",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "bytes": 294181,
+    "page": {
+      "title": "Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire",
+      "description": "Fiduciaire à Genève pour PME et indépendants. Comptabilité, fiscalité, salaires, création de société et domiciliation. 15 ans d’expérience.",
+      "canonical": "https://phi-fiduciaire.ch/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "language": "fr-FR",
+      "h1": [
+        "Fiduciaire à Genève depuis 2011"
+      ],
+      "headings": [
+        "Votre comptabilité et votre fiscalité gérées de A à Z",
+        "Des services fiduciaires\nsur mesure à Genève",
+        "Comptabilité",
+        "Fiscalité & TVA",
+        "Création de société (Sàrl / SA)",
+        "Gestion RH & fiches de salaire",
+        "Domiciliation d’entreprise",
+        "Mandat d’administrateur",
+        "Ce qui change\nlorsque vous travaillez avec PHI",
+        "Suivi personnalisé",
+        "Disponibilité & proximité",
+        "Expertise multilingue",
+        "Calculez votre tarif en 2 minutes.",
+        "Établis à Genève depuis 15 ans –\nnous connaissons votre canton.",
+        "Questions fréquentes sur nos services à Genève",
+        "Quels sont vos tarifs pour la comptabilité d’une PME à Genève ?",
+        "Dois-je m’engager sur une longue durée ?",
+        "Comment se passe la transition si je change de fiduciaire ?",
+        "Accompagnez-vous la création de société (Sàrl ou SA) à Genève?",
+        "Proposez-vous un premier entretien gratuit ?",
+        "Travaillez-vous avec des sociétés étrangères établies en Suisse ?",
+        "Confiez-nous votre gestion administrative dès cette semaine."
+      ],
+      "alternates": [
+        {
+          "language": "fr-FR",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "language": "fr",
+          "href": "https://phi-fiduciaire.ch/"
+        }
+      ],
+      "og": [
+        {
+          "name": "og:locale",
+          "content": "fr_FR"
+        },
+        {
+          "name": "og:type",
+          "content": "website"
+        },
+        {
+          "name": "og:title",
+          "content": "Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire"
+        },
+        {
+          "name": "og:description",
+          "content": "Fiduciaire à Genève pour PME et indépendants. Comptabilité, fiscalité, salaires, création de société et domiciliation. 15 ans d’expérience."
+        },
+        {
+          "name": "og:url",
+          "content": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "name": "og:site_name",
+          "content": "PHI Fiduciaire"
+        },
+        {
+          "name": "og:updated_time",
+          "content": "2026-11-17T22:00:10+00:00"
+        },
+        {
+          "name": "og:image",
+          "content": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi-1024x340.png"
+        },
+        {
+          "name": "og:image:secure_url",
+          "content": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi-1024x340.png"
+        },
+        {
+          "name": "og:image:width",
+          "content": "800"
+        },
+        {
+          "name": "og:image:height",
+          "content": "266"
+        },
+        {
+          "name": "og:image:alt",
+          "content": "Logo PHI Fiduciaire"
+        },
+        {
+          "name": "og:image:type",
+          "content": "image/png"
+        }
+      ],
+      "schemas": [
+        {
+          "index": 0,
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Place",
+                "@id": "https://phi-fiduciaire.ch/#place",
+                "geo": {
+                  "@type": "GeoCoordinates",
+                  "latitude": "46.2072721",
+                  "longitude": " 6.138091"
+                },
+                "hasMap": "https://www.google.com/maps/search/?api=1&amp;query=46.2072721, 6.138091",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Rue de Malatrex 38",
+                  "addressLocality": "Genève",
+                  "addressRegion": "Genève",
+                  "postalCode": "1201",
+                  "addressCountry": "CH"
+                }
+              },
+              {
+                "@type": [
+                  "AccountingService",
+                  "Organization"
+                ],
+                "@id": "https://phi-fiduciaire.ch/#organization",
+                "name": "PHI Fiduciaire",
+                "url": "https://phi-fiduciaire.ch/",
+                "sameAs": [
+                  "https://www.facebook.com/phiadmin/",
+                  "https://www.linkedin.com/company/phi-fiduciaire-s%C3%A0rl/",
+                  "https://maps.google.com/?cid=3062222191625880894"
+                ],
+                "email": "info@phi-fiduciaire.ch",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "Rue de Malatrex 38",
+                  "addressLocality": "Genève",
+                  "addressRegion": "Genève",
+                  "postalCode": "1201",
+                  "addressCountry": "CH"
+                },
+                "logo": {
+                  "@type": "ImageObject",
+                  "@id": "https://phi-fiduciaire.ch/#logo",
+                  "url": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+                  "contentUrl": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+                  "caption": "PHI Fiduciaire",
+                  "inLanguage": "fr-FR",
+                  "width": "512",
+                  "height": "512"
+                },
+                "priceRange": "$$",
+                "openingHours": [
+                  "Mo,Tu,We,Th,Fr 08:30-17:30"
+                ],
+                "description": "Fiduciaire à Genève accompagnant les PME, indépendants et entrepreneurs dans la comptabilité, la fiscalité, la TVA, la gestion des salaires, la création de société, la domiciliation et l’administration d’entreprise.",
+                "legalName": "PHI Fiduciaire Sàrl",
+                "location": {
+                  "@id": "https://phi-fiduciaire.ch/#place"
+                },
+                "image": {
+                  "@id": "https://phi-fiduciaire.ch/#logo"
+                },
+                "telephone": "+41774303693"
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://phi-fiduciaire.ch/#website",
+                "url": "https://phi-fiduciaire.ch",
+                "name": "PHI Fiduciaire",
+                "alternateName": "PHI",
+                "publisher": {
+                  "@id": "https://phi-fiduciaire.ch/#organization"
+                },
+                "inLanguage": "fr-FR",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://phi-fiduciaire.ch/?s={search_term_string}",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "ImageObject",
+                "@id": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp",
+                "url": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp",
+                "width": "740",
+                "height": "600",
+                "inLanguage": "fr-FR"
+              },
+              {
+                "@type": [
+                  "WebPage",
+                  "FAQPage"
+                ],
+                "@id": "https://phi-fiduciaire.ch/#webpage",
+                "url": "https://phi-fiduciaire.ch/",
+                "name": "Fiduciaire Genève | PME &amp; Indépendants | PHI Fiduciaire",
+                "datePublished": "2026-04-16T22:23:20+00:00",
+                "dateModified": "2026-11-17T22:00:10+00:00",
+                "about": {
+                  "@id": "https://phi-fiduciaire.ch/#organization"
+                },
+                "isPartOf": {
+                  "@id": "https://phi-fiduciaire.ch/#website"
+                },
+                "primaryImageOfPage": {
+                  "@id": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp"
+                },
+                "inLanguage": "fr-FR",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "Quels sont vos tarifs pour la comptabilité d'une PME à Genève ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Pour une PME de 1 à 5 collaborateurs sans assujettissement à la TVA : forfait dès CHF 400.- HT par mois (TVA 8,1 % en sus) pour la tenue de la comptabilité courante, selon la fréquence des saisies et le volume de transactions ; la clôture annuelle et les états financiers sont facturés séparément. Pour les sociétés avec TVA ou une activité plus complexe, le tarif est établi sur mesure après analyse de votre situation."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Dois-je m'engager sur une longue durée ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Non. Le mandat porte sur un exercice comptable et se renouvelle d’année en année. Si vous ne souhaitez pas le renouveler, il suffit de nous l’écrire, en principe 30 jours avant la fin de l’exercice. Vous pouvez aussi y mettre fin en tout temps (art. 404 CO)."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Comment se passe la transition si je change de fiduciaire ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Nous gérons l’ensemble du processus : prise de contact avec votre ancien fiduciaire, récupération des balances et grands livres, vérification de la cohérence de la comptabilité existante. Un entretien de mise en place de 60 à 90 minutes suffit pour nous transmettre l’essentiel. La transition est en général finalisée en 2 à 4 semaines, sans interruption de service ni période d’inactivité."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Accompagnez-vous la création de société (Sàrl ou SA) à Genève?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Oui, de A à Z : rédaction des statuts, coordination avec le notaire, inscription au Registre du Commerce, ouverture du compte bancaire de libération du capital, affiliations AVS/LAA/LPP. Pour une Sàrl avec un capital de CHF 20’000, comptez en moyenne 3 à 4 semaines. Nous vous guidons également sur le choix de la structure juridique la mieux adaptée à votre activité et à vos objectifs."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Proposez-vous un premier entretien gratuit ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Oui. Nous offrons un premier entretien de 30 minutes — en présentiel à notre bureau de la Rue de Malatrex ou par appel vidéo. Cet échange nous permet de comprendre votre activité, votre structure actuelle et vos besoins. À l’issue, vous repartez avec une estimation tarifaire indicative et une vision claire de la manière dont nous pouvons vous accompagner."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Travaillez-vous avec des sociétés étrangères établies en Suisse ?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Oui, c’est une partie importante de notre activité. Nous accompagnons régulièrement des groupes étrangers dans leur implantation genevoise : création de filiale suisse, domiciliation, mise en conformité fiscale et sociale, gestion de la paie pour les premiers collaborateurs. Nos quatre langues de travail — le français, l’anglais, l’allemand et le polonais — facilitent les échanges directs avec les sièges étrangers, sans intermédiaire."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "mainWords": 1287,
+      "text": "Aller au contenu Fiduciaire à Genève depuis 2011 Votre comptabilité et votre fiscalité gérées de A à Z Une fiduciaire moderne pour indépendants, PME et entrepreneurs. Calculer mon tarif (2 min) Prendre rendez-vous 15 ANS D’EXPÉRIENCE À GENÈVE 4.9 / 5 31 AVIS GOOGLE FR · EN · DE · PL ÉQUIPE MULTILINGUE NOS SERVICES Des services fiduciaires sur mesure à Genève PHI prend en charge l’ensemble de votre gestion administrative – comptabilité, fiscalité, RH, création de société – afin que vous puissiez vous concentrer sur l’essentiel : développer votre activité Comptabilité Vos livres toujours à jour, votre bouclement réalisé sans stress : bilans, suivi mensuel, comptes de résultats. En savoir plus → Fiscalité & TVA Vous payez ce que vous devez – pas davantage. ICC, IFD, TVA, optimisation fiscale et accompagnement lors de contrôles. En savoir plus → Création de société (Sàrl / SA) Votre Sàrl ou SA opérationnelle en 3 à 4 semaines : statuts, inscription RC, libération du capital, affiliations sociales comprises. En savoir plus → Gestion RH & fiches de salaire Vos collaborateurs payés à temps, vos charges sociales en ordre : paie, AVS/LPP/LAA et impôt à la source externalisés. En savoir plus → Domiciliation d’entreprise Une adresse commerciale au cœur de Genève, gestion du courrier incluse – tout ce qu’exige le Registre du Commerce, sans bureau physique. En savoir plus → Mandat d’administrateur Implantez-vous en Suisse sans contrainte de résidence. PHI met à disposition l’administrateur domicilié requis par le CO – art. 718 et 814. En savoir plus → CE QUE DISENT NOS CLIENTS · 4.9 / 5 (31 avis Google) Excellent service et conseils aux petites entreprises. Ils tiennent compte de votre situation fiscale personnelle et fournissent une analyse complète. Je ne peux que les recommander — Lorraine Martin Du Pan · Google Depuis une dizaine d’années, Phi Fiduciaire Sàrl se charge de ma déclaration d’impôts. L’équipe est charmante et réactive. Aucune raison de changer pour ma part. — Isnelle Peyrouny · Google Fiduciaire au top, toujours de bon conseil et surtout des réponses rapides… ce qui est rare de nos jours ! — Thomas Cassoudesalle · Google NOTRE DIFFÉRENCE Ce qui change lorsque vous travaillez avec PHI Une fiduciaire genevoise qui vous connaît vraiment – pas un cabinet impersonnel. Nous construisons des relations durables avec des entrepreneurs et PME qui ont mieux à faire que de réexpliquer leur dossier à chaque appel. Suivi personnalisé Votre dossier maîtrisé, votre secteur compris, vos objectifs anticipés. Pas de remise à zéro à chaque appel – un suivi continu, du premier mandat à la clôture annuelle. Disponibilité & proximité Réponse rapide, rendez-vous à Genève sans attendre trois semaines. Pas seulement en début de mandat – à chaque étape, quand vous en avez besoin. Expertise multilingue Genève est internationale – nos clients aussi. Nous travaillons en français, en anglais, en allemand et en polonais, sans intermédiaire ni approximation. Vos obligations suisses gérées dans la langue de votre entreprise. TARIFS TRANSPARENTS Calculez votre tarif en 2 minutes. Estimation immédiate, gratuite, sans engagement – adaptée à votre structure. Calculer mon tarif (2 min) ANCRAGE LOCAL Établis à Genève depuis 15 ans – nous connaissons votre canton. Installés rue de Malatrex 38, à deux pas de la gare Cornavin, depuis 15 ans, nous connaissons intimement le canton. Fiscalité cantonale genevoise, gestion des frontaliers français, obligations spécifiques aux Sàrl et SA du canton – ces réalités font partie de notre quotidien. Que vous soyez établi à Plainpalais, Eaux-Vives, Carouge ou ailleurs dans le canton, nous maîtrisons votre environnement fiscal et administratif. Prendre rendez-vous Voir sur Google Maps →© OpenStreetMap COORDONNÉES PHI Fiduciaire Rue de Malatrex 38 1201 Genève +41 77 430 36 93 info@phi-fiduciaire.ch Lun–Ven 8:30 – 17:30 FAQS Questions fréquentes sur nos services à Genève Des réponses claires, des tarifs transparents. Quels sont vos tarifs pour la comptabilité d’une PME à Genève ? Pour une PME de 1 à 5 collaborateurs sans assujettissement à la TVA : forfait dès CHF 400.- HT par mois (TVA 8,1 % en sus) pour la tenue de la comptabilité courante, selon la fréquence des saisies et le volume de transactions ; la clôture annuelle et les états financiers sont facturés séparément. Pour les sociétés avec TVA ou une activité plus complexe, le tarif est établi sur mesure après analyse de votre situation. Dois-je m’engager sur une longue durée ? Non. Le mandat porte sur un exercice comptable et se renouvelle d’année en année. Si vous ne souhaitez pas le renouveler, il suffit de nous l’écrire, en principe 30 jours avant la fin de l’exercice. Vous pouvez aussi y mettre fin en tout temps (art. 404 CO). Comment se passe la transition si je change de fiduciaire ? Nous gérons l’ensemble du processus : prise de contact avec votre ancien fiduciaire, récupération des balances et grands livres, vérification de la cohérence de la comptabilité existante. Un entretien de mise en place de 60 à 90 minutes suffit pour nous transmettre l’essentiel. La transition est en général finalisée en 2 à 4 semaines, sans interruption de service ni période d’inactivité. Accompagnez-vous la création de société (Sàrl ou SA) à Genève? Oui, de A à Z : rédaction des statuts, coordination avec le notaire, inscription au Registre du Commerce, ouverture du compte bancaire de libération du capital, affiliations AVS/LAA/LPP. Pour une Sàrl avec un capital de CHF 20'000.-, comptez en moyenne 3 à 4 semaines. Nous vous guidons également sur le choix de la structure juridique la mieux adaptée à votre activité et à vos objectifs. Proposez-vous un premier entretien gratuit ? Oui. Nous offrons un premier entretien de 30 minutes – en présentiel à notre bureau de la Rue de Malatrex ou par appel vidéo. Cet échange nous permet de comprendre votre activité, votre structure actuelle et vos besoins. À l’issue, vous repartez avec une estimation tarifaire indicative et une vision claire de la manière dont nous pouvons vous accompagner. Travaillez-vous avec des sociétés étrangères établies en Suisse ? Oui, c’est une partie importante de notre activité. Nous accompagnons régulièrement des groupes étrangers dans leur implantation genevoise : création de filiale suisse, domiciliation, mise en conformité fiscale et sociale, gestion de la paie pour les premiers collaborateurs. Nos quatre langues de travail – le français, l’anglais, l’allemand et le polonais – facilitent les échanges directs avec les sièges étrangers, sans intermédiaire. PASSEZ À L’ACTION Confiez-nous votre gestion administrative dès cette semaine. PREMIER ENTRETIEN OFFERT · RÉPONSE SOUS 48 H OUVRABLES · SANS ENGAGEMENT Calculer mon tarif (2 min) Gérer vos cookies Nous utilisons des cookies pour mesurer l’audience de notre site et l’efficacité de nos annonces (Google Analytics, Google Ads, HubSpot). Vous pouvez accepter, refuser ou choisir par catégorie. Vous pouvez modifier votre choix à tout moment. Nécessaires Nécessaires Toujours activé Indispensables au fonctionnement du site (sécurité, mémorisation de votre choix de cookies). Ils ne peuvent pas être désactivés. Préférences Préférences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistiques Statistiques Mesure d’audience avec Google Analytics : pages vues, provenance des visites, demandes envoyées. Les données servent uniquement à améliorer le site. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing Mesure et optimisation de nos campagnes Google Ads (conversions, audiences publicitaires) et suivi des visites dans notre CRM HubSpot. Gérer les options Gérer les services Gérer {vendor_count} fournisseurs En savoir plus sur ces finalités Accepter Refuser Personnaliser Enregistrer mes choix Personnaliser {title} {title} {title} Gérer le consentement",
+      "links": [
+        {
+          "text": "Aller au contenu",
+          "href": "#content"
+        },
+        {
+          "text": "",
+          "href": "https://phi-fiduciaire.ch/"
+        },
+        {
+          "text": "Services",
+          "href": "/services/"
+        },
+        {
+          "text": "Calculer mon tarif (2 min)",
+          "href": "https://devis.phi-fiduciaire.ch/"
+        },
+        {
+          "text": "Prendre rendez-vous →",
+          "href": "/contact/"
+        },
+        {
+          "text": "Comptabilité PME",
+          "href": "/services/comptabilite-geneve/"
+        },
+        {
+          "text": "Fiscalité & TVA",
+          "href": "/services/fiscalite-tva-geneve/"
+        },
+        {
+          "text": "Gestion RH & fiches de salaire",
+          "href": "/services/gestion-salaires-geneve/"
+        },
+        {
+          "text": "Domiciliation d’entreprise",
+          "href": "/services/domiciliation-entreprise-geneve/"
+        },
+        {
+          "text": "Mandat d’administrateur",
+          "href": "/services/mandat-administrateur-geneve/"
+        },
+        {
+          "text": "Vue d’ensemble",
+          "href": "/services/creation-entreprise-geneve/"
+        },
+        {
+          "text": "Créer une Sàrl",
+          "href": "/services/creation-entreprise-geneve/creer-sarl/"
+        },
+        {
+          "text": "Créer une SA",
+          "href": "/services/creation-entreprise-geneve/creer-sa/"
+        },
+        {
+          "text": "Trouver ma forme juridique",
+          "href": "/services/creation-entreprise-geneve/choisir-forme-juridique/?src=menu&btn=forme"
+        },
+        {
+          "text": "Démarrer ma création",
+          "href": "/demande/creation-societe/"
+        },
+        {
+          "text": "Transformer une Sàrl en SA",
+          "href": "/services/modification-societe-geneve/transformer-sarl-en-sa/"
+        },
+        {
+          "text": "À propos",
+          "href": "/notre-fiduciaire/"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "text": "+41 77 430 36 93",
+          "href": "tel:+41774303693"
+        },
+        {
+          "text": "Prendre rendez-vous →",
+          "href": "https://phi-fiduciaire.ch/contact/"
+        },
+        {
+          "text": "",
+          "href": "#phi-menu"
+        },
+        {
+          "text": "",
+          "href": "tel:+41774303693"
+        },
+        {
+          "text": "",
+          "href": "/"
+        },
+        {
+          "text": "Comptabilité",
+          "href": "/services/comptabilite-geneve/"
+        },
+        {
+          "text": "Fiscalité & TVA",
+          "href": "/services/fiscalite-tva-geneve/"
+        },
+        {
+          "text": "Gestion RH & fiches de salaire",
+          "href": "/services/gestion-salaires-geneve/"
+        },
+        {
+          "text": "Créer une entreprise",
+          "href": "/services/creation-entreprise-geneve/"
+        },
+        {
+          "text": "Créer une Sàrl",
+          "href": "/services/creation-entreprise-geneve/creer-sarl/"
+        },
+        {
+          "text": "Créer une SA",
+          "href": "/services/creation-entreprise-geneve/creer-sa/"
+        },
+        {
+          "text": "Domiciliation d’entreprise",
+          "href": "/services/domiciliation-entreprise-geneve/"
+        },
+        {
+          "text": "Mandat d’administrateur",
+          "href": "/services/mandat-administrateur-geneve/"
+        },
+        {
+          "text": "Transformer une Sàrl en SA",
+          "href": "/services/modification-societe-geneve/transformer-sarl-en-sa/"
+        },
+        {
+          "text": "Qui sommes-nous ?",
+          "href": "/notre-fiduciaire/"
+        },
+        {
+          "text": "FAQ",
+          "href": "/faqs/"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "text": "Trouver ma forme juridique",
+          "href": "/services/creation-entreprise-geneve/choisir-forme-juridique/?src=menu&btn=forme"
+        },
+        {
+          "text": "Calculer mon tarif (2 min)",
+          "href": "https://devis.phi-fiduciaire.ch/"
+        },
+        {
+          "text": "Prendre rendez-vous",
+          "href": "/contact/"
+        },
+        {
+          "text": "Calculer mon tarif (2 min)",
+          "href": "https://devis.phi-fiduciaire.ch"
+        },
+        {
+          "text": "Prendre rendez-vous",
+          "href": "/contact/"
+        },
+        {
+          "text": "Comptabilité\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tVos livres toujours à jour, votre bouclement réalisé sans stress : bilans, suivi mensuel, comptes de résultats.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/comptabilite-geneve/"
+        },
+        {
+          "text": "Fiscalité & TVA\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tVous payez ce que vous devez – pas davantage. ICC, IFD, TVA, optimisation fiscale et accompagnement lors de contrôles.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/fiscalite-tva-geneve/"
+        },
+        {
+          "text": "Création de société (Sàrl / SA)\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tVotre Sàrl ou SA opérationnelle en 3 à 4 semaines : statuts, inscription RC, libération du capital, affiliations sociales comprises.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/creation-entreprise-geneve/"
+        },
+        {
+          "text": "Gestion RH & fiches de salaire\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tVos collaborateurs payés à temps, vos charges sociales en ordre : paie, AVS/LPP/LAA et impôt à la source externalisés.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/gestion-salaires-geneve/"
+        },
+        {
+          "text": "Domiciliation d’entreprise\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tUne adresse commerciale au cœur de Genève, gestion du courrier incluse – tout ce qu’exige le Registre du Commerce, sans bureau physique.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/domiciliation-entreprise-geneve/"
+        },
+        {
+          "text": "Mandat d’administrateur\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tImplantez-vous en Suisse sans contrainte de résidence. PHI met à disposition l’administrateur domicilié requis par le CO – art. 718 et 814.\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\tEn savoir plus →",
+          "href": "/services/mandat-administrateur-geneve/"
+        },
+        {
+          "text": "Calculer mon tarif (2 min)",
+          "href": "https://devis.phi-fiduciaire.ch"
+        },
+        {
+          "text": "Prendre rendez-vous",
+          "href": "/contact/"
+        },
+        {
+          "text": "Voir sur Google Maps →© OpenStreetMap",
+          "href": "https://maps.google.com/?cid=3062222191625880894"
+        },
+        {
+          "text": "Calculer mon tarif (2 min)",
+          "href": "https://devis.phi-fiduciaire.ch"
+        },
+        {
+          "text": "+41 77 430 36 93",
+          "href": "tel:+41774303693"
+        },
+        {
+          "text": "info@phi-fiduciaire.ch",
+          "href": "mailto:info@phi-fiduciaire.ch"
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/company/phi-fiduciaire-sàrl"
+        },
+        {
+          "text": "Facebook",
+          "href": "https://www.facebook.com/phiadmin/"
+        },
+        {
+          "text": "Voir sur Google Maps →© OpenStreetMap",
+          "href": "https://maps.google.com/?cid=3062222191625880894"
+        },
+        {
+          "text": "Comptabilité PME",
+          "href": "/services/comptabilite-geneve/"
+        },
+        {
+          "text": "Fiscalité & TVA",
+          "href": "/services/fiscalite-tva-geneve/"
+        },
+        {
+          "text": "Gestion RH & fiches de salaire",
+          "href": "/services/gestion-salaires-geneve/"
+        },
+        {
+          "text": "Création de société",
+          "href": "/services/creation-entreprise-geneve/"
+        },
+        {
+          "text": "Domiciliation d’entreprise",
+          "href": "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/"
+        },
+        {
+          "text": "Mandat d’administrateur",
+          "href": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/"
+        },
+        {
+          "text": "À propos",
+          "href": "/notre-fiduciaire/"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "text": "Questions fréquentes",
+          "href": "/faqs/"
+        },
+        {
+          "text": "Informations légales",
+          "href": "/informations-legales/"
+        },
+        {
+          "text": "Conditions générales",
+          "href": "/documents/conditions-generales/"
+        },
+        {
+          "text": "Description des prestations",
+          "href": "/documents/description-prestations/"
+        },
+        {
+          "text": "Tarifs 2026",
+          "href": "/documents/tarifs/"
+        },
+        {
+          "text": "Politique de cookies",
+          "href": "/politique-de-cookies/"
+        },
+        {
+          "text": "Paramètres des cookies",
+          "href": "#gerer-cookies"
+        },
+        {
+          "text": "Guide : créer une Sàrl",
+          "href": "/services/creation-entreprise-geneve/creer-sarl/"
+        },
+        {
+          "text": "Guide : créer une SA",
+          "href": "/services/creation-entreprise-geneve/creer-sa/"
+        },
+        {
+          "text": "Guide : transformer une Sàrl en SA",
+          "href": "/services/modification-societe-geneve/transformer-sarl-en-sa/"
+        },
+        {
+          "text": "Informations légales",
+          "href": "/informations-legales/"
+        },
+        {
+          "text": "Conditions générales",
+          "href": "/documents/conditions-generales/"
+        },
+        {
+          "text": "Politique de cookies",
+          "href": "/politique-de-cookies/"
+        },
+        {
+          "text": "Paramètres des cookies",
+          "href": "#gerer-cookies"
+        },
+        {
+          "text": "Gérer les options",
+          "href": "#"
+        },
+        {
+          "text": "Gérer les services",
+          "href": "#"
+        },
+        {
+          "text": "Gérer {vendor_count} fournisseurs",
+          "href": "#"
+        },
+        {
+          "text": "En savoir plus sur ces finalités",
+          "href": "https://cookiedatabase.org/tcf/purposes/"
+        },
+        {
+          "text": "Personnaliser",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        },
+        {
+          "text": "{title}",
+          "href": "#"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/04/phi-horizontal-white-1024x372.png",
+          "alt": "Logo PHI Fiduciaire",
+          "width": "800",
+          "height": "291"
+        },
+        {
+          "src": "/wp-content/uploads/2026/04/phi-horizontal-white-1024x372.png",
+          "alt": "PHI Fiduciaire",
+          "width": "150",
+          "height": "54"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp",
+          "alt": "Plan : PHI Fiduciaire, Rue de Malatrex 38, 1201 Genève, près de la gare Cornavin",
+          "width": "740",
+          "height": "600"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/03/favicon.png",
+          "alt": "Logo PHI Fiduciaire",
+          "width": "211",
+          "height": "131"
+        },
+        {
+          "src": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-geneve.webp",
+          "alt": "Plan : PHI Fiduciaire, Rue de Malatrex 38, 1201 Genève",
+          "width": "600",
+          "height": "380"
+        }
+      ]
+    },
+    "elapsedMs": 1999
+  }
+]

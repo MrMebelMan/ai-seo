@@ -1,0 +1,920 @@
+{
+  "url": "https://phi-fiduciaire.ch/",
+  "pages_scanned": 20,
+  "files_scanned": 20,
+  "findings": [
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/contact/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "contact"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/contact/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "contact"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/comptabilite-geneve/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/domiciliation-entreprise-geneve/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "title-too-long",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+      "message": "Title is 70 chars (max recommended: 60)",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/gestion-salaires-geneve/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "title-too-long",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+      "message": "Title is 69 chars (max recommended: 60)",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/mandat-administrateur-geneve/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "title-too-long",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/",
+      "message": "Title is 70 chars (max recommended: 60)",
+      "pageType": "content"
+    },
+    {
+      "rule": "images-missing-dimensions",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/",
+      "message": "44 image(s) missing width/height attributes",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "title-too-long",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "message": "Title is 65 chars (max recommended: 60)",
+      "pageType": "content"
+    },
+    {
+      "rule": "meta-description-too-long",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "message": "Meta description is 168 chars (max recommended: 160)",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "images-missing-dimensions",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "message": "115 image(s) missing width/height attributes",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/modification-societe-geneve/transformer-sarl-en-sa/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "title-too-long",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/",
+      "message": "Title is 68 chars (max recommended: 60)",
+      "pageType": "content"
+    },
+    {
+      "rule": "meta-description-too-long",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/",
+      "message": "Meta description is 174 chars (max recommended: 160)",
+      "pageType": "content"
+    },
+    {
+      "rule": "images-missing-dimensions",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/",
+      "message": "44 image(s) missing width/height attributes",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "has-noindex",
+      "severity": "critical",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page has noindex directive — will be excluded from search engines",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-meta-description",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page is missing a meta description",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-h1",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page has no <h1> heading",
+      "pageType": "content"
+    },
+    {
+      "rule": "thin-content",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page has only 226 words (minimum recommended: 300)",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-description",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page is missing og:description Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-canonical",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page is missing a canonical link tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-nav-landmark",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page is missing a <nav> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-footer-landmark",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page is missing a <footer> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/demande/creation-societe/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "skipped-heading-level",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/informations-legales/",
+      "message": "Heading level skipped: h1 → h3",
+      "pageType": "legal"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/informations-legales/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "legal"
+    },
+    {
+      "rule": "missing-json-ld",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/informations-legales/",
+      "message": "Page has no JSON-LD structured data",
+      "pageType": "legal"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/informations-legales/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "legal"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/informations-legales/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "legal"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/faqs/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/faqs/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "meta-description-too-long",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/notre-fiduciaire/",
+      "message": "Meta description is 165 chars (max recommended: 160)",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/notre-fiduciaire/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/notre-fiduciaire/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/notre-fiduciaire/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "has-noindex",
+      "severity": "critical",
+      "file": "https://phi-fiduciaire.ch/politique-de-cookies/",
+      "message": "Page has noindex directive — will be excluded from search engines",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/politique-de-cookies/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-canonical",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/politique-de-cookies/",
+      "message": "Page is missing a canonical link tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/politique-de-cookies/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/politique-de-cookies/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/politique-de-cookies/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "content"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "content"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "content"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "content"
+    },
+    {
+      "rule": "http-error",
+      "severity": "critical",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "HTTP 404 error response"
+    },
+    {
+      "rule": "has-noindex",
+      "severity": "critical",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Page has noindex directive — will be excluded from search engines",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-meta-description",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Page is missing a meta description",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-h1",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Page has no <h1> heading",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-og-description",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Page is missing og:description Open Graph tag",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-canonical",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Page is missing a canonical link tag",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "404"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-nav-landmark",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Page is missing a <nav> landmark element",
+      "pageType": "404"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "404"
+    },
+    {
+      "rule": "http-error",
+      "severity": "critical",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "HTTP 404 error response"
+    },
+    {
+      "rule": "has-noindex",
+      "severity": "critical",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Page has noindex directive — will be excluded from search engines",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-meta-description",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Page is missing a meta description",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-h1",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Page has no <h1> heading",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-og-description",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Page is missing og:description Open Graph tag",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-og-image",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Page is missing og:image Open Graph tag",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-canonical",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Page is missing a canonical link tag",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-main-landmark",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Page is missing a <main> landmark element",
+      "pageType": "404"
+    },
+    {
+      "rule": "schema-invalid",
+      "severity": "medium",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "JSON-LD unknown schema has issues: Missing @type field",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-twitter-image",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Page is missing twitter:image meta tag",
+      "pageType": "404"
+    },
+    {
+      "rule": "missing-nav-landmark",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Page is missing a <nav> landmark element",
+      "pageType": "404"
+    },
+    {
+      "rule": "no-manifest",
+      "severity": "low",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Page is missing a web app manifest link",
+      "pageType": "404"
+    },
+    {
+      "rule": "duplicate-title",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Duplicate title \"fiscalité & tva genève | déclarations pme | phi fiduciaire\" shared across 2 pages",
+      "duplicates": [
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/"
+      ]
+    },
+    {
+      "rule": "duplicate-title",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Duplicate title \"fiscalité & tva genève | déclarations pme | phi fiduciaire\" shared across 2 pages",
+      "duplicates": [
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/"
+      ]
+    },
+    {
+      "rule": "duplicate-title",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+      "message": "Duplicate title \"page not found | phi fiduciaire\" shared across 2 pages",
+      "duplicates": [
+        "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+        "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+"
+      ]
+    },
+    {
+      "rule": "duplicate-title",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+",
+      "message": "Duplicate title \"page not found | phi fiduciaire\" shared across 2 pages",
+      "duplicates": [
+        "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sarl/+x.j.url+",
+        "https://phi-fiduciaire.ch/services/creation-entreprise-geneve/creer-sa/+x.j.url+"
+      ]
+    },
+    {
+      "rule": "duplicate-meta-description",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Duplicate meta description shared across 2 pages",
+      "duplicates": [
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/"
+      ]
+    },
+    {
+      "rule": "duplicate-meta-description",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Duplicate meta description shared across 2 pages",
+      "duplicates": [
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/"
+      ]
+    },
+    {
+      "rule": "canonical-conflict",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Multiple pages share canonical URL \"https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/\"",
+      "duplicates": [
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/"
+      ]
+    },
+    {
+      "rule": "canonical-conflict",
+      "severity": "high",
+      "file": "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+      "message": "Multiple pages share canonical URL \"https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/\"",
+      "duplicates": [
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/",
+        "https://phi-fiduciaire.ch/services/fiscalite-tva-geneve/"
+      ]
+    }
+  ],
+  "scores": {
+    "seo": 0
+  },
+  "summary": {
+    "critical": 6,
+    "high": 15,
+    "medium": 65,
+    "low": 38
+  },
+  "errors": [
+    {
+      "url": "https://phi-fiduciaire.ch/documents/conditions-generales",
+      "error": "Not an HTML page (Content-Type: application/pdf): https://phi-fiduciaire.ch/wp-content/uploads/2026/10/PHI-Fiduciaire_Conditions-generales_v1.2_FR_2026-10-26.pdf"
+    },
+    {
+      "url": "https://phi-fiduciaire.ch/documents/tarifs",
+      "error": "Not an HTML page (Content-Type: application/pdf): https://phi-fiduciaire.ch/wp-content/uploads/2026/11/PHI-Fiduciaire_Tarifs-2026_FR_2026-10-30.pdf"
+    },
+    {
+      "url": "https://phi-fiduciaire.ch/documents/description-prestations",
+      "error": "Not an HTML page (Content-Type: application/pdf): https://phi-fiduciaire.ch/wp-content/uploads/2026/10/PHI-Fiduciaire_Description-prestations_v1.1_FR_2026-10-26.pdf"
+    }
+  ]
+}

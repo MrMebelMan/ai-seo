@@ -1,0 +1,56 @@
+{
+  "files_scanned": 1,
+  "avgReadability": {
+    "fleschKincaid": 40,
+    "label": "Difficult (College)"
+  },
+  "pages": [
+    {
+      "file": "index.html",
+      "wordCount": 1379,
+      "readability": {
+        "fleschKincaid": 40,
+        "label": "Difficult (College)",
+        "gunningFog": 17,
+        "passiveVoice": "3%",
+        "avgSentenceLength": 22
+      },
+      "headings": {
+        "h1": "Fiduciaire à Genève depuis 2011",
+        "h2Count": 7,
+        "h2Topics": [
+          "Votre comptabilité et votre fiscalité gérées de A à Z",
+          "Des services fiduciaires\nsur mesure à Genève",
+          "Ce qui change\nlorsque vous travaillez avec PHI",
+          "Calculez votre tarif en 2 minutes.",
+          "Établis à Genève depuis 15 ans –\nnous connaissons votre canton.",
+          "Questions fréquentes sur nos services à Genève",
+          "Confiez-nous votre gestion administrative dès cette semaine."
+        ]
+      },
+      "issues": {
+        "longParagraphs": 0,
+        "highPassiveVoice": false,
+        "lowReadability": false,
+        "thinContent": false
+      }
+    }
+  ],
+  "duplicates": [],
+  "linkSuggestions": [],
+  "topicClusters": [],
+  "orphanPages": [],
+  "hubPages": [
+    {
+      "file": "index.html",
+      "outgoingLinks": 56
+    }
+  ],
+  "findings": [],
+  "summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  }
+}

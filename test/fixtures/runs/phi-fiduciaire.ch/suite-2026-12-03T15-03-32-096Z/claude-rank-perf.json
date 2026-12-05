@@ -1,0 +1,36 @@
+{
+  "files_scanned": 1,
+  "findings": [
+    {
+      "rule": "excessive-blocking-scripts",
+      "severity": "high",
+      "message": "26 render-blocking scripts on a single page — add async/defer to prevent slow first paint"
+    },
+    {
+      "rule": "large-inline-css",
+      "severity": "medium",
+      "message": "161KB of inline CSS — extract to external stylesheet for caching"
+    }
+  ],
+  "scores": {
+    "performance": 85
+  },
+  "metrics": {
+    "totalImages": 5,
+    "imagesWithoutDimensions": 0,
+    "inlineCssKB": 161,
+    "inlineJsKB": 19,
+    "blockingScripts": 26,
+    "externalScriptDomains": 1,
+    "hasLazyLoading": true,
+    "hasFetchPriority": true,
+    "hasFontDisplaySwap": true,
+    "hasResourceHints": true
+  },
+  "summary": {
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "files_scanned": 1,
+  "findings": [
+    {
+      "rule": "no-https-redirect-hint",
+      "severity": "high",
+      "message": "No <meta http-equiv=\"Content-Security-Policy\" content=\"upgrade-insecure-requests\"> found — browsers will not auto-upgrade http:// sub-resource requests to https://. Set via server headers or meta tag"
+    },
+    {
+      "rule": "no-csp-meta",
+      "severity": "medium",
+      "message": "No Content-Security-Policy meta tag found — CSP prevents XSS and data injection attacks. Set via server headers or meta tag"
+    },
+    {
+      "rule": "no-x-content-type-meta",
+      "severity": "medium",
+      "message": "No X-Content-Type-Options meta tag found — without \"nosniff\", browsers may MIME-sniff responses, enabling XSS vectors. Set via server headers or meta tag"
+    },
+    {
+      "rule": "no-referrer-policy",
+      "severity": "medium",
+      "message": "No referrer policy found — browser sends full referrer URL by default, potentially leaking page paths to third parties. Add <meta name=\"referrer\" content=\"strict-origin-when-cross-origin\"> or set via server headers"
+    },
+    {
+      "rule": "external-scripts-no-integrity",
+      "severity": "medium",
+      "message": "External <script> tags loaded without integrity attribute (Subresource Integrity) — vulnerable to supply-chain attacks if the CDN is compromised"
+    },
+    {
+      "rule": "no-permissions-policy",
+      "severity": "low",
+      "message": "No Permissions-Policy or Feature-Policy meta tag found — browser APIs (camera, microphone, geolocation) are not explicitly restricted. Set via server headers or meta tag"
+    },
+    {
+      "rule": "external-links-no-noopener",
+      "severity": "low",
+      "message": "Links with target=\"_blank\" missing rel=\"noopener\" — the opened page can access window.opener, enabling phishing via reverse tabnabbing"
+    },
+    {
+      "rule": "no-x-frame-meta",
+      "severity": "low",
+      "message": "No X-Frame-Options meta tag found — page can be embedded in iframes on any domain, enabling clickjacking. Set via server headers or meta tag"
+    }
+  ],
+  "scores": {
+    "security": 64
+  },
+  "summary": {
+    "critical": 0,
+    "high": 1,
+    "medium": 4,
+    "low": 3
+  }
+}

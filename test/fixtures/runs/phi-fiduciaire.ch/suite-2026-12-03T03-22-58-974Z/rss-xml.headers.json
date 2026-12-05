@@ -1,0 +1,24 @@
+{
+  "label": "rss-xml",
+  "url": "https://phi-fiduciaire.ch/rss.xml",
+  "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+  "status": 404,
+  "finalUrl": "https://phi-fiduciaire.ch/rss.xml",
+  "headers": {
+    "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "content-encoding": "gzip",
+    "content-type": "text/html; charset=UTF-8",
+    "date": "Thu, 03 Dec 2026 03:23:07 GMT",
+    "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+    "link": "<https://phi-fiduciaire.ch/wp-json/>; rel=\"https://api.w.org/\"",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Apache",
+    "strict-transport-security": "max-age=16000000",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding,X-FORWARDED-PROTO",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN"
+  },
+  "bytes": 59884
+}

@@ -1,0 +1,74 @@
+{
+  "files_scanned": 1,
+  "findings": [
+    {
+      "rule": "missing-robots-ai-access",
+      "severity": "high",
+      "message": "No robots.txt found — AI crawlers have no explicit access rules"
+    },
+    {
+      "rule": "missing-llms-txt",
+      "severity": "high",
+      "message": "No llms.txt file found — AI systems cannot discover a human-readable content map"
+    },
+    {
+      "rule": "missing-author-schema",
+      "severity": "medium",
+      "message": "No Person/Author schema found — AI systems favor content with identified authors (E-E-A-T signal)"
+    },
+    {
+      "rule": "missing-main-for-ai",
+      "severity": "medium",
+      "message": "No <main> element found — AI crawlers use landmark elements to identify primary content"
+    },
+    {
+      "rule": "no-question-headers",
+      "severity": "medium",
+      "message": "None of the 7 H2 headings use question format — AI engines prefer \"What/How/Why\" style headers"
+    },
+    {
+      "rule": "no-definition-patterns",
+      "severity": "medium",
+      "message": "No definition patterns found (\"[X] is a/an/the...\") — definitional content is highly cited by AI engines"
+    },
+    {
+      "rule": "no-comparison-tables",
+      "severity": "medium",
+      "message": "No <table> elements found — comparison tables are highly cited by AI search engines"
+    },
+    {
+      "rule": "missing-breadcrumb-schema",
+      "severity": "medium",
+      "message": "No BreadcrumbList schema found — breadcrumbs help AI engines understand site structure"
+    },
+    {
+      "rule": "no-faq-section",
+      "severity": "low",
+      "message": "No FAQ-pattern content detected (question headings with answer text) — FAQs are heavily cited by AI engines"
+    },
+    {
+      "rule": "missing-date-modified-ai",
+      "severity": "medium",
+      "message": "No pages have dateModified metadata — AI engines prefer fresh, recently updated content for citations"
+    },
+    {
+      "rule": "no-credentials",
+      "severity": "medium",
+      "message": "No author credentials found — no job titles, certifications, or experience signals detected (E-E-A-T)"
+    },
+    {
+      "rule": "no-about-author-link",
+      "severity": "low",
+      "message": "No link to an about, team, or author page found — limits authoritativeness signals (E-E-A-T)"
+    }
+  ],
+  "scores": {
+    "geo": 36
+  },
+  "summary": {
+    "critical": 0,
+    "high": 2,
+    "medium": 8,
+    "low": 2
+  }
+}

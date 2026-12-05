@@ -1,0 +1,55 @@
+diff --git a/packages/geo-audit/src/fetcher.ts b/packages/geo-audit/src/fetcher.ts
+index c949946..691042e 100644
+--- a/packages/geo-audit/src/fetcher.ts
++++ b/packages/geo-audit/src/fetcher.ts
+@@ -79,23 +79,20 @@ export async function fetchPageData(
+   const url = normalizeUrl(rawUrl);
+   const origin = new URL(url).origin;
+ 
+-  // Measure TTFB and total time for main page
+-  const startTime = performance.now();
+-  let ttfb = 0;
+-
+-  const mainRes = await safeFetch(url, options);
+-  ttfb = performance.now() - startTime;
+-  const html = await mainRes.text();
+-  const totalTime = performance.now() - startTime;
+-
+-  // Extract headers
+-  const headers: Record<string, string> = {};
+-  mainRes.headers.forEach((value, key) => {
+-    headers[key.toLowerCase()] = value;
+-  });
+-
+-  // Fetch auxiliary resources in parallel
+-  const [llmsTxt, robotsTxt, sitemapXml] = await Promise.all([
++  // These requests are independent; do not put auxiliary latency after HTML.
++  const [main, llmsTxt, robotsTxt, sitemapXml] = await Promise.all([
++    (async () => {
++      const startTime = performance.now();
++      const mainRes = await safeFetch(url, options);
++      const ttfb = performance.now() - startTime;
++      const html = await mainRes.text();
++      const totalTime = performance.now() - startTime;
++      const headers: Record<string, string> = {};
++      mainRes.headers.forEach((value, key) => {
++        headers[key.toLowerCase()] = value;
++      });
++      return { html, statusCode: mainRes.status, headers, ttfb, totalTime };
++    })(),
+     fetchResource(`${origin}/llms.txt`, options),
+     fetchResource(`${origin}/robots.txt`, options),
+     fetchResource(`${origin}/sitemap.xml`, options),
+@@ -103,11 +100,7 @@ export async function fetchPageData(
+ 
+   return {
+     url,
+-    html,
+-    statusCode: mainRes.status,
+-    headers,
+-    ttfb,
+-    totalTime,
++    ...main,
+     llmsTxt,
+     robotsTxt,
+     sitemapXml,

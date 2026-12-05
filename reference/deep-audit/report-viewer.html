@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI / GEO Audit Reports</title>
+<style>
+:root{font-family:system-ui,-apple-system,sans-serif;color:#e9edf7;background:#0e1420;font-size:15px}*{box-sizing:border-box}body{margin:0}header{padding:28px 5vw;border-bottom:1px solid #293346;background:#131c2b}h1{margin:0 0 8px;font-size:26px}h2{margin-top:34px}p{line-height:1.6}.muted{color:#a7b4c9}main{max-width:1320px;margin:auto;padding:28px}a{color:#8cc8ff}button{font:inherit;cursor:pointer;background:#243d62;color:white;border:1px solid #496388;border-radius:8px;padding:10px 16px}button:hover{background:#33537f}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card,details{border:1px solid #2a384d;border-radius:12px;background:#162133;padding:20px}.card h2{margin-top:0;font-size:20px}.stats{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0}.stat{background:#1c2b41;padding:15px 22px;border-radius:9px;min-width:140px}.stat b{font-size:25px;display:block}.badge{font-size:12px;border-radius:5px;background:#32465e;padding:4px 8px;display:inline-block;margin-right:8px}.P1{background:#743844}.P2{background:#685420}.P3{background:#275b62}details{margin:12px 0}summary{cursor:pointer;font-weight:650}details p,details li{overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:11px;border-bottom:1px solid #304059;vertical-align:top;overflow-wrap:anywhere}.scroll{overflow-x:auto}code{color:#a2d4ff}.links{display:flex;gap:18px;flex-wrap:wrap;margin:20px 0}#error{color:#ffb1af}ul{line-height:1.8}.small{font-size:13px}.back{margin-bottom:20px}
+</style>
+<header><h1>AI / GEO Audit Reports</h1><div class="muted">Current deterministic audits and preserved historical reports · Original methodology labeled per report</div></header>
+<main><p id="error"></p><div id="app">Loading reports…</div></main>
+<script>
+const app=document.getElementById('app');
+function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
+function link(label,url){const n=el('a',label);n.href=url;return n;}
+function stat(label,value){const n=el('div',undefined,'stat');n.append(el('b',String(value)),el('span',label,'muted'));return n;}
+function table(headers,rows){const wrap=el('div',undefined,'scroll'),t=el('table'),head=el('tr');headers.forEach(h=>head.append(el('th',h)));t.append(head);rows.forEach(row=>{const r=el('tr');row.forEach(v=>r.append(el('td',String(v??'—'))));t.append(r);});wrap.append(t);return wrap;}
+let activeReport;
+const requestCache=new Map();
+async function get(url){let data=requestCache.get(url);if(!data){const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status+' loading '+url);data=await r.json();requestCache.set(url,data);}activeReport=data.insights?data:null;return data;}
+async function index(){app.replaceChildren();const reports=await get('/api/reports');const grid=el('div',undefined,'grid');if(!reports.length)grid.append(el('p','No reports published yet.'));for(const r of reports){const c=el('section',undefined,'card');c.append(el('h2',r.domain),el('p',r.kind==='historical'?'Historical original · unchanged':r.status,'muted'),el('p',r.kind==='historical'?'Audited '+r.auditDate+' · original report '+r.reportDate:r.tasks+' implementation tasks · '+(r.coverage?.sitemapVerified??0)+' sitemap pages verified'),el('p',r.kind==='historical'?'Original methodology retained':new Date(r.generatedAt).toLocaleString(),'muted small'));const b=el('button','Open Report');b.onclick=()=>{location.hash=encodeURIComponent(r.domain)};c.append(b);grid.append(c);}app.append(grid);}
+function historicalReport(data){
+  app.replaceChildren();const back=el('button','← All reports','back');back.onclick=()=>{location.hash=''};
+  app.append(back,el('h1',data.domain+' · Original historical reports'),el('p','Audit: '+data.auditDate+' · Original report: '+data.reportDate,'muted'),el('p',data.notice));
+  app.append(el('h2','Methodology Used Originally'),el('p',data.methodology.production),el('p',data.methodology.scope));
+  const tools=el('ul');data.methodology.tools.forEach(t=>tools.append(el('li',t)));app.append(tools,el('p',data.methodology.limitations,'muted'));
+  const nav=el('nav',undefined,'links'),frame=el('iframe');frame.title='Preserved original report';frame.style.cssText='width:100%;height:80vh;border:1px solid #304059;background:white;border-radius:10px';
+  for(const [i,doc]of data.documents.entries()){const b=el('button',doc.label);b.onclick=()=>{frame.src='/files/'+doc.html};nav.append(b);if(i===0)frame.src='/files/'+doc.html;}
+  app.append(el('h2','Read the Original'),nav,frame,el('h2','Unchanged Sources and Evidence'));
+  const links=el('ul');for(const doc of data.documents){const row=el('li');row.append(link(doc.label+' — unchanged Markdown','/files/'+doc.markdown),el('div',doc.date+' · SHA-256 '+doc.sha256,'muted small'));links.append(row);}for(const a of data.artifacts){const row=el('li');row.append(link(a.label,'/files/'+a.file));links.append(row);}app.append(links);
+}
+async function report(domain){const data=await get('/files/'+encodeURIComponent(domain)+'.json');app.replaceChildren();const back=el('button','← All reports','back');back.onclick=()=>{location.hash=''};app.append(back,el('h1',domain),el('p',data.status+' · '+new Date(data.generatedAt).toLocaleString(),'muted'));const stats=el('div',undefined,'stats');stats.append(stat('Implementation tasks',data.tasks.length),stat('Verified sitemap pages',data.coverage.sitemapVerified+'/'+data.coverage.sitemapUrls),stat('Successful scan jobs',data.coverage.successfulJobs+'/'+data.coverage.scanJobs),stat('Command seconds',data.timings.commandWallMs? (data.timings.commandWallMs/1000).toFixed(1):'—'));app.append(stats);const links=el('nav',undefined,'links');for(const [label,ext]of [['Markdown report','.md'],['Report JSON','.json'],['Tasks JSON','.tasks.json'],['Plain HTML export','.html']])links.append(link(label,'/files/'+encodeURIComponent(domain)+ext));app.append(links,el('h2','Implementation Tasks'));for(const t of data.tasks){const d=el('details');d.open=true;const sum=el('summary');sum.append(el('span',t.priority,'badge '+t.priority),document.createTextNode(t.title+' · '+t.affectedUrls.length+' URL(s)'));d.append(sum,el('p','Confidence: '+t.confidence+' · Owner: '+t.owner,'muted small'),el('p',t.fix),el('p','Acceptance: '+t.acceptance));const urls=el('ul');t.affectedUrls.forEach(u=>urls.append(el('li',u)));d.append(urls);app.append(d);}app.append(el('h2','Page Coverage'),table(['URL','HTTP','Main','H1','OG image','Schema types'],data.pages.map(p=>[p.url,p.status||p.error,p.main,p.h1?.length,p.ogImage?'yes':'—',(p.schemaTypes||[]).join(', ')])));const verdicts=el('details');verdicts.append(el('summary','Scanner findings and false-positive filtering ('+data.verdicts.length+')'),table(['Source / rule','Disposition','Reason'],data.verdicts.map(v=>[v.source+' / '+(v.rule||v.id),v.disposition,v.reason])));app.append(verdicts,el('h2','Scope'),el('p','Six-repository deterministic suite. No browser rendering, real AI-provider citation queries, form submission, authenticated analytics or legal/financial accuracy review. Unknown findings remain unverified. Scores are not directly comparable.','muted'));}
+const basicReport=report;
+report=async function(domain){
+  const candidate=await get('/files/'+encodeURIComponent(domain)+'.json');
+  if(candidate.kind==='historical'){historicalReport(candidate);return;}
+  await basicReport(domain);
+  const data=activeReport;
+  if(!data?.insights)return;
+  const existingDetails=[...app.querySelectorAll('details')];
+  for(const [i,t]of data.tasks.entries()){
+    const d=existingDetails[i];if(!d)continue;
+    const block=el('div');block.append(el('p','Why this matters: '+t.impact));
+    const facts=el('ul');(t.observations||[]).forEach(o=>facts.append(el('li',o)));block.append(facts);
+    const steps=el('ol');(t.implementationSteps||[]).forEach(s=>steps.append(el('li',s)));block.append(el('p','Implementation'),steps);
+    d.children[2]?.replaceWith(block);
+  }
+  const findings=existingDetails[data.tasks.length];
+  if(findings?.children[1])findings.children[1].replaceWith(table(['Source / rule','Raw scanner observation','Disposition','Evidence-based interpretation'],data.verdicts.map(v=>[v.source+' / '+(v.rule||v.id),v.message,v.disposition,v.reason])));
+  const overview=el('section');overview.append(el('h2','Assessment'),el('p',data.insights.primaryFocus));
+  data.insights.overview.forEach(p=>overview.append(el('p',p)));
+  const counts=data.insights.inputCounts;
+  overview.append(el('p',counts.aiseoFactors+' AISEO factors · '+counts.aiseoRecommendations+' recommendations · '+counts.geokitRules+' GeoKit rules · '+counts.geoFoundationChecks+' GEO foundation checks · '+counts.schemaNodes+' typed schema nodes','muted'));
+  for(const section of data.insights.sections){
+    const d=el('details');d.open=['coverage','access'].includes(section.id);d.append(el('summary',section.title));
+    section.summary.forEach(p=>d.append(el('p',p)));
+    section.tables.forEach(t=>d.append(table(t.headers,t.rows)));overview.append(d);
+  }
+  app.insertBefore(overview,app.querySelector('h2'));
+};
+async function route(){requestCache.clear();document.getElementById('error').textContent='';try{const domain=decodeURIComponent(location.hash.slice(1));if(domain)await report(domain);else await index();}catch(e){document.getElementById('error').textContent=e.message;}}
+window.addEventListener('hashchange',route);route();
+</script>
+</html>

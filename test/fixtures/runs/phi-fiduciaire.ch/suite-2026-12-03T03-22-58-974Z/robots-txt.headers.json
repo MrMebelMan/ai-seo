@@ -1,0 +1,25 @@
+{
+  "label": "robots-txt",
+  "url": "https://phi-fiduciaire.ch/robots.txt",
+  "userAgent": "GeoKit/0.1.0 (+https://geo.glincker.com; AI-readiness audit)",
+  "status": 200,
+  "finalUrl": "https://phi-fiduciaire.ch/robots.txt",
+  "headers": {
+    "accept-ranges": "bytes",
+    "connection": "Upgrade",
+    "content-encoding": "gzip",
+    "content-length": "115",
+    "content-type": "text/plain",
+    "date": "Thu, 03 Dec 2026 03:23:03 GMT",
+    "etag": "\"78-658884dec5afb-gzip\"",
+    "last-modified": "Sat, 08 Aug 2026 12:31:46 GMT",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server": "Apache",
+    "strict-transport-security": "max-age=16000000",
+    "vary": "Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN"
+  },
+  "bytes": 120
+}

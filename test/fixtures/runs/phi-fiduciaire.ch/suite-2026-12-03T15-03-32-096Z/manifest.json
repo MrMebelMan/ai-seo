@@ -1,0 +1,288 @@
+{
+  "target": "https://phi-fiduciaire.ch/",
+  "startedAt": "2026-12-03T15:03:32.098Z",
+  "out": "/datapool/llmscan/runs/phi-fiduciaire.ch/suite-2026-12-03T15-03-32-096Z",
+  "requestedCrawlLimit": 50,
+  "processConcurrency": 3,
+  "jobs": [
+    {
+      "name": "aiseo-home",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/aiseo-audit/bin/aiseo-audit.js",
+        "https://phi-fiduciaire.ch/",
+        "--json",
+        "--timeout",
+        "15000"
+      ],
+      "startedAt": "2026-12-03T15:03:32.905Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 6216,
+      "validJson": true
+    },
+    {
+      "name": "geokit-audit",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/geokit/packages/geo-audit/dist/cli.js",
+        "https://phi-fiduciaire.ch/",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T15:03:39.124Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 4379,
+      "validJson": true
+    },
+    {
+      "name": "geokit-geomark",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/geokit/packages/geomark/dist/cli.js",
+        "https://phi-fiduciaire.ch/",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T15:03:43.505Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 1097,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-geo",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "geo",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T15:03:44.603Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 390,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-aeo",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "aeo",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T15:03:44.994Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 402,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-citability",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "citability",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T15:03:45.397Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 478,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-content",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "content",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T15:03:45.876Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 396,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-perf",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "perf",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T15:03:46.273Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 518,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-security",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "security",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T15:03:46.791Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 447,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-schema",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "schema",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T15:03:47.239Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 393,
+      "validJson": true
+    },
+    {
+      "name": "robots-audit",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/robots-txt-audit/index.js",
+        "https://phi-fiduciaire.ch/",
+        "--ai"
+      ],
+      "startedAt": "2026-12-03T15:03:47.633Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 143
+    },
+    {
+      "name": "ultraship-health",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/ultraship/bin/ultraship.mjs",
+        "health",
+        "https://phi-fiduciaire.ch/"
+      ],
+      "startedAt": "2026-12-03T15:03:47.776Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 385
+    },
+    {
+      "name": "geo-optimizer",
+      "phase": "scan",
+      "command": "/datapool/geo-optimizer-skill/.venv/bin/geo",
+      "args": [
+        "audit",
+        "--url",
+        "https://phi-fiduciaire.ch/",
+        "--format",
+        "json"
+      ],
+      "startedAt": "2026-12-03T15:03:32.894Z",
+      "timeoutMs": 90000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 15474,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-scan",
+      "phase": "scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "scan",
+        "https://phi-fiduciaire.ch/",
+        "--json",
+        "--pages",
+        "50"
+      ],
+      "startedAt": "2026-12-03T15:03:32.878Z",
+      "timeoutMs": 180000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 17567,
+      "validJson": true
+    },
+    {
+      "name": "verification-run",
+      "phase": "verification",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/verify-suite.mjs",
+        "/datapool/llmscan/runs/phi-fiduciaire.ch/suite-2026-12-03T15-03-32-096Z"
+      ],
+      "startedAt": "2026-12-03T15:03:43.924Z",
+      "timeoutMs": 330000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 19584
+    }
+  ],
+  "versions": {
+    "claude-rank": "ecc6500588856d0d8516d03c60c0353bf07b5581",
+    "aiseo-audit": "ffad2decc1772c1df719823bbe42668a3785fa81",
+    "geokit": "4598f59cd8b23ef0e6cc22b3db79aae0c9a85fe3",
+    "robots-txt-audit": "e9539ea8adb38922e73a8d460e93505e24dfdc86",
+    "ultraship": "d4bacdaa4eb83340db7cf134b1f2975c089386a7",
+    "../geo-optimizer-skill": "72e4c165cc10a614b6579b57bd34ae9791dfd1b1"
+  },
+  "scansMs": 18350,
+  "directFetches": 9,
+  "verificationMs": 19584,
+  "pipelineWallMs": 31508,
+  "reportMs": 53,
+  "finishedAt": "2026-12-03T15:04:03.604Z",
+  "totalMs": 31508,
+  "report": {
+    "report": "/datapool/llmscan/runs/phi-fiduciaire.ch/suite-2026-12-03T15-03-32-096Z/REPORT.md",
+    "stable": "/datapool/llmscan/reports/phi-fiduciaire.ch.md",
+    "tasks": 8,
+    "status": "complete-for-declared-scope",
+    "reportGenerationMs": 53
+  }
+}

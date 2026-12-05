@@ -1,0 +1,39 @@
+{
+  "files_scanned": 1,
+  "findings": [
+    {
+      "rule": "no-snippet-answers",
+      "severity": "high",
+      "message": "1 page(s) have no concise answer blocks after question H2s."
+    },
+    {
+      "rule": "missing-speakable-schema",
+      "severity": "medium",
+      "message": "No speakable schema found in any JSON-LD across all pages."
+    },
+    {
+      "rule": "missing-content-schema",
+      "severity": "medium",
+      "message": "No Article, BlogPosting, or NewsArticle schema found on any page."
+    },
+    {
+      "rule": "no-people-also-ask-patterns",
+      "severity": "low",
+      "message": "Only 0 question-format heading(s) found across all pages (need ≥3 for PAA coverage)."
+    },
+    {
+      "rule": "missing-llms-txt-aeo",
+      "severity": "low",
+      "message": "No llms.txt file found in root or public/ directory."
+    }
+  ],
+  "scores": {
+    "aeo": 76
+  },
+  "summary": {
+    "critical": 0,
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  }
+}

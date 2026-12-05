@@ -1,0 +1,249 @@
+{
+  "target": "https://phi-fiduciaire.ch/",
+  "startedAt": "2026-12-03T03:22:58.977Z",
+  "out": "/datapool/llmscan/runs/phi-fiduciaire.ch/suite-2026-12-03T03-22-58-974Z",
+  "requestedCrawlLimit": 50,
+  "processConcurrency": 3,
+  "jobs": [
+    {
+      "name": "aiseo-home",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/aiseo-audit/bin/aiseo-audit.js",
+        "https://phi-fiduciaire.ch/",
+        "--json",
+        "--timeout",
+        "15000"
+      ],
+      "startedAt": "2026-12-03T03:23:03.237Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 5632,
+      "validJson": true
+    },
+    {
+      "name": "geokit-audit",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/geokit/packages/geo-audit/dist/cli.js",
+        "https://phi-fiduciaire.ch/",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T03:23:08.872Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 3771,
+      "validJson": true
+    },
+    {
+      "name": "geokit-geomark",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/geokit/packages/geomark/dist/cli.js",
+        "https://phi-fiduciaire.ch/",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T03:23:12.645Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 1221,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-geo",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "geo",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T03:23:13.867Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 471,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-aeo",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "aeo",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T03:23:14.339Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 410,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-citability",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "citability",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T03:23:14.749Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 495,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-content",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "content",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T03:23:15.246Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 385,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-perf",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "perf",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T03:23:15.632Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 442,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-security",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "security",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T03:23:16.075Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 423,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-schema",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "schema",
+        "https://phi-fiduciaire.ch/",
+        "--single",
+        "--json"
+      ],
+      "startedAt": "2026-12-03T03:23:16.499Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 375,
+      "validJson": true
+    },
+    {
+      "name": "robots-audit",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/robots-txt-audit/index.js",
+        "https://phi-fiduciaire.ch/",
+        "--ai"
+      ],
+      "startedAt": "2026-12-03T03:23:16.876Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 168
+    },
+    {
+      "name": "ultraship-health",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/ultraship/bin/ultraship.mjs",
+        "health",
+        "https://phi-fiduciaire.ch/"
+      ],
+      "startedAt": "2026-12-03T03:23:17.045Z",
+      "timeoutMs": 60000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 303
+    },
+    {
+      "name": "geo-optimizer",
+      "command": "/datapool/geo-optimizer-skill/.venv/bin/geo",
+      "args": [
+        "audit",
+        "--url",
+        "https://phi-fiduciaire.ch/",
+        "--format",
+        "json"
+      ],
+      "startedAt": "2026-12-03T03:23:03.234Z",
+      "timeoutMs": 90000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 15276,
+      "validJson": true
+    },
+    {
+      "name": "claude-rank-scan",
+      "command": "/datapool/root_home_hades/.nvm/versions/node/v20.19.2/bin/node",
+      "args": [
+        "/datapool/llmscan/claude-rank/bin/claude-rank.mjs",
+        "scan",
+        "https://phi-fiduciaire.ch/",
+        "--json",
+        "--pages",
+        "50"
+      ],
+      "startedAt": "2026-12-03T03:23:03.229Z",
+      "timeoutMs": 180000,
+      "exitCode": 0,
+      "signal": null,
+      "elapsedMs": 28247,
+      "validJson": true
+    }
+  ],
+  "versions": {
+    "claude-rank": "ecc6500588856d0d8516d03c60c0353bf07b5581",
+    "aiseo-audit": "ffad2decc1772c1df719823bbe42668a3785fa81",
+    "geokit": "4598f59cd8b23ef0e6cc22b3db79aae0c9a85fe3",
+    "robots-txt-audit": "e9539ea8adb38922e73a8d460e93505e24dfdc86",
+    "ultraship": "d4bacdaa4eb83340db7cf134b1f2975c089386a7",
+    "../geo-optimizer-skill": "72e4c165cc10a614b6579b57bd34ae9791dfd1b1"
+  },
+  "finishedAt": "2026-12-03T03:23:31.478Z",
+  "totalMs": 32501,
+  "directFetches": 9
+}

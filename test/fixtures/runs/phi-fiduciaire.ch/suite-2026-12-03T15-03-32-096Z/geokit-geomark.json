@@ -1,0 +1,199 @@
+{
+  "url": "https://phi-fiduciaire.ch/",
+  "title": "Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire",
+  "markdown": "## Fiduciaire à Genève depuis 2011\n\n## Votre comptabilité et votre fiscalité gérées de A à Z\n\nUne fiduciaire moderne pour indépendants, PME et entrepreneurs.\n\n15\n\nANS D’EXPÉRIENCE À GENÈVE\n\nNOS SERVICES\n\n## Des services fiduciaires sur mesure à Genève\n\nCE QUE DISENT NOS CLIENTS \n\n·  4.9 / 5 (31 avis Google)\n\nNOTRE DIFFÉRENCE\n\n## Ce qui change lorsque vous travaillez avec PHI\n\n### Suivi personnalisé\n\nVotre dossier maîtrisé, votre secteur compris, vos objectifs anticipés. Pas de remise à zéro à chaque appel – un suivi continu, du premier mandat à la clôture annuelle.\n\n### Disponibilité & proximité\n\nRéponse rapide, rendez-vous à Genève sans attendre trois semaines. Pas seulement en début de mandat – à chaque étape, quand vous en avez besoin.\n\n### Expertise multilingue\n\nGenève est internationale – nos clients aussi. Nous travaillons en français, en anglais, en allemand et en polonais, sans intermédiaire ni approximation. Vos obligations suisses gérées dans la langue de votre entreprise.\n\nTARIFS TRANSPARENTS\n\n## Calculez votre tarif en 2 minutes.\n\nEstimation immédiate, gratuite, sans engagement – adaptée à votre structure.\n\nANCRAGE LOCAL\n\n## Établis à Genève depuis 15 ans – nous connaissons votre canton.\n\nInstallés rue de Malatrex 38, à deux pas de la gare Cornavin, depuis 15 ans, nous connaissons intimement le canton. Fiscalité cantonale genevoise, gestion des frontaliers français, obligations spécifiques aux Sàrl et SA du canton – ces réalités font partie de notre quotidien. Que vous soyez établi à Plainpalais, Eaux-Vives, Carouge ou ailleurs dans le canton, nous maîtrisons votre environnement fiscal et administratif.\n\nCOORDONNÉES\n\nPHI Fiduciaire\n\nRue de Malatrex 38  \n1201 Genève\n\n+41 77 430 36 93  \ninfo@phi-fiduciaire.ch\n\nFAQS\n\n## Questions fréquentes sur nos services à Genève\n\nDes réponses claires, des tarifs transparents.\n\nPASSEZ À L’ACTION\n\n## Confiez-nous votre gestion administrative dès cette semaine.\n\nPREMIER ENTRETIEN OFFERT  ·  RÉPONSE SOUS 48 H OUVRABLES  ·  SANS ENGAGEMENT",
+  "metadata": {
+    "title": "Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire",
+    "description": "Fiduciaire à Genève pour PME et indépendants. Comptabilité, fiscalité, salaires, création de société et domiciliation. 15 ans d’expérience.",
+    "author": "",
+    "published": "",
+    "ogImage": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi-1024x340.png",
+    "jsonLd": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Place",
+          "@id": "https://phi-fiduciaire.ch/#place",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "46.2072721",
+            "longitude": " 6.138091"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&amp;query=46.2072721, 6.138091",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rue de Malatrex 38",
+            "addressLocality": "Genève",
+            "addressRegion": "Genève",
+            "postalCode": "1201",
+            "addressCountry": "CH"
+          }
+        },
+        {
+          "@type": [
+            "AccountingService",
+            "Organization"
+          ],
+          "@id": "https://phi-fiduciaire.ch/#organization",
+          "name": "PHI Fiduciaire",
+          "url": "https://phi-fiduciaire.ch/",
+          "sameAs": [
+            "https://www.facebook.com/phiadmin/",
+            "https://www.linkedin.com/company/phi-fiduciaire-s%C3%A0rl/",
+            "https://maps.google.com/?cid=3062222191625880894"
+          ],
+          "email": "info@phi-fiduciaire.ch",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rue de Malatrex 38",
+            "addressLocality": "Genève",
+            "addressRegion": "Genève",
+            "postalCode": "1201",
+            "addressCountry": "CH"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://phi-fiduciaire.ch/#logo",
+            "url": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+            "contentUrl": "https://phi-fiduciaire.ch/wp-content/uploads/2026/05/cropped-favicon-1.png",
+            "caption": "PHI Fiduciaire",
+            "inLanguage": "fr-FR",
+            "width": "512",
+            "height": "512"
+          },
+          "priceRange": "$$",
+          "openingHours": [
+            "Mo,Tu,We,Th,Fr 08:30-17:30"
+          ],
+          "description": "Fiduciaire à Genève accompagnant les PME, indépendants et entrepreneurs dans la comptabilité, la fiscalité, la TVA, la gestion des salaires, la création de société, la domiciliation et l’administration d’entreprise.",
+          "legalName": "PHI Fiduciaire Sàrl",
+          "location": {
+            "@id": "https://phi-fiduciaire.ch/#place"
+          },
+          "image": {
+            "@id": "https://phi-fiduciaire.ch/#logo"
+          },
+          "telephone": "+41774303693"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://phi-fiduciaire.ch/#website",
+          "url": "https://phi-fiduciaire.ch",
+          "name": "PHI Fiduciaire",
+          "alternateName": "PHI",
+          "publisher": {
+            "@id": "https://phi-fiduciaire.ch/#organization"
+          },
+          "inLanguage": "fr-FR",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://phi-fiduciaire.ch/?s={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp",
+          "url": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp",
+          "width": "740",
+          "height": "600",
+          "inLanguage": "fr-FR"
+        },
+        {
+          "@type": [
+            "WebPage",
+            "FAQPage"
+          ],
+          "@id": "https://phi-fiduciaire.ch/#webpage",
+          "url": "https://phi-fiduciaire.ch/",
+          "name": "Fiduciaire Genève | PME &amp; Indépendants | PHI Fiduciaire",
+          "datePublished": "2026-04-16T22:23:20+00:00",
+          "dateModified": "2026-11-17T22:00:10+00:00",
+          "about": {
+            "@id": "https://phi-fiduciaire.ch/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://phi-fiduciaire.ch/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://phi-fiduciaire.ch/wp-content/uploads/2026/10/phi-carte-malatrex.webp"
+          },
+          "inLanguage": "fr-FR",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Quels sont vos tarifs pour la comptabilité d'une PME à Genève ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pour une PME de 1 à 5 collaborateurs sans assujettissement à la TVA : forfait dès CHF 400.- HT par mois (TVA 8,1 % en sus) pour la tenue de la comptabilité courante, selon la fréquence des saisies et le volume de transactions ; la clôture annuelle et les états financiers sont facturés séparément. Pour les sociétés avec TVA ou une activité plus complexe, le tarif est établi sur mesure après analyse de votre situation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Dois-je m'engager sur une longue durée ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Non. Le mandat porte sur un exercice comptable et se renouvelle d’année en année. Si vous ne souhaitez pas le renouveler, il suffit de nous l’écrire, en principe 30 jours avant la fin de l’exercice. Vous pouvez aussi y mettre fin en tout temps (art. 404 CO)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Comment se passe la transition si je change de fiduciaire ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nous gérons l’ensemble du processus : prise de contact avec votre ancien fiduciaire, récupération des balances et grands livres, vérification de la cohérence de la comptabilité existante. Un entretien de mise en place de 60 à 90 minutes suffit pour nous transmettre l’essentiel. La transition est en général finalisée en 2 à 4 semaines, sans interruption de service ni période d’inactivité."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Accompagnez-vous la création de société (Sàrl ou SA) à Genève?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, de A à Z : rédaction des statuts, coordination avec le notaire, inscription au Registre du Commerce, ouverture du compte bancaire de libération du capital, affiliations AVS/LAA/LPP. Pour une Sàrl avec un capital de CHF 20’000, comptez en moyenne 3 à 4 semaines. Nous vous guidons également sur le choix de la structure juridique la mieux adaptée à votre activité et à vos objectifs."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Proposez-vous un premier entretien gratuit ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui. Nous offrons un premier entretien de 30 minutes — en présentiel à notre bureau de la Rue de Malatrex ou par appel vidéo. Cet échange nous permet de comprendre votre activité, votre structure actuelle et vos besoins. À l’issue, vous repartez avec une estimation tarifaire indicative et une vision claire de la manière dont nous pouvons vous accompagner."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Travaillez-vous avec des sociétés étrangères établies en Suisse ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, c’est une partie importante de notre activité. Nous accompagnons régulièrement des groupes étrangers dans leur implantation genevoise : création de filiale suisse, domiciliation, mise en conformité fiscale et sociale, gestion de la paie pour les premiers collaborateurs. Nos quatre langues de travail — le français, l’anglais, l’allemand et le polonais — facilitent les échanges directs avec les sièges étrangers, sans intermédiaire."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "canonical": "https://phi-fiduciaire.ch/",
+    "lang": "fr-FR",
+    "siteName": "PHI Fiduciaire",
+    "ogType": "website",
+    "openGraph": {
+      "locale": "fr_FR",
+      "type": "website",
+      "title": "Fiduciaire Genève | PME & Indépendants | PHI Fiduciaire",
+      "description": "Fiduciaire à Genève pour PME et indépendants. Comptabilité, fiscalité, salaires, création de société et domiciliation. 15 ans d’expérience.",
+      "url": "https://phi-fiduciaire.ch/",
+      "site_name": "PHI Fiduciaire",
+      "updated_time": "2026-11-17T22:00:10+00:00",
+      "image": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi-1024x340.png",
+      "image:secure_url": "https://phi-fiduciaire.ch/wp-content/uploads/2026/01/Logo-phi-1024x340.png",
+      "image:width": "800",
+      "image:height": "266",
+      "image:alt": "Logo PHI Fiduciaire",
+      "image:type": "image/png"
+    }
+  },
+  "tokens": 456,
+  "wordCount": 306,
+  "readingTime": 1,
+  "fetchedAt": "2026-12-03T15:03:44.579Z"
+}

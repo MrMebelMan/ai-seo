@@ -66,3 +66,13 @@ describe('parseSourceCsv', () => {
     expect(() => parseSourceCsv(header + 'a,b\r\n')).toThrow();
   });
 });
+
+describe('parseSourceCsv on the real 300-row sample', () => {
+  it('parses every row with at least one URL', async () => {
+    const { readFile } = await import('node:fs/promises');
+    const text = await readFile(new URL('../fixtures/source/companies-sample.csv', import.meta.url), 'utf8');
+    const rows = parseSourceCsv(text);
+    expect(rows).toHaveLength(300);
+    expect(rows.every((row) => row.urls.length > 0)).toBe(true);
+  });
+});
