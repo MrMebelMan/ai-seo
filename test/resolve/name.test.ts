@@ -1,6 +1,7 @@
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import {
+  nameInPath,
   foldText,
   hostParts,
   matchNameToHost,
@@ -18,8 +19,16 @@ describe('name folding', () => {
   });
 
   it('splits hosts into labels without the public suffix', () => {
-    expect(hostParts('montre-geneve.ch')).toEqual({ core: 'montregeneve', parts: ['montre', 'geneve'] });
-    expect(hostParts('shop.cpc2r.ch')).toEqual({ core: 'shopcpc2r', parts: ['shop', 'cpc2r'] });
+    expect(hostParts('montre-geneve.ch')).toEqual({
+      core: 'montregeneve',
+      labels: ['montre-geneve'],
+      parts: ['montre', 'geneve'],
+    });
+    expect(hostParts('shop.cpc2r.ch')).toEqual({
+      core: 'shopcpc2r',
+      labels: ['shop', 'cpc2r'],
+      parts: ['shop', 'cpc2r'],
+    });
   });
 });
 
@@ -72,6 +81,37 @@ describe('matchNameToHost', () => {
   });
 
   it('uses the threshold given by the caller', () => {
-    expect(matchNameToHost('Kaffeehaus', 'kafehaus.ch', 0.99)).toMatchObject({ match: false });
+    expect(matchNameToHost('Kaffeehaus', 'kafehaus.ch', { threshold: 0.99 })).toMatchObject({ match: false });
+  });
+});
+
+describe('strict matching for shared hosts', () => {
+  it('rejects one short token that is only part of the host', () => {
+    expect(matchNameToHost('CAP - Podothérapie', 'cap-audition.ch', { strict: true }).match).toBe(false);
+    expect(matchNameToHost('MAMCO-Musée', 'museesdegeneve.ch', { strict: true }).match).toBe(false);
+    expect(matchNameToHost('CAP - Podothérapie', 'cap-audition.ch').match).toBe(true);
+  });
+
+  it('accepts a token equal to the host, a long token or two tokens', () => {
+    expect(matchNameToHost('BCGE I Ile', 'bcge.ch', { strict: true })).toMatchObject({
+      match: true,
+      reason: 'token',
+    });
+    expect(matchNameToHost('Stoppa Pascal SA', 'stoppa-carrelage.ch', { strict: true }).match).toBe(true);
+    expect(matchNameToHost('Smok Ed Geneva', 'smok-ed.ch', { strict: true }).match).toBe(true);
+    expect(matchNameToHost('IEC', 'webstore.iec.ch', { strict: true }).match).toBe(true);
+    expect(matchNameToHost('Media One Contact SA', 'mediaonegroup.ch', { strict: true }).match).toBe(true);
+  });
+});
+
+describe('nameInPath', () => {
+  it('finds a distinctive token or the joined name in the path', () => {
+    expect(nameInPath('Frank Barbara', '/barbara-frank')).toBe(true);
+    expect(nameInPath('DXT Dark Werx Tactical Sàrl', '/dxt-dark-werx-tactical')).toBe(true);
+    expect(nameInPath('Or 24', '/shop/or24')).toBe(true);
+    expect(nameInPath('Restaurant de Genève', '/restaurant-geneve')).toBe(false);
+    expect(nameInPath('Café Été', '/caf%C3%A9-%C3%A9t%C3%A9')).toBe(true);
+    expect(nameInPath('Café Été', '/plage-du-lac')).toBe(false);
+    expect(nameInPath('Bijou Royal', '/bijou%E9royal')).toBe(true);
   });
 });

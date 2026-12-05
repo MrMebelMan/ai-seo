@@ -10,9 +10,11 @@ const hostConfig = z.strictObject({
     }),
   ),
   platforms: z.array(z.strictObject({ host: z.string().min(1), pathPrefix: z.string().startsWith('/') })),
+  /** Site builders whose URL path carries the site name, e.g. <user>.wixsite.com/<site>. */
+  builders: z.array(z.string().min(1)).default([]),
 });
 
-export type HostConfig = z.infer<typeof hostConfig>;
+export type HostConfig = z.output<typeof hostConfig>;
 export type ListingKind = HostConfig['listings'][number]['kind'];
 
 export function parseHostConfig(json: unknown): HostConfig {
@@ -33,4 +35,8 @@ export function listingKind(config: HostConfig, host: string): ListingKind | und
 
 export function isPlatformPage(config: HostConfig, host: string, pathname: string): boolean {
   return config.platforms.some((p) => p.host === host && pathname.startsWith(p.pathPrefix));
+}
+
+export function isPathNamedBuilder(config: HostConfig, host: string): boolean {
+  return config.builders.some((b) => hostMatches(host, b, true));
 }

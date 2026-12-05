@@ -816,5 +816,6 @@
       "host": "sites.google.com",
       "pathPrefix": "/"
     }
-  ]
+  ],
+  "builders": ["wixsite.com"]
 }

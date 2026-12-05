@@ -70,7 +70,7 @@ describe('resolveImport on the 300-row sample', () => {
     const path = join(dir, 'source.csv');
     await writeFile(path, 'company_name,categories,website_urls\r\nA,x,ftp://a.ch\r\n');
     const { importId } = await importSource(t.db, await loadSourceFile(path));
-    const summary = await resolveImport(t.db, importId, { listings: [], platforms: [] });
+    const summary = await resolveImport(t.db, importId, { listings: [], platforms: [], builders: [] });
     expect(summary).toEqual({
       classes: { own_site: 0, own_site_candidate: 0, third_party_listing: 0, platform_page: 0 },
       units: 0,

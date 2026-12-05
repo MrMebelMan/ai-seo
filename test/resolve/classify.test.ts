@@ -5,6 +5,7 @@ import { buildUnits, classifyAll, isOwn, type ResolveCompany } from '../../src/r
 const config = parseHostConfig({
   listings: [{ host: 'ge.ch', kind: 'public_sector' }],
   platforms: [{ host: 'salonkee.ch', pathPrefix: '/salon/' }],
+  builders: ['wixsite.com'],
 });
 
 let nextUrlId = 1;
@@ -28,7 +29,7 @@ describe('classifyAll', () => {
         company(2, '19th Avenue', 'https://salonkee.ch/salon/19th-avenue'),
         company(3, '1204 Legal', 'https://www.1204legal.ch/fr'),
         company(4, 'Lozeron Clara', 'https://www.1204legal.ch/fr/equipe'),
-        company(5, 'Jane Doer', 'https://pole-mediation.ch/mediateurs/jane-doer'),
+        company(5, 'Jane Doer', 'https://pole-mediation.ch/mediateurs/team'),
         company(6, 'Atelier Rose', 'https://xyz-creations.ch/'),
         company(7, 'Atelier Rose', 'https://salonkee.ch/'),
       ]),
@@ -40,6 +41,30 @@ describe('classifyAll', () => {
       [5, 'pole-mediation.ch', 'third_party_listing', 'deep_path_no_name_match'],
       [6, 'xyz-creations.ch', 'own_site_candidate', 'single_company_host'],
       [7, 'salonkee.ch', 'third_party_listing', 'shared_host_no_name_match'],
+    ]);
+  });
+
+  it('treats a page named after the company on another host as a listing, except on site builders', () => {
+    expect(
+      classes([
+        company(1, 'Frank Barbara', 'https://doulasdefindevie.ch/barbara-frank'),
+        company(2, 'Belle et Naturelle', 'https://delgadocatarina.wixsite.com/belleetnaturelle'),
+      ]),
+    ).toEqual([
+      [1, 'doulasdefindevie.ch', 'third_party_listing', 'name_in_path'],
+      [2, 'delgadocatarina.wixsite.com', 'own_site_candidate', 'single_company_host'],
+    ]);
+  });
+
+  it('needs strong evidence on shared hosts', () => {
+    expect(
+      classes([
+        company(1, 'CAP - Podothérapie', 'https://www.cap-audition.ch'),
+        company(2, 'CAP Audition', 'https://www.cap-audition.ch'),
+      ]),
+    ).toEqual([
+      [1, 'cap-audition.ch', 'third_party_listing', 'shared_host_no_name_match'],
+      [2, 'cap-audition.ch', 'own_site', 'shared_host_name_token'],
     ]);
   });
 

@@ -1,6 +1,6 @@
-import { type HostConfig, isPlatformPage, listingKind } from '../config/hosts.js';
+import { type HostConfig, isPathNamedBuilder, isPlatformPage, listingKind } from '../config/hosts.js';
 import { must } from '../util/must.js';
-import { DEFAULT_TRIGRAM_THRESHOLD, matchNameToHost } from './name.js';
+import { DEFAULT_TRIGRAM_THRESHOLD, matchNameToHost, nameInPath } from './name.js';
 
 export type UrlClass = 'own_site' | 'own_site_candidate' | 'third_party_listing' | 'platform_page';
 
@@ -61,10 +61,13 @@ export function classifyAll(
       const kind = listingKind(config, u.host);
       if (kind !== undefined) return decide('third_party_listing', `host_list:${kind}`);
       if (isPlatformPage(config, u.host, parsed.pathname)) return decide('platform_page', 'platform_path');
-      const name = matchNameToHost(c.name, u.host, threshold);
       const shared = must(companiesPerHost.get(u.host), u.host).size > 1;
+      const name = matchNameToHost(c.name, u.host, { threshold, strict: shared });
       if (name.match) return decide('own_site', `${shared ? 'shared_host_' : ''}name_${name.reason}`);
       if (shared) return decide('third_party_listing', 'shared_host_no_name_match');
+      if (!isPathNamedBuilder(config, u.host) && nameInPath(c.name, parsed.pathname)) {
+        return decide('third_party_listing', 'name_in_path');
+      }
       if (pathDepth(parsed) >= 2) return decide('third_party_listing', 'deep_path_no_name_match');
       return decide('own_site_candidate', 'single_company_host');
     }),

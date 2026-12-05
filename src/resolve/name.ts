@@ -83,6 +83,9 @@ const STOPWORDS = new Set([
   'notaire',
   'fiduciaire',
   'sport',
+  'musee',
+  'musees',
+  'museum',
 ]);
 
 export function foldText(text: string): string {
@@ -101,10 +104,10 @@ export function nameTokens(name: string): string[] {
 }
 
 /** Host without the public suffix label, split into labels and hyphen parts. */
-export function hostParts(host: string): { core: string; parts: string[] } {
+export function hostParts(host: string): { core: string; labels: string[]; parts: string[] } {
   const labels = host.split('.').slice(0, -1);
   const parts = labels.flatMap((l) => l.split('-')).filter((p) => p.length > 0);
-  return { core: labels.join('').replace(/-/g, ''), parts };
+  return { core: labels.join('').replace(/-/g, ''), labels, parts };
 }
 
 function trigrams(text: string): Set<string> {
@@ -131,22 +134,51 @@ export interface NameMatch {
 
 export const DEFAULT_TRIGRAM_THRESHOLD = 0.5;
 
-export function matchNameToHost(
-  name: string,
-  host: string,
-  threshold = DEFAULT_TRIGRAM_THRESHOLD,
-): NameMatch {
+export interface MatchOptions {
+  threshold?: number;
+  /** Shared hosts: one short token inside the host is not enough (e.g. "CAP" vs cap-audition.ch). */
+  strict?: boolean;
+}
+
+export const STRICT_TOKEN_LENGTH = 6;
+
+export function matchNameToHost(name: string, host: string, options: MatchOptions = {}): NameMatch {
+  const { threshold = DEFAULT_TRIGRAM_THRESHOLD, strict = false } = options;
   const tokens = nameTokens(name);
-  const { core, parts } = hostParts(host);
+  const { core, labels, parts } = hostParts(host);
   const joined = tokens.join('');
   const score = trigramSimilarity(joined, core);
-  const distinctive = tokens.filter((t) => !STOPWORDS.has(t));
-  if (distinctive.some((t) => parts.includes(t) || (t.length >= 4 && core.includes(t)))) {
-    return { match: true, reason: 'token', score };
-  }
+  const matched = tokens.filter(
+    (t) => !STOPWORDS.has(t) && (parts.includes(t) || (t.length >= 4 && core.includes(t))),
+  );
+  const tokenMatch = strict
+    ? matched.some(
+        (t) => labels.includes(t) || t.length >= STRICT_TOKEN_LENGTH || (t.length >= 4 && core.startsWith(t)),
+      ) || matched.length >= 2
+    : matched.length > 0;
+  if (tokenMatch) return { match: true, reason: 'token', score };
   if (joined.length >= 4 && (core.includes(joined) || (core.length >= 4 && joined.includes(core)))) {
     return { match: true, reason: 'joined_name', score };
   }
   if (score >= threshold) return { match: true, reason: 'trigram', score };
   return { match: false, reason: 'none', score };
+}
+
+function safeDecode(text: string): string {
+  try {
+    return decodeURIComponent(text);
+  } catch {
+    return text;
+  }
+}
+
+/** A distinctive name token (4+ chars) or the joined name appears in the URL path. */
+export function nameInPath(name: string, pathname: string): boolean {
+  const path = foldText(safeDecode(pathname)).replace(/[^a-z0-9]/g, '');
+  const tokens = nameTokens(name);
+  const joined = tokens.join('');
+  return (
+    tokens.some((t) => !STOPWORDS.has(t) && t.length >= 4 && path.includes(t)) ||
+    (joined.length >= 4 && path.includes(joined))
+  );
 }
