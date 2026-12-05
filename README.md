@@ -1,8 +1,29 @@
-# company_website_parser
+# ai-seo
 
 Batch website audit for about 10,000 Geneva businesses taken from a local.ch export. Every business website that is the company's own gets the full deterministic audit (six scanners, 50-page crawl, verification). A local Qwen model writes 3 quick fixes the client can make alone. Results are stored as JSON and HTML and will become the content of a future public website.
 
-Status: planned, no code yet. Full plan: [docs/plan.md](docs/plan.md).
+Status: import and URL classification (milestone M1) done and calibrated on the full CSV; next is the TypeScript port of the deep audit (M2). Full plan: [docs/plan.md](docs/plan.md). Classification results: [docs/resolve-calibration.md](docs/resolve-calibration.md).
+
+## Develop
+
+Node 26 (`.nvmrc`; on NixOS `nix-shell` uses `shell.nix`) and Docker (tests start a real Postgres via testcontainers).
+
+```sh
+npm ci
+npm run check        # types, lint, format, tests with the 100% coverage gate
+npm run build        # dist/
+DATABASE_URL=postgres://... node dist/cli.js import <file.csv>
+DATABASE_URL=postgres://... node dist/cli.js resolve
+DATABASE_URL=postgres://... node dist/cli.js status
+```
+
+| Path                    | Content                                                                           |
+| ----------------------- | --------------------------------------------------------------------------------- |
+| `src/`                  | pipeline code (see `src/CLAUDE.md` for the module map)                            |
+| `config/hosts.json`     | directory, public-sector, social and map hosts; platform paths; site builders     |
+| `config/sources.json`   | expected row/URL/host counts per source file SHA-256                              |
+| `test/fixtures/`        | 300-row CSV sample, two saved phi-fiduciaire.ch deep-audit runs, their tasks      |
+| `reference/deep-audit/` | the JavaScript deep audit copied from Hades, porting reference only (not shipped) |
 
 ## What a report contains
 
