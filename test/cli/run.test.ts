@@ -33,6 +33,9 @@ async function cli(argv: string[], overrides: Partial<CliDeps> = {}) {
     out: (line) => lines.push(line),
     configDir,
     dataDir: await mkdtemp(join(tmpdir(), 'ai-seo-data-')),
+    audit: () => {
+      throw new Error('audit dependencies not expected in this test');
+    },
     ...overrides,
   });
   return { code, output: lines.join('\n') };
@@ -80,6 +83,43 @@ describe('cli run', () => {
   });
 });
 
+describe('cli audit', () => {
+  const run1 = fileURLToPath(
+    new URL('../fixtures/runs/phi-fiduciaire.ch/suite-2026-12-03T15-03-32-096Z', import.meta.url),
+  );
+
+  it('rebuilds tasks from a saved run without touching the database', async () => {
+    const { code, output } = await cli(['audit', '--report-only', run1], {
+      db: () => {
+        throw new Error('no database for audit');
+      },
+    });
+    expect(code).toBe(0);
+    const parsed = JSON.parse(output) as { status: string; tasks: string[] };
+    expect(parsed.status).toBe('complete-for-declared-scope');
+    expect(parsed.tasks[0]).toMatch(/^P1 /);
+  });
+
+  it('prints usage without a target and runs an audit with injected dependencies', async () => {
+    expect((await cli(['audit'])).code).toBe(2);
+    const dataDir = await mkdtemp(join(tmpdir(), 'ai-seo-audit-'));
+    const { code, output } = await cli(['audit', 'a.ch'], {
+      audit: () => ({
+        workspace: join(dataDir, 'empty-workspace'),
+        runsDir: join(dataDir, 'runs'),
+        runtimeDir: join(dataDir, 'runtime'),
+        env: { PATH: process.env.PATH },
+        resolveHost: (_h, _o, cb) => {
+          cb(null, [{ address: '1.1.1.1', family: 4 }]);
+        },
+        fetcher: (url) => Promise.resolve({ url, error: 'offline' }),
+      }),
+    });
+    expect(code).toBe(0);
+    expect(JSON.parse(output)).toMatchObject({ status: 'partial', coverage: { successfulJobs: 0 } });
+  });
+});
+
 describe('cli entry point', () => {
   it('runs with DATABASE_URL and default directories', async () => {
     vi.resetModules();
@@ -115,6 +155,20 @@ describe('cli entry point', () => {
       process.argv = argv;
       process.exitCode = 0;
       write.mockRestore();
+      vi.unstubAllEnvs();
+    }
+  });
+
+  it('wires real audit dependencies and refuses a local target', async () => {
+    vi.resetModules();
+    vi.stubEnv('AI_SEO_DATA_DIR', await mkdtemp(join(tmpdir(), 'ai-seo-data-')));
+    const argv = process.argv;
+    process.argv = ['node', 'cli', 'audit', 'localhost'];
+    try {
+      await expect(import('../../src/cli.js')).rejects.toThrow('unsafe_target: localhost');
+    } finally {
+      process.argv = argv;
+      process.exitCode = 0;
       vi.unstubAllEnvs();
     }
   });

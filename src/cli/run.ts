@@ -2,6 +2,8 @@ import { readFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import type { Kysely } from 'kysely';
 import { z } from 'zod';
+import { buildAnalysis } from '../audit/report.js';
+import { type AuditDeps, runAudit } from '../audit/suite.js';
 import { loadHostConfig } from '../config/hosts.js';
 import { migrateToLatest } from '../db/migrations.js';
 import type { Database } from '../db/schema.js';
@@ -15,6 +17,7 @@ export interface CliDeps {
   out: (line: string) => void;
   configDir: string;
   dataDir: string;
+  audit: () => AuditDeps;
 }
 
 const expectedCounts = z.record(
@@ -26,7 +29,9 @@ const USAGE = `Usage: ai-seo <command>
   migrate                  apply database migrations
   import <file.csv>        store a read-only copy and import it (once per file hash)
   resolve [--import <id>]  classify URLs and build website units (default: latest import)
-  status                   job counts per stage and state`;
+  status                   job counts per stage and state
+  audit <url>              full deterministic audit of one site into data/runs/<host>/suite-<time>/
+  audit --report-only <dir>  rebuild tasks and verdicts from a saved run folder`;
 
 async function latestImportId(db: Kysely<Database>): Promise<number> {
   const row = await db
@@ -38,13 +43,41 @@ async function latestImportId(db: Kysely<Database>): Promise<number> {
   return row.id;
 }
 
+const summary = (out: string, analysis: ReturnType<typeof buildAnalysis>): string =>
+  JSON.stringify(
+    {
+      out,
+      status: analysis.status,
+      tasks: analysis.tasks.map((t) => `${t.priority} ${t.id} ${t.title}`),
+      verdicts: analysis.verdicts.length,
+      coverage: analysis.coverage,
+    },
+    null,
+    2,
+  );
+
+async function audit(arg: string | undefined, reportOnly: boolean, deps: CliDeps): Promise<number> {
+  if (arg === undefined) {
+    deps.out(USAGE);
+    return 2;
+  }
+  if (reportOnly) {
+    deps.out(summary(arg, buildAnalysis(arg)));
+    return 0;
+  }
+  const result = await runAudit(arg, deps.audit());
+  deps.out(summary(result.out, result.analysis));
+  return 0;
+}
+
 export async function run(argv: readonly string[], deps: CliDeps): Promise<number> {
   const { positionals, values } = parseArgs({
     args: [...argv],
     allowPositionals: true,
-    options: { import: { type: 'string' } },
+    options: { import: { type: 'string' }, 'report-only': { type: 'boolean' } },
   });
   const [command, ...rest] = positionals;
+  if (command === 'audit') return audit(rest[0], values['report-only'] === true, deps);
   if (command === undefined || !['migrate', 'import', 'resolve', 'status'].includes(command)) {
     deps.out(USAGE);
     return 2;

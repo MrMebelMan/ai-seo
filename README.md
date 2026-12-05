@@ -2,7 +2,7 @@
 
 Batch website audit for about 10,000 Geneva businesses taken from a local.ch export. Every business website that is the company's own gets the full deterministic audit (six scanners, 50-page crawl, verification). A local Qwen model writes 3 quick fixes the client can make alone. Results are stored as JSON and HTML and will become the content of a future public website.
 
-Status: import and URL classification (milestone M1) done and calibrated on the full CSV; next is the TypeScript port of the deep audit (M2). Full plan: [docs/plan.md](docs/plan.md). Classification results: [docs/resolve-calibration.md](docs/resolve-calibration.md).
+Status: import and URL classification (M1) done and calibrated on the full CSV. The deep audit is ported to TypeScript (M2): report rules, verdicts and page extraction match the JavaScript output on both saved runs; the end-to-end `audit` command still has to be run against a live site on Hades. Full plan: [docs/plan.md](docs/plan.md). Classification results: [docs/resolve-calibration.md](docs/resolve-calibration.md).
 
 ## Develop
 
@@ -15,6 +15,7 @@ npm run build        # dist/
 DATABASE_URL=postgres://... node dist/cli.js import <file.csv>
 DATABASE_URL=postgres://... node dist/cli.js resolve
 DATABASE_URL=postgres://... node dist/cli.js status
+node dist/cli.js audit --report-only test/fixtures/runs/phi-fiduciaire.ch/<run>   # tasks from a saved run
 ```
 
 | Path                           | Content                                                                           |
@@ -59,6 +60,7 @@ Run on Hades:
 /datapool/llmscan/ai-seo/bin/ai-seo import /datapool/llmscan/ai-seo/data/incoming/input-5-12-2026-companies-geneva-canton_unique.csv
 /datapool/llmscan/ai-seo/bin/ai-seo resolve
 /datapool/llmscan/ai-seo/bin/ai-seo status
+/datapool/llmscan/ai-seo/bin/ai-seo audit phi-fiduciaire.ch   # one full audit into data/runs/<host>/suite-<time>/
 ```
 
 Grafana from a workstation: `ssh -i <your-key> -p 2323 -L 3000:10.250.250.137:3000 root@92.107.57.95`, then http://localhost:3000.
