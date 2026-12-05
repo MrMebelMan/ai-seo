@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+data/
+pgdata/
+backups/
+reports/
+.stryker-tmp/
