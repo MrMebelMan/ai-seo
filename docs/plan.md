@@ -1,4 +1,4 @@
-# Batch Website Audit for Geneva Businesses: Implementation Plan
+# ai-seo: Batch Website Audit for Geneva Businesses, Implementation Plan
 
 ## Context
 
@@ -76,18 +76,18 @@ Many URLs are not the business's own site: `ge.ch` (334 rows), `espritdegeneve.c
 
 ## 2. Architecture
 
-**Everything runs on Hades** in a new TypeScript package `/datapool/llmscan/batch/`. Beast relays model traffic and serves the internal viewer. Nothing is exposed publicly.
+**Everything runs on Hades** in a new TypeScript package `/datapool/llmscan/ai-seo/`. Beast relays model traffic and serves the internal viewer. Nothing is exposed publicly.
 
 ```
-Beast CSV --scp once--> batch/data/source/<sha256>.csv (read-only)
-   import    -> Postgres (docker "batch-pg" on Hades)
+Beast CSV --scp once--> ai-seo/data/source/<sha256>.csv (read-only)
+   import    -> Postgres (docker "ai-seo-pg" on Hades)
    resolve   -> website units (own site vs directory), Zefix match
    precheck  -> 1 homepage fetch: alive? parked? challenge? identity? robots allows?
    audit     -> full deterministic audit per unit (6 tools, 50-page crawl, verification)
                 -> runs/<host>/suite-<ts>/   (raw evidence, kept forever)
    quickwins -> code picks 3 client-fixable confirmed tasks; Qwen writes them in the site language
                 (Hades 127.0.0.1:18081 -> SSH forward via Beast -> Mac :8081)
-   render    -> reports/batch/<unit-id>.{json,html} + reports/batch/index.json
+   render    -> reports/ai-seo/<unit-id>.{json,html} + reports/ai-seo/index.json
    publish   -> internal viewer on Beast (changed files only)
 Grafana (Hades) reads Postgres for live progress
 ```
@@ -104,15 +104,15 @@ Every stage takes pending jobs from Postgres, leases them, writes results and ma
 
 ### Develop locally, ship with a script
 
-- **Source of truth**: this repository on a workstation. All code is written and all tests run there: Node 26 (on NixOS `nix-shell -p nodejs_26`), local Docker for the testcontainers Postgres.
+- **Source of truth**: the `ai-seo` repository (`git@github.com:MrMebelMan/ai-seo.git`) on a workstation. All code is written and all tests run here: `nix-shell -p nodejs_26` (nixpkgs `nodejs_26` = 26.14.0), local Docker 29.9.3 for the testcontainers Postgres.
 - **Fixtures pulled once from Hades/Beast (read-only copy)** into `test/fixtures/`: the four deep-audit JS files as porting reference (not shipped), the two saved phi runs (~3.7 MB each) for the parity test, `reports/phi-fiduciaire.ch.tasks.json`, a 300-row slice of the CSV for resolve tests. The full CSV is imported on Hades.
 - **`scripts/deploy.sh`** (owner runs it, prints each step):
   1. `npm run check` locally; abort on failure;
-  2. `rsync` the repo (no `node_modules`, `data`, `dist`) to Hades `/datapool/llmscan/batch/` through Beast (`-e "ssh -o ProxyCommand=..."` with the owner's key);
+  2. `rsync` the repo (no `node_modules`, `data`, `dist`) to Hades `/datapool/llmscan/ai-seo/` through Beast (`-e "ssh -o ProxyCommand=..."` with the owner's key);
   3. on Hades: Node 26 via nvm if missing, `npm ci`, `npm run build`, `docker compose up -d` (Postgres, Grafana), migrations;
   4. install/refresh systemd units (model tunnel, one unit per stage), `systemctl daemon-reload`, restart only changed units;
   5. smoke check: `node dist/cli.js status`, Grafana health, tunnel `/health`.
-- `/datapool/llmscan` (git repo on Hades) keeps tracking the deep-audit JS; its `.gitignore` excludes `batch/` (deployed copy), the scanner repos, `runs/`, `.runtime/`, `config/`.
+- `/datapool/llmscan` (git repo on Hades) keeps tracking the deep-audit JS; its `.gitignore` excludes `ai-seo/` (deployed copy), the scanner repos, `runs/`, `.runtime/`, `config/`.
 - Scanner integration (real child processes) can only run on Hades, where the repos are installed; it runs there in M2 (`cli audit` on phi-fiduciaire.ch live) and in the 300-site sample.
 
 ## 3. Language, tooling, 100% coverage
@@ -120,7 +120,7 @@ Every stage takes pending jobs from Postgres, leases them, writes results and ma
 - **TypeScript** `strict` + `noUncheckedIndexedAccess` + `exactOptionalPropertyTypes`; `typescript-eslint` strict-type-checked, no `any`; `tsc` to `dist/`.
 - **zod** at every boundary: CSV rows, config, tool JSON outputs, DB rows, Qwen output (the zod schema also produces the JSON-schema text placed in the prompt).
 - **Kysely** typed queries and migrations on Postgres.
-- **Node 26 LTS** (v26.14.0, current LTS on 2026-12-05): locally via `nix-shell -p nodejs_26`; on Hades via the existing nvm, installed alongside 20 without changing nvm's default.
+- **Node 26 LTS** (v26.14.0 upstream; nixpkgs currently gives 26.13.1): locally via `shell.nix` / `nix-shell`; on Hades via the existing nvm, installed alongside 20 without changing nvm's default.
 
 ### External dependencies (all versions checked on npm / Docker Hub / nodejs.org on 2026-12-05)
 
@@ -135,7 +135,7 @@ Every stage takes pending jobs from Postgres, leases them, writes results and ma
 | | `encoding-sniffer` | 1.0.2 (MIT) | Correct decoding of non-UTF-8 pages |
 | | `piscina` | 5.4.0 (MIT) | Worker pool with memory/time limits for parsing |
 | | `franc` | 6.2.0 (MIT, last release 2024-01) | Page language when `lang` is missing; small, stable |
-| Dev npm | `typescript` 7.0.2, `eslint` 10.16.0, `typescript-eslint` 8.74.0, `prettier` 3.10.2 | | Types, lint, format |
+| Dev npm | `typescript` 6.0.3 (7.x is out, but `typescript-eslint` 8.74 supports only `<6.1.0`), `eslint` 10.16.0, `typescript-eslint` 8.74.0, `prettier` 3.10.2 | | Types, lint, format |
 | | `vitest` 5.1.2, `@vitest/coverage-v8` 5.1.2 | | Tests, 100% coverage gate |
 | | `testcontainers` 12.2.2, `@testcontainers/postgresql` 12.2.2 | | Real Postgres in tests |
 | | `fast-check` 4.11.0, `@stryker-mutator/core` 10.1.1 | | Property and mutation tests |
@@ -149,12 +149,12 @@ Every stage takes pending jobs from Postgres, leases them, writes results and ma
 Not used: Crawlee (4.0.0 was released 2026-12-03 and pulls in browser automation packages; a 50-page same-host crawler is small enough on `undici` + `cheerio`), any paid API, any browser.
 - **vitest + `@vitest/coverage-v8`**, thresholds 100 for lines, branches, functions, statements; no coverage-ignore comments. undici `MockAgent` for HTTP, `testcontainers` Postgres, fixture HTML for every KNOWLEDGE.md false-positive case, model fixtures (valid, truncated, malformed, injected, server down), thin CLI entry points with injected dependencies. `fast-check` property tests for URL normalization, CSV splitting, robots semantics, validators; Stryker mutation testing on `src/model/validate.ts` and `src/stages/resolve.ts`.
 - `npm run check` = `tsc --noEmit` + eslint + prettier + `vitest run --coverage`; required for every milestone.
-- **Deep audit ported to TypeScript.** `audit-suite.mjs`, `verify-suite.mjs`, `audit-report.mjs`, `audit-insights.mjs` (480 lines, 64 KB of dense JS) are ported into `batch/src/audit/`, fixing gaps 1-5 of section 1. Parity proof: the TS report generator, run in report-only mode on the two saved phi runs (`runs/phi-fiduciaire.ch/suite-2026-12-03T03-22-58-974Z`, `...T15-03-32-096Z`), must produce the same findings and tasks as the JS version (timing and version fields excluded). The JS files stay in place until the owner retires them. The six scanner repositories are third-party and are run as child processes, as today; they are not part of the coverage gate.
+- **Deep audit ported to TypeScript.** `audit-suite.mjs`, `verify-suite.mjs`, `audit-report.mjs`, `audit-insights.mjs` (480 lines, 64 KB of dense JS) are ported into `src/audit/`, fixing gaps 1-5 of section 1. Parity proof: the TS report generator, run in report-only mode on the two saved phi runs (`runs/phi-fiduciaire.ch/suite-2026-12-03T03-22-58-974Z`, `...T15-03-32-096Z`), must produce the same findings and tasks as the JS version (timing and version fields excluded). The JS files stay in place (owner decision). The six scanner repositories are third-party and are run as child processes, as today; they are not part of the coverage gate.
 
 ## 4. Stages
 
 ### A. Import
-- Copy the CSV to `batch/data/source/<sha256>.csv`, verify hash, `chmod 0444`. Parse with `csv-parse`; split on `" | "` only.
+- Copy the CSV to `ai-seo/data/source/<sha256>.csv`, verify hash, `chmod 0444`. Parse with `csv-parse`; split on `" | "` only.
 - Counts must reproduce section 1 exactly, or the import fails.
 - Tables `source_imports`, `companies` (`row_id` = source row number for this file hash, original name, categories), `urls`.
 
@@ -196,17 +196,17 @@ Before spending a full audit on a unit:
 - Qwen has no tools and no network; page text is quoted as data.
 
 ### F. Render and publish
-- Per unit: `reports/batch/<unit-id>.json` (complete data for the future website) and `.html` (print-ready; browser "Print to PDF" gives the PDF):
+- Per unit: `reports/ai-seo/<unit-id>.json` (complete data for the future website) and `.html` (print-ready; browser "Print to PDF" gives the PDF):
   1. header: business, website, audit date, what the audit covered and did not cover (no AI-provider visibility measurement, no browser rendering, no field performance);
   2. client part: up to 3 quick fixes, site language;
   3. technical part: every task in English, ordered by priority, with observations, fix, steps, acceptance check and evidence references.
-- Auto-escaping template; `report-server.cjs` serves `reports/batch/*.html` with a strict CSP; the viewer lists `reports/batch/index.json` (one prebuilt file) instead of parsing every report.
+- Auto-escaping template; `report-server.cjs` serves `reports/ai-seo/*.html` with a strict CSP; the viewer lists `reports/ai-seo/index.json` (one prebuilt file) instead of parsing every report.
 - Publishing copies only changed files to Beast over the existing SSH route.
-- Export `batch/data/exports/companies-<date>.csv`: company, Zefix UID, website unit, outcome/reason, number of tasks by priority, report path.
+- Export `ai-seo/data/exports/companies-<date>.csv`: company, Zefix UID, website unit, outcome/reason, number of tasks by priority, report path.
 
 ## 5. Live progress UI
 
-Grafana is a free dashboard web app: charts and tables in the browser, updated live from the database. It runs as a Docker container on Hades (official image, bound to Hades' internal address `10.250.250.137:3000`), Postgres datasource via a read-only role, dashboard provisioned from `batch/grafana/`. Auto-refresh 10 s. Panels: per-stage pending/running/done/failed and progress against total; sites per minute and remaining time from the last 15 minutes; precheck outcomes; tool failures by tool; Qwen latency, tokens, validation pass/retry/fallback; last 50 errors; `/datapool` free space; Hades memory.
+Grafana is a free dashboard web app: charts and tables in the browser, updated live from the database. It runs as a Docker container on Hades (official image, bound to Hades' internal address `10.250.250.137:3000`), Postgres datasource via a read-only role, dashboard provisioned from `ai-seo/grafana/`. Auto-refresh 10 s. Panels: per-stage pending/running/done/failed and progress against total; sites per minute and remaining time from the last 15 minutes; precheck outcomes; tool failures by tool; Qwen latency, tokens, validation pass/retry/fallback; last 50 errors; `/datapool` free space; Hades memory.
 
 Open from your machine: `ssh -i <your-key> -p 2323 -L 3000:10.250.250.137:3000 root@92.107.57.95`, then http://localhost:3000. Terminal alternative: `node dist/cli.js status`.
 
@@ -225,10 +225,10 @@ Open from your machine: `ssh -i <your-key> -p 2323 -L 3000:10.250.250.137:3000 r
 | Stored XSS in reports (viewer has no login) | Auto-escaping, CSP, model text never rendered as HTML |
 | Prompt injection | Text-only model, code validators gate release |
 | Disk | Collector pauses below a free-space floor on `/datapool`; raw evidence kept forever (owner) |
-| Database loss | `pg_dump` to `batch/backups/` before and after each batch (command handed to the owner) |
+| Database loss | `pg_dump` to `ai-seo/backups/` before and after each batch (command handed to the owner) |
 | Untested failure paths | M4 chaos run: kill workers, drop the tunnel, stop Postgres, fail `/health`; everything resumes with no lost or duplicated work |
 
-## 7. Data model (Postgres, container `batch-pg`, volume `batch/pgdata`)
+## 7. Data model (Postgres, container `ai-seo-pg`, volume `ai-seo/pgdata`)
 
 `source_imports`, `companies`, `urls`, `website_units`, `company_units`, `zefix_matches`, `prechecks`, `audit_runs`, `fetches`, `observations`, `tasks`, `model_jobs`, `reports`, `jobs` (stage, unit, state, attempts, lease_until, worker, last_error, next_retry_at, input_hash). Cached results reused only when `input_hash` and stage version match.
 
@@ -238,7 +238,7 @@ Every milestone requires `npm run check` green.
 
 | M | Deliverable | Exit condition |
 | --- | --- | --- |
-| M0 | `.gitignore` for `/datapool/llmscan` (repo already initialised); `batch/` skeleton with the coverage gate; Node 24; `batch-pg` and Grafana containers; read-only role on `zefix-pg`; systemd SSH forward | `npm run check` green on the skeleton; tunnel survives a restart |
+| M0 | Mac server restart test (section 10); local package skeleton with the coverage gate; fixtures pulled from Hades/Beast; `scripts/deploy.sh`; `.gitignore` for `/datapool/llmscan`; on Hades via deploy: Node 26, `ai-seo-pg` and Grafana containers, read-only role on `zefix-pg`, systemd SSH forward | `npm run check` green locally; restart test result recorded; deploy smoke check passes; tunnel survives a restart |
 | M1 | Import + resolve | Counts match section 1; every row has an outcome; implementer hand-checks 200 random classifications, calibrates the name threshold and reports class counts and error rate |
 | M2 | TS port of the deep audit + gap fixes | Parity on both saved phi runs; User-Agent, encoding, public-IP and per-IP limits covered by tests |
 | M3a | Rule checklist (owner gate) | Owner has reviewed the checklist of all rules with client-fixable flags |
@@ -251,7 +251,7 @@ The 300-site sample: 250 random own-site units plus these forced cases: single o
 ## 9. Workload
 
 - Quick-wins call measured (3 real phi tasks, French, `max_tokens` 800, thinking off, 3 runs): **9.2-9.3 s**, 1,262 prompt / 430 output tokens, valid JSON every time, identical output at temperature 0, all length caps respected.
-- Model: about 44 output tokens/s, and **the server processes one request at a time** (measured: two simultaneous requests finished after 47.5 s and 96.9 s; total throughput stays about 44 tokens/s). Quick-wins output capped at ~400 tokens -> roughly 10-12 s per site, about 30 hours for 10,000 sites. Cause found: the server runs with `--kv-bits 8`, which disables batching. Without it, parallel requests may raise throughput; measured in M0 after the restart (section 10). The pipeline uses model concurrency 1 until then.
+- Model: about 44 output tokens/s, and **the server processes one request at a time** (measured: two simultaneous requests finished after 47.5 s and 96.9 s; total throughput stays about 44 tokens/s). Quick-wins output capped at ~400 tokens: 10 s per site one at a time, 3.7 s per site at concurrency 4 (about 10 hours for 10,000 sites). Cause found: the server runs with `--kv-bits 8`, which disables batching. Without it, parallel requests may raise throughput; measured in M0 after the restart (section 10). Measured after the restart: concurrency 4 gives 3.7 s per site (section 10).
 - Audit: 31.5 s measured for one site; batch throughput depends on how many audits Hades runs in parallel, measured on the 300-site sample.
 - The audit and model stages overlap; total time is set by the slower one. Disk: about 3.7 MB per audited site (one measured run), so about 37 GB for 10,000 sites.
 
@@ -273,19 +273,28 @@ mlx_lm.server --model .../Qwen4-35B-A3B-abliterated-MLX-43GB --host 192.168.1.12
 
 Installed: mlx-lm 0.32.3.dev27, mlx 0.32.5; 96 GB RAM, 50% free with the model loaded. The Mac's `mlx_lm.server --help` lists `--decode-concurrency`/`--prompt-concurrency` and says of `--kv-bits`: "Disables batching, so requests are served one at a time."
 
-First M0 step (implementer, over SSH as `windy` through Beast; the owner granted access): note the running command line, stop the server, start it with the same arguments minus `--kv-bits 8` and with `--prompt-cache-size 10`, rerun the concurrency benchmark (1/2/4/8 at once, thinking off, ~5k-token prompts, output capped at 800), watch `memory_pressure`. Keep the faster configuration; if batching gives no gain or memory pressure turns critical, restore the original command exactly.
+**Done 2026-12-05 21:09**: server restarted without `--kv-bits 8`, with `--prompt-cache-size 10`, as a `nohup` process (log `~/mlx-server.log` on the Mac; it was previously a child of a `codex` session). Quick-fix requests (~1.3k prompt, ~430 output tokens, `max_tokens` 800):
+
+| At once | Per site | Total tok/s | Latency | Notes |
+| --- | --- | --- | --- | --- |
+| 1 | 10.0 s | 46 | 9.5-10.7 s | |
+| 2 | 5.8 s | 79 | 10-13 s | |
+| 4 | 3.7 s | 122 | 12-17 s | **chosen** |
+| 8 | 3.5 s | 139 | 13-43 s | 1 of 16 cut off at 800 tokens |
+
+Mac memory 48% free, server RSS 40.6 GB, no errors. Model concurrency = 4 -> about 10 hours of model time for 10,000 sites. Original start step, kept for reference: note the running command line, stop the server, start it with the same arguments minus `--kv-bits 8` and with `--prompt-cache-size 10`, rerun the concurrency benchmark (1/2/4/8 at once, thinking off, ~5k-token prompts, output capped at 800), watch `memory_pressure`. Keep the faster configuration; if batching gives no gain or memory pressure turns critical, restore the original command exactly.
 
 ## 11. Verification
 
-- `cd /datapool/llmscan/batch && npm run check` (types, lint, 100% coverage, property and mutation tests).
+- `cd /datapool/llmscan/ai-seo && npm run check` (types, lint, 100% coverage, property and mutation tests).
 - Parity: `node dist/cli.js audit --report-only <saved phi run>` vs JS output.
 - `cd /datapool/llmscan && node --test ./audit-report.test.mjs` still passes while the JS files remain.
 - M1 counts query; source SHA-256 unchanged on Beast.
 - M4 300-site sample and chaos run as in sections 6 and 8.
 
-## Files (new package `/datapool/llmscan/batch/`)
+## Files (new package `/datapool/llmscan/ai-seo/`)
 ```
-package.json tsconfig.json vitest.config.ts eslint.config.js docker-compose.yml (batch-pg, grafana)
+package.json tsconfig.json vitest.config.ts eslint.config.js docker-compose.yml (ai-seo-pg, grafana)
 src/cli.ts                       import | resolve | precheck | audit | quickwins | render | publish | export | status
 src/db/{schema,migrations}.ts
 src/stages/{import,resolve,precheck,audit,quickwins,render,publish,export}.ts

@@ -14,16 +14,16 @@ No emails are generated or sent. No human review before release: code validators
 
 ## Where things are
 
-| What | Where |
-| --- | --- |
-| Source code (this repo) | Developed and tested on a workstation; shipped to Hades with `scripts/deploy.sh` |
-| Runtime | Hades `/datapool/llmscan/batch/` (Postgres and Grafana in Docker, systemd services) |
-| Existing deep audit (JavaScript, kept) | Hades `/datapool/llmscan` (`audit-suite.mjs`, `verify-suite.mjs`, `audit-report.mjs`, `audit-insights.mjs`, `KNOWLEDGE.md`) |
-| Scanner repositories | Hades `/datapool/llmscan/<repo>`, plus `/datapool/geo-optimizer-skill` |
-| Input CSV | Beast `/mnt/data/theyrule/exports/input-5-12-2026-companies-geneva-canton_unique.csv` (never modified) |
-| Swiss commercial register copy | Hades Docker container `zefix-pg`, `127.0.0.1:5433`, database `zefix`, table `public.companies` (Geneva: `register_office_id = 660`) |
-| Qwen model server | Mac `192.168.1.124:8081` (`mlx_lm.server`, user `windy`), reachable only from Beast |
-| Internal report viewer | Beast `http://192.168.1.114:8889/` (LAN and WireGuard only) |
+| What                                   | Where                                                                                                                                |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Source code (this repo)                | Developed and tested on a workstation; shipped to Hades with `scripts/deploy.sh`                                                     |
+| Runtime                                | Hades `/datapool/llmscan/ai-seo/` (Postgres and Grafana in Docker, systemd services)                                                 |
+| Existing deep audit (JavaScript, kept) | Hades `/datapool/llmscan` (`audit-suite.mjs`, `verify-suite.mjs`, `audit-report.mjs`, `audit-insights.mjs`, `KNOWLEDGE.md`)          |
+| Scanner repositories                   | Hades `/datapool/llmscan/<repo>`, plus `/datapool/geo-optimizer-skill`                                                               |
+| Input CSV                              | Beast `/mnt/data/theyrule/exports/input-5-12-2026-companies-geneva-canton_unique.csv` (never modified)                               |
+| Swiss commercial register copy         | Hades Docker container `zefix-pg`, `127.0.0.1:5433`, database `zefix`, table `public.companies` (Geneva: `register_office_id = 660`) |
+| Qwen model server                      | Mac `192.168.1.124:8081` (`mlx_lm.server`, user `windy`), reachable only from Beast                                                  |
+| Internal report viewer                 | Beast `http://192.168.1.114:8889/` (LAN and WireGuard only)                                                                          |
 
 Access: SSH to Beast on port 2323 (`92.107.57.95` public, `172.30.40.8` WireGuard), then from Beast `ssh 10.250.250.137` (Hades) or `ssh windy@192.168.1.124` (Mac). Hades cannot reach the Mac directly; the pipeline uses an SSH forward through Beast.
 
@@ -44,11 +44,11 @@ Access: SSH to Beast on port 2323 (`92.107.57.95` public, `172.30.40.8` WireGuar
 - CSV: 16,811 rows, 24,580 URLs, 12,853 distinct hosts. Multi-value separator is `" | "`; commas occur inside single values.
 - Many URLs are directories or portals, not the business's site (`ge.ch` 334 rows, `espritdegeneve.ch` 292, `bonjourgeneve.ch` 238, `geneve.ch` 183, `restaurantguru.it` 182). 2,680 rows have only URLs on hosts shared by 10+ rows.
 - Deep audit of one site: 31.5 s end to end, about 3.7 MB of evidence.
-- Qwen: about 44 output tokens/s; time depends on output length, not prompt size. Quick-fix call: 9.3 s, 430 output tokens, valid JSON, identical output at temperature 0. Model time for 10,000 sites: about 30 hours at one request at a time.
+- Qwen: about 44 output tokens/s; time depends on output length, not prompt size. Quick-fix call: 9.3 s, 430 output tokens, valid JSON, identical output at temperature 0. With 4 requests at once (server without `--kv-bits`): 3.7 s per site, about 10 hours of model time for 10,000 sites; one at a time: 10 s per site.
 
 ## Gotchas
 
-- The model server runs with `--kv-bits 8`, which disables batching: parallel requests queue one after another. Removing the flag may raise throughput; untested.
+- The model server must run without `--kv-bits` (that flag disables batching). It runs under `nohup` on the Mac with log `~/mlx-server.log`; after a Mac reboot it has to be started again with the same command (see `docs/plan.md`, section 10).
 - Hades cannot reach the Mac directly.
 - Beast's disks are 96-98% full: keep data on Hades `/datapool`.
 - The existing deep audit identifies itself as GeoKit in its own requests and decodes every page as UTF-8; the TypeScript port fixes both.
@@ -57,6 +57,5 @@ Access: SSH to Beast on port 2323 (`92.107.57.95` public, `172.30.40.8` WireGuar
 
 ## Open items
 
-- Test the model server without `--kv-bits 8` (and with `--prompt-cache-size 10`) for parallel throughput; needs the owner's OK because it restarts the server.
 - Rule checklist for the owner before the 300-site sample.
 - Sender identity and public hosting of reports: later.
