@@ -1,0 +1,13 @@
+apiVersion: 1
+datasources:
+  - name: ai-seo
+    uid: ai-seo-pg
+    type: grafana-postgresql-datasource
+    url: ai-seo-pg:5432
+    user: grafana_reader
+    secureJsonData:
+      password: $GRAFANA_DB_PASSWORD
+    jsonData:
+      database: ai_seo
+      sslmode: disable
+    isDefault: true

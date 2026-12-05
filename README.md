@@ -17,13 +17,51 @@ DATABASE_URL=postgres://... node dist/cli.js resolve
 DATABASE_URL=postgres://... node dist/cli.js status
 ```
 
-| Path                    | Content                                                                           |
-| ----------------------- | --------------------------------------------------------------------------------- |
-| `src/`                  | pipeline code (see `src/CLAUDE.md` for the module map)                            |
-| `config/hosts.json`     | directory, public-sector, social and map hosts; platform paths; site builders     |
-| `config/sources.json`   | expected row/URL/host counts per source file SHA-256                              |
-| `test/fixtures/`        | 300-row CSV sample, two saved phi-fiduciaire.ch deep-audit runs, their tasks      |
-| `reference/deep-audit/` | the JavaScript deep audit copied from Hades, porting reference only (not shipped) |
+| Path                           | Content                                                                           |
+| ------------------------------ | --------------------------------------------------------------------------------- |
+| `src/`                         | pipeline code (see `src/CLAUDE.md` for the module map)                            |
+| `config/hosts.json`            | directory, public-sector, social and map hosts; platform paths; site builders     |
+| `config/sources.json`          | expected row/URL/host counts per source file SHA-256                              |
+| `test/fixtures/`               | 300-row CSV sample, two saved phi-fiduciaire.ch deep-audit runs, their tasks      |
+| `scripts/deploy.sh`, `deploy/` | deployment (see Deploy)                                                           |
+| `grafana/`                     | provisioned datasource and progress dashboard                                     |
+| `reference/deep-audit/`        | the JavaScript deep audit copied from Hades, porting reference only (not shipped) |
+
+## Deploy
+
+From a workstation with SSH access to Beast (Hades and the Mac are reached through Beast; Beast logs in to Hades with its own key):
+
+```sh
+AI_SEO_SSH_KEY=<your-key> scripts/deploy.sh    # on NixOS: nix-shell --run '...'
+```
+
+It runs `npm run check`, then:
+
+- rsyncs the repo to Hades `/datapool/llmscan/ai-seo/`;
+- copies the source CSV from Beast if it is missing;
+- runs `deploy/hades-setup.sh` on Hades;
+- installs the model tunnel unit on Beast.
+
+`deploy/hades-setup.sh` is idempotent. It:
+
+- installs Node 26 with nvm (the default alias stays unchanged);
+- creates `.env` with random passwords, once;
+- starts `ai-seo-pg` (`postgres:18`, `127.0.0.1:5434`) and `ai-seo-grafana` (`grafana/grafana:13.2`, `http://10.250.250.137:3000`, user `admin`, password in `.env`);
+- builds the package and migrates the database;
+- creates the read-only roles `grafana_reader` (ai-seo-pg) and `ai_seo_reader` (`public.companies` on zefix-pg);
+- writes the wrapper `bin/ai-seo` (loads `.env`, runs the CLI).
+
+Model tunnel: the Beast unit `ai-seo-model-tunnel.service` opens a reverse SSH forward, so the Mac's `:8081` appears on Hades as `127.0.0.1:18081`.
+
+Run on Hades:
+
+```sh
+/datapool/llmscan/ai-seo/bin/ai-seo import /datapool/llmscan/ai-seo/data/incoming/input-5-12-2026-companies-geneva-canton_unique.csv
+/datapool/llmscan/ai-seo/bin/ai-seo resolve
+/datapool/llmscan/ai-seo/bin/ai-seo status
+```
+
+Grafana from a workstation: `ssh -i <your-key> -p 2323 -L 3000:10.250.250.137:3000 root@92.107.57.95`, then http://localhost:3000.
 
 ## What a report contains
 

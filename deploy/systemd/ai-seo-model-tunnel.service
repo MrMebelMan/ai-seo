@@ -1,0 +1,13 @@
+[Unit]
+Description=ai-seo: expose the Mac model server on Hades 127.0.0.1:18081 (reverse SSH forward)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/ssh -N -o ExitOnForwardFailure=yes -o ServerAliveInterval=30 -o ServerAliveCountMax=3 -R 127.0.0.1:18081:192.168.1.124:8081 10.250.250.137
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
