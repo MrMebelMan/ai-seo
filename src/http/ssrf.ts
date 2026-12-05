@@ -50,7 +50,7 @@ export function isPublicAddress(address: string): boolean {
   return !blocked.check(address, family === 4 ? 'ipv4' : 'ipv6');
 }
 
-type AllLookup = (
+export type AllLookup = (
   hostname: string,
   options: LookupAllOptions,
   callback: (error: NodeJS.ErrnoException | null, addresses: LookupAddress[]) => void,
@@ -89,4 +89,15 @@ export function guardedConnector(resolve?: AllLookup): buildConnector.connector 
     }
     connect(options, callback);
   };
+}
+
+/** Resolves `hostname` once and throws `UnsafeTargetError` unless every address is public. */
+export function assertPublicHost(hostname: string, resolve?: AllLookup): Promise<void> {
+  const lookup = guardedLookup(resolve);
+  return new Promise((done, fail) => {
+    lookup(hostname, { all: true }, (error) => {
+      if (error) fail(error);
+      else done();
+    });
+  });
 }
