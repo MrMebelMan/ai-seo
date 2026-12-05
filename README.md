@@ -2,7 +2,7 @@
 
 Batch website audit for about 10,000 Geneva businesses taken from a local.ch export. Every business website that is the company's own gets the full deterministic audit (six scanners, 50-page crawl, verification). A local Qwen model writes 3 quick fixes the client can make alone. Results are stored as JSON and HTML and will become the content of a future public website.
 
-Status: import and URL classification (M1) done and calibrated on the full CSV. The deep audit is ported to TypeScript (M2): report rules, verdicts and page extraction match the JavaScript output on both saved runs; the end-to-end `audit` command still has to be run against a live site on Hades. Full plan: [docs/plan.md](docs/plan.md). Classification results: [docs/resolve-calibration.md](docs/resolve-calibration.md).
+Status: import and URL classification (M1) done and calibrated on the full CSV. The deep audit is ported to TypeScript (M2): report rules, verdicts and page extraction match the JavaScript output on both saved runs; the end-to-end `audit` command still has to be run against a live site on Hades. Full plan: [docs/plan.md](docs/plan.md). Classification results: [docs/resolve-calibration.md](docs/resolve-calibration.md). Rule checklist awaiting owner review (gate before the 300-site sample): [docs/rule-checklist.md](docs/rule-checklist.md).
 
 ## Develop
 
