@@ -76,7 +76,30 @@ const initial: Migration = {
   },
 };
 
-export const migrations: Record<string, Migration> = { '001_initial': initial };
+const prechecks: Migration = {
+  async up(db: Kysely<unknown>) {
+    await db.schema
+      .createTable('prechecks')
+      .addColumn('unit_id', 'integer', (c) => c.primaryKey().references('website_units.id'))
+      .addColumn('outcome', 'text', (c) => c.notNull())
+      .addColumn('ips', sql`text[]`, (c) => c.notNull())
+      .addColumn('status', 'integer')
+      .addColumn('final_url', 'text')
+      .addColumn('content_type', 'text')
+      .addColumn('bytes', 'integer')
+      .addColumn('title', 'text')
+      .addColumn('lang', 'text')
+      .addColumn('name_in_page', 'text')
+      .addColumn('has_phone', 'boolean')
+      .addColumn('uid', 'text')
+      .addColumn('error', 'text')
+      .addColumn('elapsed_ms', 'integer', (c) => c.notNull())
+      .addColumn('checked_at', 'timestamptz', (c) => c.notNull().defaultTo(sql`now()`))
+      .execute();
+  },
+};
+
+export const migrations: Record<string, Migration> = { '001_initial': initial, '002_prechecks': prechecks };
 
 export const defaultProvider: MigrationProvider = { getMigrations: () => Promise.resolve(migrations) };
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
+import { hostname } from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { auditDeps } from './cli/audit-deps.js';
+import { auditDeps, precheckFetcher } from './cli/audit-deps.js';
 import { run } from './cli/run.js';
 import { createDb } from './db/connect.js';
 import { createDispatcher } from './http/client.js';
@@ -19,5 +20,7 @@ process.exitCode = await run(process.argv.slice(2), {
   configDir: process.env.AI_SEO_CONFIG_DIR ?? `${root}config`,
   dataDir,
   audit: () => auditDeps(process.env, dataDir, dispatcher),
+  precheckFetch: precheckFetcher(dispatcher),
+  worker: `${hostname()}:${String(process.pid)}`,
 });
 await dispatcher.close();

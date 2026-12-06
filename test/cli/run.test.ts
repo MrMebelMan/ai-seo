@@ -36,6 +36,15 @@ async function cli(argv: string[], overrides: Partial<CliDeps> = {}) {
     audit: () => {
       throw new Error('audit dependencies not expected in this test');
     },
+    precheckFetch: (url) =>
+      Promise.resolve({
+        url,
+        status: 200,
+        finalUrl: url,
+        headers: { 'content-type': 'text/html' },
+        body: '<title>x</title>',
+      }),
+    worker: 'test',
     ...overrides,
   });
   return { code, output: lines.join('\n') };
@@ -76,6 +85,24 @@ describe('cli run', () => {
       .digest('hex');
     await writeFile(join(dir, 'sources.json'), JSON.stringify({ [sha]: { rows: 1, urls: 1, hosts: 1 } }));
     expect((await cli(['import', csv], { configDir: dir })).output).toMatch(/counts verified/);
+  });
+
+  it('runs the precheck on every unit and prints the outcomes', async () => {
+    expect(JSON.parse((await cli(['precheck'])).output)).toEqual({ queued: 0, processed: 0, outcomes: {} });
+    await cli(['import', samplePath]);
+    await cli(['resolve']);
+    const { code, output } = await cli(['precheck', '--concurrency', '4', '--per-ip', '1'], {
+      lookup: (_h, _o, cb) => {
+        cb(null, [{ address: '1.1.1.1', family: 4 }]);
+      },
+    });
+    const units = await t.db.selectFrom('website_units').select('id').execute();
+    expect(code).toBe(0);
+    expect(JSON.parse(output)).toEqual({
+      queued: units.length,
+      processed: units.length,
+      outcomes: { ok: units.length },
+    });
   });
 
   it('fails resolve without an import', async () => {

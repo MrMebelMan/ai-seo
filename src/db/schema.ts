@@ -63,6 +63,24 @@ export interface JobsTable {
   updated_at: Timestamp;
 }
 
+export interface PrechecksTable {
+  unit_id: number;
+  outcome: string;
+  ips: string[];
+  status: number | null;
+  final_url: string | null;
+  content_type: string | null;
+  bytes: number | null;
+  title: string | null;
+  lang: string | null;
+  name_in_page: string | null;
+  has_phone: boolean | null;
+  uid: string | null;
+  error: string | null;
+  elapsed_ms: number;
+  checked_at: Timestamp;
+}
+
 export interface Database {
   source_imports: SourceImportsTable;
   companies: CompaniesTable;
@@ -70,6 +88,7 @@ export interface Database {
   website_units: WebsiteUnitsTable;
   company_units: CompanyUnitsTable;
   jobs: JobsTable;
+  prechecks: PrechecksTable;
 }
 
 export type Job = Selectable<JobsTable>;

@@ -1,6 +1,7 @@
 import type { Dispatcher } from 'undici';
 import type { AuditDeps } from '../audit/suite.js';
-import { fetchResource } from '../http/client.js';
+import { type FetchResult, fetchResource } from '../http/client.js';
+import { isHtmlType } from '../stages/precheck.js';
 
 export function auditDeps(env: NodeJS.ProcessEnv, dataDir: string, dispatcher: Dispatcher): AuditDeps {
   return {
@@ -10,4 +11,9 @@ export function auditDeps(env: NodeJS.ProcessEnv, dataDir: string, dispatcher: D
     fetcher: (url, options) => fetchResource(url, { dispatcher, ...options }),
     env,
   };
+}
+
+/** Homepage fetch for the precheck: HTML bodies only, at most 2 MiB. */
+export function precheckFetcher(dispatcher: Dispatcher): (url: string) => Promise<FetchResult> {
+  return (url) => fetchResource(url, { dispatcher, maxBytes: 2 * 1024 * 1024, wantBody: isHtmlType });
 }

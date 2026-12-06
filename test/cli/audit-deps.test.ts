@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { auditDeps } from '../../src/cli/audit-deps.js';
+import { auditDeps, precheckFetcher } from '../../src/cli/audit-deps.js';
 import { createDispatcher } from '../../src/http/client.js';
 
 describe('auditDeps', () => {
@@ -13,6 +13,12 @@ describe('auditDeps', () => {
     });
     expect((await deps.fetcher('http://127.0.0.1:8080/')).error).toContain('unsafe_target');
     expect(auditDeps({ AI_SEO_LLMSCAN_DIR: '/w' }, '/data', dispatcher).workspace).toBe('/w');
+    await dispatcher.close();
+  });
+
+  it('builds the precheck fetcher on the guarded dispatcher', async () => {
+    const dispatcher = createDispatcher();
+    expect((await precheckFetcher(dispatcher)('http://127.0.0.1:8080/')).error).toContain('unsafe_target');
     await dispatcher.close();
   });
 });
