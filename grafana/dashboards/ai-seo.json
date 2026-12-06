@@ -209,6 +209,248 @@
       ]
     },
     {
+      "id": 8,
+      "title": "Pipeline status",
+      "description": "Every step of the batch, in order. Refreshes every 10 s.",
+      "type": "table",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "ai-seo-pg"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 4,
+        "w": 24,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "left"
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "status"
+            },
+            "properties": [
+              {
+                "id": "mappings",
+                "value": [
+                  {
+                    "type": "value",
+                    "options": {
+                      "done": {
+                        "color": "green",
+                        "index": 0
+                      },
+                      "running": {
+                        "color": "blue",
+                        "index": 1
+                      },
+                      "waiting": {
+                        "color": "yellow",
+                        "index": 2
+                      },
+                      "done with failures": {
+                        "color": "orange",
+                        "index": 3
+                      },
+                      "not started": {
+                        "color": "text",
+                        "index": 4
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "color-text"
+                }
+              },
+              {
+                "id": "custom.width",
+                "value": 180
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "progress"
+            },
+            "properties": [
+              {
+                "id": "unit",
+                "value": "percent"
+              },
+              {
+                "id": "min",
+                "value": 0
+              },
+              {
+                "id": "max",
+                "value": 100
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "green"
+                }
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "gauge",
+                  "mode": "basic"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "step"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 220
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "last_activity"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "last activity"
+              },
+              {
+                "id": "unit",
+                "value": "dateTimeFromNow"
+              },
+              {
+                "id": "custom.width",
+                "value": 160
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "showHeader": true,
+        "cellHeight": "md"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "ai-seo-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "with j as (\n  select stage,\n    count(*) filter (where state = 'done') as done,\n    count(*) filter (where state = 'leased') as running,\n    count(*) filter (where state = 'pending') as waiting,\n    count(*) filter (where state = 'failed') as failed,\n    max(updated_at) as last\n  from jobs group by stage\n), stages(step, stage) as (\n  values ('3. Pre-check homepages', 'precheck'), ('4. Full audits', 'audit'),\n         ('5. Quick fixes (Qwen)', 'quickwins'), ('6. Reports', 'render')\n), total as (select count(*) as n from website_units)\nselect '1. Import CSV' as step,\n  case when exists (select from source_imports) then 'done' else 'not started' end as status,\n  (select coalesce(sum(rows), 0) from source_imports) || ' companies' as result,\n  case when exists (select from source_imports) then 100 else 0 end as progress,\n  (select max(imported_at) from source_imports) as last_activity\nunion all\nselect '2. Find own websites',\n  case when exists (select from website_units) then 'done' else 'not started' end,\n  (select n from total) || ' websites',\n  case when exists (select from website_units) then 100 else 0 end,\n  null\nunion all\nselect s.step,\n  case when j.stage is null then 'not started' when j.running > 0 then 'running'\n       when j.waiting > 0 then 'waiting' when j.failed > 0 then 'done with failures' else 'done' end,\n  coalesce(j.done, 0) || ' of ' || (select n from total) || ' done, ' || coalesce(j.running, 0) || ' running, '\n    || coalesce(j.waiting, 0) || ' waiting, ' || coalesce(j.failed, 0) || ' failed',\n  round(100.0 * coalesce(j.done + j.failed, 0) / greatest((select n from total), 1)),\n  j.last\nfrom stages s left join j using (stage)\norder by step"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Running now",
+      "description": "Websites being worked on at this moment.",
+      "type": "table",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "ai-seo-pg"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 12,
+        "w": 12,
+        "h": 9
+      },
+      "fieldConfig": {
+        "defaults": {
+          "noValue": "Nothing running"
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "started"
+            },
+            "properties": [
+              {
+                "id": "unit",
+                "value": "dateTimeFromNow"
+              }
+            ]
+          }
+        ]
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "ai-seo-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "select j.stage, u.host as website, j.attempts, j.worker, j.updated_at as started from jobs j join website_units u on u.id = j.unit_id where j.state = 'leased' order by j.updated_at"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Websites finished per minute",
+      "type": "timeseries",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "ai-seo-pg"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 12,
+        "w": 12,
+        "h": 9
+      },
+      "fieldConfig": {
+        "defaults": {
+          "noValue": "Nothing finished yet",
+          "custom": {
+            "drawStyle": "bars",
+            "fillOpacity": 60
+          }
+        },
+        "overrides": []
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "ai-seo-pg"
+          },
+          "format": "time_series",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "select date_trunc('minute', updated_at) as time, stage, count(*) as websites from jobs where state = 'done' and $__timeFilter(updated_at) group by 1, 2 order by 1"
+        }
+      ]
+    },
+    {
       "id": 5,
       "title": "What the CSV links point to",
       "description": "Each URL from the CSV, by what the resolve stage decided it is.",
@@ -219,7 +461,7 @@
       },
       "gridPos": {
         "x": 0,
-        "y": 4,
+        "y": 21,
         "w": 12,
         "h": 9
       },
@@ -255,41 +497,6 @@
       ]
     },
     {
-      "id": 6,
-      "title": "Audit progress (jobs by stage and state)",
-      "description": "Filled once the precheck and audit stages run.",
-      "type": "table",
-      "datasource": {
-        "type": "grafana-postgresql-datasource",
-        "uid": "ai-seo-pg"
-      },
-      "gridPos": {
-        "x": 12,
-        "y": 4,
-        "w": 12,
-        "h": 9
-      },
-      "fieldConfig": {
-        "defaults": {
-          "noValue": "No jobs yet: audit stages have not started"
-        },
-        "overrides": []
-      },
-      "targets": [
-        {
-          "refId": "A",
-          "datasource": {
-            "type": "grafana-postgresql-datasource",
-            "uid": "ai-seo-pg"
-          },
-          "format": "table",
-          "rawQuery": true,
-          "editorMode": "code",
-          "rawSql": "select stage, state, count(*) as jobs from jobs group by 1,2 order by 1,2"
-        }
-      ]
-    },
-    {
       "id": 7,
       "title": "Last 50 job errors",
       "type": "table",
@@ -298,10 +505,10 @@
         "uid": "ai-seo-pg"
       },
       "gridPos": {
-        "x": 0,
-        "y": 13,
-        "w": 24,
-        "h": 8
+        "x": 12,
+        "y": 21,
+        "w": 12,
+        "h": 9
       },
       "fieldConfig": {
         "defaults": {
@@ -319,7 +526,7 @@
           "format": "table",
           "rawQuery": true,
           "editorMode": "code",
-          "rawSql": "select updated_at as time, stage, unit_id, attempts, last_error from jobs where last_error is not null order by updated_at desc limit 50"
+          "rawSql": "select j.updated_at as time, j.stage, u.host as website, j.attempts, j.last_error as error from jobs j join website_units u on u.id = j.unit_id where j.last_error is not null order by j.updated_at desc limit 50"
         }
       ]
     }
