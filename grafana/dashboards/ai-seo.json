@@ -10,7 +10,8 @@
   "panels": [
     {
       "id": 1,
-      "title": "Companies",
+      "title": "Companies in the CSV",
+      "description": "Rows imported from the local.ch export.",
       "type": "stat",
       "datasource": {
         "type": "grafana-postgresql-datasource",
@@ -19,8 +20,29 @@
       "gridPos": {
         "x": 0,
         "y": 0,
-        "w": 4,
+        "w": 6,
         "h": 4
+      },
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "text"
+          },
+          "unit": "none",
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value",
+        "reduceOptions": {
+          "calcs": ["lastNotNull"],
+          "fields": "",
+          "values": false
+        }
       },
       "targets": [
         {
@@ -38,17 +60,39 @@
     },
     {
       "id": 2,
-      "title": "Website units",
+      "title": "Websites to audit",
+      "description": "Distinct own websites found by the resolve stage; each gets one full audit.",
       "type": "stat",
       "datasource": {
         "type": "grafana-postgresql-datasource",
         "uid": "ai-seo-pg"
       },
       "gridPos": {
-        "x": 4,
+        "x": 6,
         "y": 0,
-        "w": 4,
+        "w": 6,
         "h": 4
+      },
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "text"
+          },
+          "unit": "none",
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value",
+        "reduceOptions": {
+          "calcs": ["lastNotNull"],
+          "fields": "",
+          "values": false
+        }
       },
       "targets": [
         {
@@ -60,23 +104,45 @@
           "format": "table",
           "rawQuery": true,
           "editorMode": "code",
-          "rawSql": "select count(*) as units from website_units"
+          "rawSql": "select count(*) as websites from website_units"
         }
       ]
     },
     {
       "id": 3,
-      "title": "Companies with an own site",
+      "title": "Companies with own website",
+      "description": "Companies linked to at least one website to audit.",
       "type": "stat",
       "datasource": {
         "type": "grafana-postgresql-datasource",
         "uid": "ai-seo-pg"
       },
       "gridPos": {
-        "x": 8,
+        "x": 12,
         "y": 0,
-        "w": 4,
+        "w": 6,
         "h": 4
+      },
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "text"
+          },
+          "unit": "none",
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value",
+        "reduceOptions": {
+          "calcs": ["lastNotNull"],
+          "fields": "",
+          "values": false
+        }
       },
       "targets": [
         {
@@ -94,17 +160,39 @@
     },
     {
       "id": 4,
-      "title": "URL classes",
-      "type": "barchart",
+      "title": "Companies without own website",
+      "description": "Only directory, portal or platform links in the CSV; not audited.",
+      "type": "stat",
       "datasource": {
         "type": "grafana-postgresql-datasource",
         "uid": "ai-seo-pg"
       },
       "gridPos": {
-        "x": 12,
+        "x": 18,
         "y": 0,
-        "w": 12,
-        "h": 8
+        "w": 6,
+        "h": 4
+      },
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "text"
+          },
+          "unit": "none",
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value",
+        "reduceOptions": {
+          "calcs": ["lastNotNull"],
+          "fields": "",
+          "values": false
+        }
       },
       "targets": [
         {
@@ -116,14 +204,15 @@
           "format": "table",
           "rawQuery": true,
           "editorMode": "code",
-          "rawSql": "select coalesce(url_class,'unclassified') as class, count(*) as urls from urls group by 1 order by 2 desc"
+          "rawSql": "select (select count(*) from companies) - (select count(distinct company_id) from company_units) as companies"
         }
       ]
     },
     {
       "id": 5,
-      "title": "Jobs by stage and state",
-      "type": "table",
+      "title": "What the CSV links point to",
+      "description": "Each URL from the CSV, by what the resolve stage decided it is.",
+      "type": "barchart",
       "datasource": {
         "type": "grafana-postgresql-datasource",
         "uid": "ai-seo-pg"
@@ -132,7 +221,59 @@
         "x": 0,
         "y": 4,
         "w": 12,
-        "h": 8
+        "h": 9
+      },
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "orientation": "horizontal",
+        "showValue": "always",
+        "legend": {
+          "showLegend": false
+        },
+        "xField": "kind"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "ai-seo-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "select case url_class when 'own_site' then 'own site (name matches)' when 'own_site_candidate' then 'own site (no name match)' when 'third_party_listing' then 'directory or portal' when 'platform_page' then 'booking platform page' else 'not classified' end as kind, count(*) as urls from urls group by 1 order by 2 desc"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Audit progress (jobs by stage and state)",
+      "description": "Filled once the precheck and audit stages run.",
+      "type": "table",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "ai-seo-pg"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 4,
+        "w": 12,
+        "h": 9
+      },
+      "fieldConfig": {
+        "defaults": {
+          "noValue": "No jobs yet: audit stages have not started"
+        },
+        "overrides": []
       },
       "targets": [
         {
@@ -149,7 +290,7 @@
       ]
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "Last 50 job errors",
       "type": "table",
       "datasource": {
@@ -158,9 +299,15 @@
       },
       "gridPos": {
         "x": 0,
-        "y": 12,
+        "y": 13,
         "w": 24,
-        "h": 10
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "noValue": "No errors"
+        },
+        "overrides": []
       },
       "targets": [
         {
