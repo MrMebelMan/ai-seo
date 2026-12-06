@@ -23,13 +23,15 @@ node --version
 
 step "Secrets ($APP/.env, created once)"
 if [ ! -f .env ]; then
-  umask 077
-  {
-    echo "POSTGRES_PASSWORD=$(openssl rand -hex 24)"
-    echo "GRAFANA_DB_PASSWORD=$(openssl rand -hex 24)"
-    echo "GRAFANA_ADMIN_PASSWORD=$(openssl rand -hex 16)"
-    echo "ZEFIX_PASSWORD=$(openssl rand -hex 24)"
-  } >.env
+  (
+    umask 077
+    {
+      echo "POSTGRES_PASSWORD=$(openssl rand -hex 24)"
+      echo "GRAFANA_DB_PASSWORD=$(openssl rand -hex 24)"
+      echo "GRAFANA_ADMIN_PASSWORD=$(openssl rand -hex 16)"
+      echo "ZEFIX_PASSWORD=$(openssl rand -hex 24)"
+    } >.env
+  )
   echo "created"
 fi
 set -a
@@ -42,12 +44,21 @@ ZEFIX_URL="postgres://ai_seo_reader:${ZEFIX_PASSWORD}@127.0.0.1:5433/zefix"
 step "Docker network and Postgres ($PG_IMAGE, 127.0.0.1:$PG_PORT)"
 docker network inspect ai-seo >/dev/null 2>&1 || docker network create ai-seo
 mkdir -p pgdata backups data/incoming grafana-data
+# The postgres image enters the mount point as the postgres user.
+chmod 0755 pgdata
 if ! docker container inspect ai-seo-pg >/dev/null 2>&1; then
   docker run -d --name ai-seo-pg --network ai-seo --restart unless-stopped \
     -e POSTGRES_USER=ai_seo -e POSTGRES_DB=ai_seo -e POSTGRES_PASSWORD="$POSTGRES_PASSWORD" \
     -v "$APP/pgdata:/var/lib/postgresql" -p "127.0.0.1:${PG_PORT}:5432" "$PG_IMAGE"
 fi
-until docker exec ai-seo-pg pg_isready -U ai_seo -d ai_seo -q; do sleep 1; done
+for i in $(seq 1 60); do
+  docker exec ai-seo-pg pg_isready -U ai_seo -d ai_seo -q 2>/dev/null && break
+  if [ "$i" = 60 ]; then
+    docker logs --tail 20 ai-seo-pg
+    exit 1
+  fi
+  sleep 2
+done
 
 step "Build"
 npm ci --no-audit --no-fund
